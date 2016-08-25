@@ -1,7 +1,7 @@
 
 # Concept search to fetch unique identifiers
 # We used the following Yeast genes to check for their existance in EKP
-# query example (POST /external/concepts/search) : { "queryString": "term:'snx4'", "searchType": "STRING" } 
+query example (POST /external/concepts/search) : { "queryString": "term:'snx4'", "searchType": "STRING" } 
 
 * snx4 (saccharomyces cerevisiae s288c) -- Found for humans
 * pro2 (saccharomyces cerevisiae s288c) -- Not found
