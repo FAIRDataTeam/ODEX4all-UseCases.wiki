@@ -39,3 +39,10 @@ query example (POST /external/concepts/search) : { "queryString": "term:'snx4'",
 * s000004249 👍 
 * s000006209 👍 
 
+# Test for queries
+ { "queryString": "term:'egfr'", "searchType": "STRING" } 
+
+"term:'egfr'" where 'egfr' is a concept works well within the Swagger GUI however while writing an algorithm passing this argument without single quotes is necessary for example 
+
+{ "queryString": "term:egfr", "searchType": "STRING" } 
+ 
