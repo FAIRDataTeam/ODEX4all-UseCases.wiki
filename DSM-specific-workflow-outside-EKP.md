@@ -14,7 +14,12 @@
                 107 had unique Gene_names
                 118 had unique Feature_names
 
-###### Summary : We could expect to see similar results coming out from EKP platform. We do have pubmed ID and other relevant information associated with this phenotype.
+##### Step 5 : Further checks from this paper where 35 genes were observed for specific strains of yeast
+https://biotechnologyforbiofuels.biomedcentral.com/articles/10.1186/1754-6834-6-48.
+These 35 genes are within the subset of these 107 gene list.
+
+
+###### Summary : This is by no means a very through approach but a rough estimate on the numbers we may expect. It would be interesting to see how EKP behaves based on this crude approach. We do have other relevant information associated with this phenotype.
 
 
                 
