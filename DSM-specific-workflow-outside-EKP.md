@@ -1,4 +1,4 @@
-### Preliminary Analysis of Yeast Genes for Butanol tolerance to get a rough idea on the number of genes present for this phenotype. Butanol tolerance is defined at various levels of sensitivity !
+### Preliminary cross verification of Yeast Genes for Butanol tolerance to get a rough estimate on the number of genes present for this phenotype. Butanol tolerance is defined at various levels of sensitivity within SGD database !
 
 #### Phenotype data file was downloaded from http://downloads.yeastgenome.org/curation/literature/phenotype_data.tab
 ### 
