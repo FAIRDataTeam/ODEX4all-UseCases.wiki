@@ -14,7 +14,7 @@
                 107 had unique Gene_names
                 118 had unique Feature_names
 
-###### Summary : We should see the similar results coming out from EKP platform for this specific use case. We do have pubmed ID and other relevant information associated with this phenotype.
+###### Summary : We could expect to see similar results coming out from EKP platform. We do have pubmed ID and other relevant information associated with this phenotype.
 
 
                 
