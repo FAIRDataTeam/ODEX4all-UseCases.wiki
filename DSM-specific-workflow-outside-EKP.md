@@ -7,7 +7,7 @@
 
 ###### Step 2 : The word "butanol" was searched in all columns and was found only in columns Chemical (11), Condition (12), Details (13)
 
-###### Step 3 : In total 122 rows were identified that had this word in them. This file is phenotype_data_butanol_tolerance.csv
+###### Step 3 : In total 122 rows were identified that had this word in them. This file is phenotype_data_butanol_tolerance.csv present the code base of DSM folder.
 
 ###### Step 4 : Of this 122 rows: 
                 118 had unique SGD_ID
