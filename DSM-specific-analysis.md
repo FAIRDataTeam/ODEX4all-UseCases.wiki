@@ -1,8 +1,22 @@
-### Preliminary Analysis of Yeast Genes for Butanol tolerance to get a rough idea on the number of genes present for this phenotype
+### Preliminary Analysis of Yeast Genes for Butanol tolerance to get a rough idea on the number of genes present for this phenotype. Butanol tolerance is defined at various levels of sensitivity !
 
 #### Phenotype data file was downloaded from http://downloads.yeastgenome.org/curation/literature/phenotype_data.tab
 ### 
 
 ###### Step 1 : Downloaded data had 14 columns and 140611 rows (Please see the Readme file in the link above)
 
-###### Step 2: 
+###### Step 2 : The word "butanol" was searched in all columns and was found only in columns Chemical (11), Condition (12), Details (13)
+
+###### Step 3 : In total 122 rows were identified that had this word in them. This file is phenotype_data_butanol_tolerance.csv
+
+###### Step 4 : Of this 122 rows: 
+                118 had unique SGD_ID
+                107 had unique Gene_names
+                118 had unique Feature_names
+
+###### Summary : We should see the analysis performed with EKP for this specific use case on similar lines. We do have pubmed ID associated with each of these phenotypes.
+
+
+                
+
+ 
