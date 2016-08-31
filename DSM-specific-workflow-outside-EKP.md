@@ -14,7 +14,7 @@
                 107 had unique Gene_names
                 118 had unique Feature_names
 
-##### Step 5 : Further checks from this paper where 35 genes were observed for specific strains of yeast
+###### Step 5 : Further checks from this paper where 35 genes were observed for specific strains of yeast
 https://biotechnologyforbiofuels.biomedcentral.com/articles/10.1186/1754-6834-6-48.
 These 35 genes are within the subset of these 107 gene list.
 
