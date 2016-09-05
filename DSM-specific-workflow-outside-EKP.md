@@ -19,7 +19,7 @@ https://biotechnologyforbiofuels.biomedcentral.com/articles/10.1186/1754-6834-6-
 These 35 genes are within the subset of these 107 gene list.
 
 
-###### Summary : This is by no means a very through approach but a rough estimate on the numbers we may expect. It would be interesting to see how EKP behaves based on this crude approach. We do have other relevant information associated with this phenotype.
+###### Summary : This is by no means a very thorough approach but a rough estimate on the numbers we may expect. It would be interesting to see how EKP behaves based on this crude observation. We do have other relevant information associated with this phenotype.
 
 
                 
