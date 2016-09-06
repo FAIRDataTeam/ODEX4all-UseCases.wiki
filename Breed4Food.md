@@ -6,13 +6,15 @@ News & updates on the pig genome from the Swine Genome Sequencing Consortium ([S
 
 ## Data processing steps
 
-* Download [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/index) data in [GFF3](http://www.animalgenome.org/cgi-bin/QTLdb/SS/download?file=gbpSS_10.2) format. This data set is part of a larger collection of trait mappings in animals called [Animal QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/index).
+* Download [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/index) data in [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) format. This data set is part of a larger collection of trait mappings in animals called [Animal QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/index).
 
-Example lines in the GFF file:
+Example lines in this GFF file:
 <pre>
-Chr.1	Animal QTLdb	Reproduction_Association	75728888	7572892QTL_ID=31298;Name=Teat number;Abbrev=TNUM;PUBMED_ID=25104247;trait_ID=167;trait=Teat number;breed=large white,pietrain,Landrace;FlankMarkers=rs81354626;VTO_name=nipple quantity;CMO_name=teat number;Map_Type=Genome;Model=Mendelian;Test_Base=-;peak_cM=36.51;Significance=Significant;P-value=<0.05;gene_ID=100515111;gene_IDsrc=NCBIgene
-Chr.1	Animal QTLdb	Reproduction_Association	97143249	9714328QTL_ID=31299;Name=Teat number;Abbrev=TNUM;PUBMED_ID=25104247;trait_ID=167;trait=Teat number;breed=large white,pietrain,Landrace;FlankMarkers=rs80948642;VTO_name=nipple quantity;CMO_name=teat number;Map_Type=Genome;Model=Mendelian;Test_Base=-;peak_cM=46.84;Significance=Significant;P-value=<0.05;gene_ID=100510992;gene_IDsrc=NCBIgene
+Chr.17	Animal QTLdb	Reproduction_QTL	 61830469	61855765	 QTL_ID=8814;Name=Teat number;Abbrev=TNUM;PUBMED_ID=22443659;trait_ID=167;trait=Teat number;breed=large white,meishan;FlankMarkers;VTO_name=nipple quantity;CMO_name=teat number;Map_Type=Linkage;Model=Mendelian;Test_Base=Genome-wise;peak_cM=85.9;Significance=Significant;P-value=<0.05;Likelihood_Ratio=67.2
+Chr.18	Animal QTLdb	Reproduction_QTL	 4571421	4571526	.	.	QTL_ID=24290;Name=Teat number;Abbrev=TNUM;PUBMED_ID=24456574;trait_ID=167;trait=Teat number;breed=large white,meishan;FlankMarkers=SW1808,SW1808;VTO_name=nipple quantity;CMO_name=teat number;Map_Type=Linkage;Model=Mendelian;Test_Base=Chromosome-wise;Significance=Significant;P-value=<0.05;F-Stat=6.44;Dominance_Effect=-0.17;Additive_Effect=-0.55;gene_IDsrc=HGNC
 </pre>
+
+Note: GFF requires nine columns; some columns/values from this file are missing, which makes parsing particularly challenging existing tools/libraries.
 
 * Transform this GFF file into RDB ([SQLite](http://sqlite.com/)) and [RDF](https://www.w3.org/TR/rdf11-concepts/) graph using the [SIGA.py](https://github.com/NLeSC/candYgene) command-line tool, developed as part of the [candYgene](http://software.esciencecenter.nl/project/candygene/) project.
 
