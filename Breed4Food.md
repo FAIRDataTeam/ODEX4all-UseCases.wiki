@@ -91,6 +91,8 @@ NC_010443.4	RefSeq	region	1	315321322	.	+	.	ID=id0;Dbxref=taxon:9823;Name=1;bree
 NC_010443.4	Gnomon	gene	13708	21219	.	-	.	ID=gene0;Dbxref=GeneID:100620291;Name=LOC100620291;gbkey=Gene;gene=LOC100620291;gene_biotype=protein_coding;partial=true;start_range=.,13708
 </pre>
 
+The _attributes_ fields contain cross-references to NCBI's Gene (e.g. GeneID: 100620291, gene symbol: LOC100620291) and Refseq(P) databases (accession: XM_005654318.1 or NP_008645.1).
+
 * Transform this GFF file into RDB and RDF graph.
 
 Feature types/counts present in the GFF file ('*' indicates non-standard feature key):
