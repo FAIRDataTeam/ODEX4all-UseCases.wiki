@@ -15,7 +15,7 @@ Chr.17	Animal QTLdb	Reproduction_Association	 43584654	43584694		.	.	.	QTL_ID=31
 
 Note: Some GFF lines have missing start/end coordinates ([issue #6](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues/6)).
 
-There are 258 QTLs in total associated with the trait "teat number". Here is the distribution of QTLs across the chromosomes:
+There are 258 QTLs associated with the trait "teat number". Here is the distribution of QTLs across the chromosomes:
 
 <pre>
   54 Chr.7
