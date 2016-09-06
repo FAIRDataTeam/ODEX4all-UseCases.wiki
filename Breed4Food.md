@@ -32,23 +32,23 @@ These features are mapped to _misc_feature_ key in this tool.
 
 Note: There are also two other GFF files available via the [NCBI's ftp server](ftp://ftp.ncbi.nlm.nih.gov/genomes/Sus_scrofa/GFF/).
 
-Feature types (and counts) present in the GFF file:
+Feature types/counts present in the GFF file ('*' indicates non-standard feature keys):
 
 <pre>
 564049 exon
 456586 CDS
 47405 mRNA
-43266 cDNA_match
+43266 cDNA_match (*)
 39488 gene
 16715 ncRNA
-4583 region
-2044 transcript
+4583 region (*)
+2044 transcript (*, a more specific term?)
  501 tRNA
  343 primary_transcript
- 290 match
-  91 V_gene_segment
-   9 C_gene_segment
+ 290 match (*)
+  91 V_gene_segment (*, V_region?)
+   9 C_gene_segment (*, C_region?)
    4 rRNA
    1 repeat_region
-   1 D_loop
+   1 D_loop (*, D-loop)
 </pre>
