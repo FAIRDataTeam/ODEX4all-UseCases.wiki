@@ -65,3 +65,5 @@ Feature types/counts present in the GFF file ('*' indicates non-standard feature
    1 repeat_region
    1 D_loop (*, D-loop)
 </pre>
+
+Note: There are no introns and 3'/5' UTRs.
