@@ -15,6 +15,54 @@ Chr.17	Animal QTLdb	Reproduction_Association	 43584654	43584694		.	.	.	QTL_ID=31
 
 Note: Some GFF lines have missing start/end coordinates ([issue #6](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues/6)).
 
+There are 258 QTLs in total associated with the trait "teat number". Here is the distribution of QTLs across the chromosomes:
+
+<pre>
+  54 Chr.7
+  49 Chr.8
+  22 Chr.1
+  19 Chr.12
+  17 Chr.4
+  15 Chr.3
+  13 Chr.6
+  11 Chr.2
+  10 Chr.15
+  10 Chr.10
+   9 Chr.16
+   8 Chr.5
+   5 Chr.17
+   4 Chr.14
+   4 Chr.11
+   3 Chr.9
+   3 Chr.18
+   1 Chr.X
+   1 Chr.13
+</pre>
+
+Similarly, keyword search by "nipple" returned 289 QTLs, i.e. 31 more not found in the previous search.
+
+<pre>
+  56 Chr.7
+  51 Chr.8
+  23 Chr.1
+  20 Chr.12
+  19 Chr.4
+  18 Chr.3
+  17 Chr.6
+  14 Chr.2
+  11 Chr.16
+  11 Chr.15
+  11 Chr.10
+  10 Chr.5
+   6 Chr.11
+   5 Chr.17
+   5 Chr.14
+   4 Chr.9
+   4 Chr.18
+   3 Chr.13
+   1 Chr.X
+</pre>
+
 * Transform this GFF file into RDB ([SQLite](http://sqlite.com/)) and [RDF](https://www.w3.org/TR/rdf11-concepts/) graph using the [SIGA.py](https://github.com/NLeSC/candYgene) command-line tool, developed as part of the [candYgene](http://software.esciencecenter.nl/project/candygene/) project.
 
 Note: Use of non-standard _feature types_ (keys) in the 3rd column (see DDBJ/ENA/GenBank [Feature Table Definition](http://www.insdc.org/) for  reference), namely
