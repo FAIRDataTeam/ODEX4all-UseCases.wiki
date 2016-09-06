@@ -32,7 +32,7 @@ These features are mapped to _misc_feature_ key in this tool.
 
 Note: There are also two other GFF files available via the [NCBI's ftp server](ftp://ftp.ncbi.nlm.nih.gov/genomes/Sus_scrofa/GFF/).
 
-Feature types/counts present in the GFF file ('*' indicates non-standard feature keys):
+Feature types/counts present in the GFF file ('*' indicates non-standard feature key):
 
 <pre>
 564049 exon
