@@ -19,3 +19,5 @@ Reproduction_QTL
 </pre>
 
 These features are mapped to _misc_feature_ key in this tool.
+
+3. Download pig (_Sus scrofa_, assembly Sscrofa10.2) genome annotation in [GFF](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF_000003025.5_Sscrofa10.2/GCF_000003025.5_Sscrofa10.2_genomic.gff.gz) from the NCBI's Genome database.
