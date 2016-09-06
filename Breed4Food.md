@@ -1,6 +1,6 @@
 # Breed4Food use case
 
-**Goal:** To rank candidate genes for teat number trait in pig
+**Goal:** Integrate genomic/phenotypic data to rank candidate genes for teat number trait in pig
 
 News & updates on the pig genome from the Swine Genome Sequencing Consortium ([SGSC](http://www.animalgenome.org/pig/genome/)).
 
