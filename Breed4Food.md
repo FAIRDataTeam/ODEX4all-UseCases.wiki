@@ -1,8 +1,8 @@
 1. Download [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/index) data in [GFF3](http://www.animalgenome.org/cgi-bin/QTLdb/SS/download?file=gbpSS_10.2) format. This data set is part of a larger collection of trait mappings in animals called [Animal QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/index).
 
-2. Transform this GFF file into RDB (SQLite) and RDF graph using the [SIGA.py](https://github.com/NLeSC/candYgene) command-line tool (developed as part of the [candYgene](http://software.esciencecenter.nl/project/candygene/) project).
+2. Transform this GFF file into RDB ([SQLite](http://sqlite.com/)) and [RDF](https://www.w3.org/TR/rdf11-concepts/) graph using the [SIGA.py](https://github.com/NLeSC/candYgene) command-line tool, developed as part of the [candYgene](http://software.esciencecenter.nl/project/candygene/) project.
 
-Note: Use of non-standard _feature types_ in the 3rd column.
+Note: Use of non-standard _feature types_ (keys) in the 3rd column (see DDBJ/ENA/GenBank [Feature Table Definition](http://www.insdc.org/) for  reference), namely
 
 <pre>
 Exterior_Association
@@ -17,3 +17,5 @@ Production_QTL
 Reproduction_Association
 Reproduction_QTL
 </pre>
+
+These are mapped to _misc_feature_ key.
