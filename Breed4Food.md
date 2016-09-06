@@ -18,4 +18,4 @@ Reproduction_Association
 Reproduction_QTL
 </pre>
 
-These are mapped to _misc_feature_ key.
+These features are mapped to _misc_feature_ key in this tool.
