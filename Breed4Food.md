@@ -13,21 +13,42 @@ Data sources and processing:
 Note: Use of non-standard _feature types_ (keys) in the 3rd column (see DDBJ/ENA/GenBank [Feature Table Definition](http://www.insdc.org/) for  reference), namely
 
 <pre>
-Exterior_Association
-Exterior_QTL
-Health_Association
-Health_QTL
-Meat_and_Carcass_Association
-Meat_and_Carcass_QTL
-Meat_and_Carcass_eQTL
-Production_Association
-Production_QTL
-Reproduction_Association
-Reproduction_QTL
+ 321 Meat_and_Carcass_QTL
+  96 Meat_and_Carcass_eQTL
+  73 Reproduction_QTL
+  60 Meat_and_Carcass_Association
+  51 Production_QTL
+  46 Health_QTL
+  38 Exterior_QTL
+  21 Health_Association
+  15 Exterior_Association
+  14 Production_Association
+   9 Reproduction_Association
 </pre>
 
 These features are mapped to _misc_feature_ key in this tool.
 
 * Download pig (_Sus scrofa_, assembly Sscrofa10.2) genome annotation in [GFF](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF_000003025.5_Sscrofa10.2/GCF_000003025.5_Sscrofa10.2_genomic.gff.gz) from the NCBI's Genome database.
 
-Note: There are two other GFF files available via the [NCBI's ftp server](ftp://ftp.ncbi.nlm.nih.gov/genomes/Sus_scrofa/GFF/).
+Note: There are also two other GFF files available via the [NCBI's ftp server](ftp://ftp.ncbi.nlm.nih.gov/genomes/Sus_scrofa/GFF/).
+
+Feature types (and counts) present in the GFF file:
+
+<pre>
+564049 exon
+456586 CDS
+47405 mRNA
+43266 cDNA_match
+39488 gene
+16715 ncRNA
+4583 region
+2044 transcript
+ 501 tRNA
+ 343 primary_transcript
+ 290 match
+  91 V_gene_segment
+   9 C_gene_segment
+   4 rRNA
+   1 repeat_region
+   1 D_loop
+</pre>
