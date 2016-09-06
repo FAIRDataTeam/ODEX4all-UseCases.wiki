@@ -39,7 +39,7 @@ There are 258 QTLs associated with the trait "teat number". Here is the distribu
    1 Chr.13
 </pre>
 
-Similarly, keyword search by "nipple" returned 289 QTLs, i.e. 31 more not found in the previous search.
+Similarly, keyword search by "nipple" returned 289 QTLs, i.e. 31 more compared to the previous search.
 
 <pre>
   56 Chr.7
