@@ -1,8 +1,8 @@
 # Breed4Food use case
 
-**Goal:** Integrate genomic/phenotypic data to rank candidate genes for teat number trait in pig.
+**Goal:** Integrate genomic/phenotypic data to rank candidate genes associated with the number of teats in (domesticated) pig.
 
-News & updates on the pig genome from the Swine Genome Sequencing Consortium ([SGSC](http://www.animalgenome.org/pig/genome/)).
+The Swine Genome Sequencing Consortium ([SGSC](http://www.animalgenome.org/pig/genome/)) provides regular updates on the pig genome/annotation.
 
 ### Data processing steps
 * Download [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/index) data in [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) format. This data set is part of a larger collection of trait mappings in animals called [Animal QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/index). Alternatively, the data set(s) can be accessed remotely via Animal QTLdb RESTful [API](http://www.animalgenome.org/QTLdb/API/) or [Ensembl](http://www.ensembl.org/Sus_scrofa/Info/WhatsNew?db=core#change_2210) (incl. traits?). (TODO)
