@@ -14,7 +14,7 @@ Chr.1	Animal QTLdb	Meat_and_Carcass_Association	155977038	156168386	.	.	.	QTL_ID
 
 See the corresponding [QTL](http://www.animalgenome.org/cgi-bin/QTLdb/SS/qdetails?QTL_ID=10628&submit=go) entry in the pigQTLdb. Note: The QTL symbol _10RIBBFT_ in this entry corresponds to Gene symbol _10RIBBFT_ in the NCBI's Gene database entry (Gene ID: [100529885](http://www.ncbi.nlm.nih.gov/gene/?term=100529885)); however, the GFF line above does not contain a reference to this gene but rather to Gene ID: [397359](http://www.ncbi.nlm.nih.gov/gene/?term=397359), which refers to a candidate gene [_MC4R_](http://www.ncbi.nlm.nih.gov/gene/?term=397359) for this QTL entry. So, the million-dollar question is where does _10RIBBFT_ come from?
 
-The _attributes_ field (9th column) of the GFF file contains cross-references a.o. to [Vertebrate Trait Ontology](http://purl.bioontology.org/ontology/VT) (VTO) and [Clinical Measurement Ontology](http://purl.bioontology.org/ontology/CMO) (CMO).
+The _attributes_ field (9th column) of the GFF file contains cross-references a.o. to [Vertebrate Trait Ontology](http://purl.bioontology.org/ontology/VT) (VTO) and [Clinical Measurement Ontology](http://purl.bioontology.org/ontology/CMO) (CMO). However, VTO/CMO names rather than IDs are used as values.
 
 There are 258 QTLs associated with the trait "teat number". Here is the distribution of QTLs across the chromosomes:
 
