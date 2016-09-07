@@ -4,7 +4,7 @@
 
 The Swine Genome Sequencing Consortium ([SGSC](http://www.animalgenome.org/pig/genome/)) provides regular updates on the pig genome/annotation.
 
-### Data processing steps
+### Data collection & processing
 * Download [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/index) data in [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) format. This data set is part of a larger collection of trait mappings in animals called [Animal QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/index). Alternatively, the data set(s) can be accessed remotely via Animal QTLdb RESTful [API](http://www.animalgenome.org/QTLdb/API/) or [Ensembl](http://www.ensembl.org/Sus_scrofa/Info/WhatsNew?db=core#change_2210) (incl. traits?). (TODO)
 
 Example lines in this GFF file:
@@ -83,7 +83,10 @@ Note: Use of non-standard _feature types_ (keys) in the 3rd column (see DDBJ/ENA
 
 These features are mapped to _misc_feature_ key in this tool.
 
-* Download pig (_Sus scrofa_, assembly Sscrofa10.2) genome annotation in [GFF](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF_000003025.5_Sscrofa10.2/GCF_000003025.5_Sscrofa10.2_genomic.gff.gz) from the NCBI's Genome database. Note: There are also two other GFF files available via the [NCBI's ftp server](ftp://ftp.ncbi.nlm.nih.gov/genomes/Sus_scrofa/GFF/). Alternatively, get the genome annotations directly in [RDF from Ensembl](ftp://ftp.ensembl.org/pub/release-83/rdf).
+* Download pig (_Sus scrofa_, assembly Sscrofa10.2) genome annotation in GFF from the NCBI's Genome database.
+There are different download URLs:
+[1](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF_000003025.5_Sscrofa10.2/GCF_000003025.5_Sscrofa10.2_genomic.gff.gz),
+[2](ftp://ftp.ncbi.nlm.nih.gov/genomes/Sus_scrofa/GFF/). Alternatively, use genome annotations directly in RDF from [Ensembl](ftp://ftp.ensembl.org/pub/release-83/rdf). Note: How similar/different are these data sets?
 
 Example lines in the GFF file:
 <pre>
