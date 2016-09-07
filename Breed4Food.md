@@ -127,7 +127,9 @@ The _attributes_ field (9th column) contains cross-references to NCBI's Gene (e.
 
 * Transform this GFF file into RDF graph.
 
-Feature types/counts present in the GFF file ('*' indicates non-standard feature key):
+Feature types/counts in the GFF files ('*' indicates non-standard feature key):
+
+`zcat GCF_000003025.5_Sscrofa10.2_genomic.gff.gz|grep -v '#'|cut -f 3|sort|uniq -c|sort -nr`
 
 <pre>
 564049 exon
@@ -148,4 +150,45 @@ Feature types/counts present in the GFF file ('*' indicates non-standard feature
    1 D_loop (*, D-loop)
 </pre>
 
+`zcat ref_Sscrofa10.2_scaffolds.gff3.gz|grep -v '#'|cut -f 3|sort|uniq -c|sort -nr`
+
+<pre>
+563942 exon <- !!!
+456477 CDS  <- !!!
+47405 mRNA
+43266 cDNA_match
+39488 gene
+16715 ncRNA
+9906 region <- !!!
+2044 transcript
+ 501 tRNA
+ 343 primary_transcript
+ 290 match
+  91 V_gene_segment
+   9 C_gene_segment
+   4 rRNA
+   1 repeat_region
+   1 D_loop
+</pre>
+
+`zcat ref_Sscrofa10.2_top_level.gff3.gz|grep -v '#'|cut -f 3|sort|uniq -c|sort -nr`
+
+<pre>
+563942 exon
+456477 CDS
+47405 mRNA
+43266 cDNA_match
+39488 gene
+16715 ncRNA
+4583 region <- !!!
+2044 transcript
+ 501 tRNA
+ 343 primary_transcript
+ 290 match
+  91 V_gene_segment
+   9 C_gene_segment
+   4 rRNA
+   1 repeat_region
+   1 D_loop
+</pre>
 Note: There are no introns and 3'/5' UTRs.
