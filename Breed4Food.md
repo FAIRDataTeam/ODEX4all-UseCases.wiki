@@ -13,8 +13,6 @@ Chr.17	Animal QTLdb	Reproduction_Association	 31195079	31195119		.	.	.	QTL_ID=31
 Chr.17	Animal QTLdb	Reproduction_Association	 43584654	43584694		.	.	.	QTL_ID=31313;Name=Teat number;Abbrev=TNUM;PUBMED_ID=25104247;trait_ID=167;trait=Teat number;breed=large white,pietrain,Landrace;FlankMarkers=rs80786594;VTO_name=nipple quantity;CMO_name=teat number;Map_Type=Genome;Model=Mendelian;Test_Base=-;peak_cM=64.20;Significance=Significant;P-value=<0.05
 </pre>
 
-Note: Some GFF lines have missing start/end coordinates ([issue #6](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues/6)).
-
 There are 258 QTLs associated with the trait "teat number". Here is the distribution of QTLs across the chromosomes:
 
 <pre>
@@ -63,6 +61,32 @@ Similarly, keyword search by "nipple" returned 289 QTLs, i.e. 31 more compared t
    1 Chr.X
 </pre>
 
+The teat number trait is referred in 22 publications (see PUBMED_IDs in the _attributes_ field of the GFF file).
+
+`zcat qdwnld58435SMJG.txt.gz|grep nipple|perl -lne 'print "[PMID:$1](http://www.ncbi.nlm.nih.gov/pubmed/$1)" if /PUBMED_ID=(\d+)/'|sort -u`
+
+[PMID:11048919](http://www.ncbi.nlm.nih.gov/pubmed/11048919)
+[PMID:11167524](http://www.ncbi.nlm.nih.gov/pubmed/11167524)
+[PMID:11263822](http://www.ncbi.nlm.nih.gov/pubmed/11263822)
+[PMID:11583418](http://www.ncbi.nlm.nih.gov/pubmed/11583418)
+[PMID:12606397](http://www.ncbi.nlm.nih.gov/pubmed/12606397)
+[PMID:15537760](http://www.ncbi.nlm.nih.gov/pubmed/15537760)
+[PMID:16100052](http://www.ncbi.nlm.nih.gov/pubmed/16100052)
+[PMID:16293122](http://www.ncbi.nlm.nih.gov/pubmed/16293122)
+[PMID:17032781](http://www.ncbi.nlm.nih.gov/pubmed/17032781)
+[PMID:17498628](http://www.ncbi.nlm.nih.gov/pubmed/17498628)
+[PMID:18219525](http://www.ncbi.nlm.nih.gov/pubmed/18219525)
+[PMID:18651874](http://www.ncbi.nlm.nih.gov/pubmed/18651874)
+[PMID:19226448](http://www.ncbi.nlm.nih.gov/pubmed/19226448)
+[PMID:21108822](http://www.ncbi.nlm.nih.gov/pubmed/21108822)
+[PMID:22443659](http://www.ncbi.nlm.nih.gov/pubmed/22443659)
+[PMID:24456574](http://www.ncbi.nlm.nih.gov/pubmed/24456574)
+[PMID:24981054*](http://www.ncbi.nlm.nih.gov/pubmed/24981054)
+[PMID:25104247](http://www.ncbi.nlm.nih.gov/pubmed/25104247)
+[PMID:25158056](http://www.ncbi.nlm.nih.gov/pubmed/25158056)
+[PMID:25178368](http://www.ncbi.nlm.nih.gov/pubmed/25178368)
+[PMID:26202474](http://www.ncbi.nlm.nih.gov/pubmed/26202474)
+[PMID:26830357](http://www.ncbi.nlm.nih.gov/pubmed/26830357)
 * Transform this GFF file to [RDF](https://www.w3.org/TR/rdf11-concepts/) graph using e.g. the [SIGA.py](https://github.com/NLeSC/candYgene) command-line tool or GUI-based [OpenRefine](http://openrefine.org/).
 
 Note: Use of non-standard _feature types_ (keys) in the 3rd column (see DDBJ/ENA/GenBank [Feature Table Definition](http://www.insdc.org/) for  reference), namely
@@ -94,32 +118,7 @@ NC_010443.4	RefSeq	region	1	315321322	.	+	.	ID=id0;Dbxref=taxon:9823;Name=1;bree
 NC_010443.4	Gnomon	gene	13708	21219	.	-	.	ID=gene0;Dbxref=GeneID:100620291;Name=LOC100620291;gbkey=Gene;gene=LOC100620291;gene_biotype=protein_coding;partial=true;start_range=.,13708
 </pre>
 
-The _attributes_ field (9th column) contains cross-references to NCBI's Gene (e.g. GeneID: 100620291, gene symbol: LOC100620291), Refseq(P) databases (e.g. accession: XM_005654318.1 or NP_008645.1) and PubMed (PMID: 11048919). The teat number trait is referred in 22 publications according to the GFF distribution of the pigQTLdb:
-
-`zcat qdwnld58435SMJG.txt.gz|grep nipple|perl -lne 'print "[PMID:$1](http://www.ncbi.nlm.nih.gov/pubmed/$1)" if /PUBMED_ID=(\d+)/'|sort -u`
-
-[PMID:11048919](http://www.ncbi.nlm.nih.gov/pubmed/11048919)
-[PMID:11167524](http://www.ncbi.nlm.nih.gov/pubmed/11167524)
-[PMID:11263822](http://www.ncbi.nlm.nih.gov/pubmed/11263822)
-[PMID:11583418](http://www.ncbi.nlm.nih.gov/pubmed/11583418)
-[PMID:12606397](http://www.ncbi.nlm.nih.gov/pubmed/12606397)
-[PMID:15537760](http://www.ncbi.nlm.nih.gov/pubmed/15537760)
-[PMID:16100052](http://www.ncbi.nlm.nih.gov/pubmed/16100052)
-[PMID:16293122](http://www.ncbi.nlm.nih.gov/pubmed/16293122)
-[PMID:17032781](http://www.ncbi.nlm.nih.gov/pubmed/17032781)
-[PMID:17498628](http://www.ncbi.nlm.nih.gov/pubmed/17498628)
-[PMID:18219525](http://www.ncbi.nlm.nih.gov/pubmed/18219525)
-[PMID:18651874](http://www.ncbi.nlm.nih.gov/pubmed/18651874)
-[PMID:19226448](http://www.ncbi.nlm.nih.gov/pubmed/19226448)
-[PMID:21108822](http://www.ncbi.nlm.nih.gov/pubmed/21108822)
-[PMID:22443659](http://www.ncbi.nlm.nih.gov/pubmed/22443659)
-[PMID:24456574](http://www.ncbi.nlm.nih.gov/pubmed/24456574)
-[PMID:24981054*](http://www.ncbi.nlm.nih.gov/pubmed/24981054)
-[PMID:25104247](http://www.ncbi.nlm.nih.gov/pubmed/25104247)
-[PMID:25158056](http://www.ncbi.nlm.nih.gov/pubmed/25158056)
-[PMID:25178368](http://www.ncbi.nlm.nih.gov/pubmed/25178368)
-[PMID:26202474](http://www.ncbi.nlm.nih.gov/pubmed/26202474)
-[PMID:26830357](http://www.ncbi.nlm.nih.gov/pubmed/26830357)
+The _attributes_ field (9th column) contains cross-references to NCBI's Gene (e.g. GeneID: 100620291, gene symbol: LOC100620291) and Refseq(P) databases (e.g. accession: XM_005654318.1 or NP_008645.1).
 
 * Transform this GFF file into RDF graph.
 
