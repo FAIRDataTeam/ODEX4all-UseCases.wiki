@@ -110,7 +110,7 @@ Note: Use of non-standard _feature types_ (keys) in the 3rd column (see DDBJ/ENA
    9 Reproduction_Association
 </pre>
 
-These features are mapped to _misc_feature_ key in this tool.
+These features could be mapped to _misc_feature_ key.
 
 * Download pig (_Sus scrofa_, assembly Sscrofa10.2) genome annotation in GFF from the NCBI's Genome database.
 There are different download URLs:
