@@ -87,6 +87,11 @@ The teat number trait is referred in 22 publications (see PUBMED_IDs in the _att
 [PMID:25178368](http://www.ncbi.nlm.nih.gov/pubmed/25178368)
 [PMID:26202474](http://www.ncbi.nlm.nih.gov/pubmed/26202474)
 [PMID:26830357](http://www.ncbi.nlm.nih.gov/pubmed/26830357)
+
+Note: PMID:24981054 includes suppl. tables in MS Excel file *.xlsx:
+[genes in QTLs](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4092218/bin/12864_2013_6221_MOESM1_ESM.xlsx),
+[QTL studies](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4092218/bin/12864_2013_6221_MOESM2_ESM.xlsx)
+
 * Transform this GFF file to [RDF](https://www.w3.org/TR/rdf11-concepts/) graph using e.g. the [SIGA.py](https://github.com/NLeSC/candYgene) command-line tool or GUI-based [OpenRefine](http://openrefine.org/).
 
 Note: Use of non-standard _feature types_ (keys) in the 3rd column (see DDBJ/ENA/GenBank [Feature Table Definition](http://www.insdc.org/) for  reference), namely
