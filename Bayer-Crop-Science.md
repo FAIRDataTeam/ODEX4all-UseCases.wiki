@@ -1,0 +1,1 @@
+Goal: Use text mined data to identify genes for grain count and grain size in rice
