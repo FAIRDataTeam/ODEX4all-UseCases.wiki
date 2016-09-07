@@ -1,0 +1,1 @@
+Goal: Identify prior art within patents
