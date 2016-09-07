@@ -63,7 +63,7 @@ Similarly, keyword search by "nipple" returned 289 QTLs, i.e. 31 more compared t
    1 Chr.X
 </pre>
 
-* Transform this GFF file into RDB ([SQLite](http://sqlite.com/)) and [RDF](https://www.w3.org/TR/rdf11-concepts/) graph using the [SIGA.py](https://github.com/NLeSC/candYgene) command-line tool, developed as part of the [candYgene](http://software.esciencecenter.nl/project/candygene/) project.
+* Transform this GFF file to [RDF](https://www.w3.org/TR/rdf11-concepts/) graph using e.g. the [SIGA.py](https://github.com/NLeSC/candYgene) command-line tool or GUI-based [OpenRefine](http://openrefine.org/).
 
 Note: Use of non-standard _feature types_ (keys) in the 3rd column (see DDBJ/ENA/GenBank [Feature Table Definition](http://www.insdc.org/) for  reference), namely
 
