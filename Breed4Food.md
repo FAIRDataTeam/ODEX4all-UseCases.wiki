@@ -198,4 +198,4 @@ In total 1180483 features.
 
 In total 1175160 features.
 
-Note: The GFF files differ in the total numbers of features and do not contain _intron_ and [five_prime|tree_prime]_UTR features.
+Note: The GFF files differ in the total numbers of features and do not contain _intron_ and _[five_prime|tree_prime]_UTR_ feature types.
