@@ -127,7 +127,7 @@ The _attributes_ field (9th column) contains cross-references to NCBI's Gene (e.
 
 * Transform this GFF file into RDF graph.
 
-Feature types/counts in the GFF files ('*' indicates non-standard feature key):
+Feature types/counts in the GFF files ('*' indicates non-standard feature key; '!' indicates diff. counts):
 
 `zcat GCF_000003025.5_Sscrofa10.2_genomic.gff.gz|grep -v '#'|cut -f 3|sort|uniq -c|sort -nr`
 
