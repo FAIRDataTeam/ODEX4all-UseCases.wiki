@@ -114,7 +114,7 @@ The _attributes_ field (9th column) contains cross-references to NCBI's Gene (e.
 [PMID:21108822](http://www.ncbi.nlm.nih.gov/pubmed/21108822)
 [PMID:22443659](http://www.ncbi.nlm.nih.gov/pubmed/22443659)
 [PMID:24456574](http://www.ncbi.nlm.nih.gov/pubmed/24456574)
-[PMID:24981054](http://www.ncbi.nlm.nih.gov/pubmed/24981054)
+[PMID:24981054*](http://www.ncbi.nlm.nih.gov/pubmed/24981054)
 [PMID:25104247](http://www.ncbi.nlm.nih.gov/pubmed/25104247)
 [PMID:25158056](http://www.ncbi.nlm.nih.gov/pubmed/25158056)
 [PMID:25178368](http://www.ncbi.nlm.nih.gov/pubmed/25178368)
