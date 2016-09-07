@@ -5,7 +5,7 @@
 The Swine Genome Sequencing Consortium ([SGSC](http://www.animalgenome.org/pig/genome/)) provides regular updates on the pig genome/annotation.
 
 ### Data collection & processing
-* Download [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/index) data in [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) format. This data set is part of a larger collection of trait mappings in animals called [Animal QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/index). Alternatively, the data set(s) can be accessed remotely via Animal QTLdb RESTful [API](http://www.animalgenome.org/QTLdb/API/) or [Ensembl](http://www.ensembl.org/Sus_scrofa/Info/WhatsNew?db=core#change_2210) (incl. traits?). (TODO)
+* Download [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/index) data in [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) format. This data set is part of a larger collection of trait mappings in animals called [Animal QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/index). Alternatively, the data set(s) can be accessed remotely via Animal QTLdb RESTful [API](http://www.animalgenome.org/QTLdb/API/) or [Ensembl](http://www.ensembl.org/Sus_scrofa/Info/WhatsNew?db=core#change_2210)'s Perl [API](http://www.ensembl.org/info/docs/Doxygen/variation-api/classBio_1_1EnsEMBL_1_1Variation_1_1DBSQL_1_1PhenotypeFeatureAdaptor.html#aa38da694f05cbf1af020b98780f34d63).
 
 Example lines in this GFF file:
 <pre>
