@@ -96,7 +96,7 @@ NC_010443.4	Gnomon	gene	13708	21219	.	-	.	ID=gene0;Dbxref=GeneID:100620291;Name=
 
 The _attributes_ field (9th column) contains cross-references to NCBI's Gene (e.g. GeneID: 100620291, gene symbol: LOC100620291) and Refseq(P) databases (e.g. accession: XM_005654318.1 or NP_008645.1).
 
-* Transform this GFF file into RDB and RDF graph.
+* Transform this GFF file into RDF graph.
 
 Feature types/counts present in the GFF file ('*' indicates non-standard feature key):
 
