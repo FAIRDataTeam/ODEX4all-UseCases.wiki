@@ -7,11 +7,12 @@ The Swine Genome Sequencing Consortium ([SGSC](http://www.animalgenome.org/pig/g
 ### Data collection & processing
 * Download [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/index) data in [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) format. This data set is part of a larger collection of trait mappings in animals called [Animal QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/index). Alternatively, the data set(s) can be accessed remotely via Animal QTLdb RESTful [API](http://www.animalgenome.org/QTLdb/API/), [Ensembl](http://www.ensembl.org/Sus_scrofa/Info/WhatsNew?db=core#change_2210)'s Perl [API](http://www.ensembl.org/info/docs/Doxygen/variation-api/classBio_1_1EnsEMBL_1_1Variation_1_1DBSQL_1_1PhenotypeFeatureAdaptor.html#aa38da694f05cbf1af020b98780f34d63) or [MySQL database dump](ftp://ftp.ensembl.org/pub/release-85/mysql/sus_scrofa_variation_85_102/).
 
-Example lines in this GFF file:
+Example line in this GFF file:
 <pre>
-Chr.17	Animal QTLdb	Reproduction_Association	 31195079	31195119		.	.	.	QTL_ID=31312;Name=Teat number;Abbrev=TNUM;PUBMED_ID=25104247;trait_ID=167;trait=Teat number;breed=large white,pietrain,Landrace;FlankMarkers=rs80961140;VTO_name=nipple quantity;CMO_name=teat number;Map_Type=Genome;Model=Mendelian;Test_Base=-;peak_cM=45.95;Significance=Significant;P-value=<0.05
-Chr.17	Animal QTLdb	Reproduction_Association	 43584654	43584694		.	.	.	QTL_ID=31313;Name=Teat number;Abbrev=TNUM;PUBMED_ID=25104247;trait_ID=167;trait=Teat number;breed=large white,pietrain,Landrace;FlankMarkers=rs80786594;VTO_name=nipple quantity;CMO_name=teat number;Map_Type=Genome;Model=Mendelian;Test_Base=-;peak_cM=64.20;Significance=Significant;P-value=<0.05
+Chr.1	Animal QTLdb	Meat_and_Carcass_Association	155977038	156168386	.	.	.	QTL_ID=10628;Name=Backfat at tenth rib;Abbrev=10RIBBFT;PUBMED_ID=12807784;trait_ID=7;trait=Backfat at tenth rib;FlankMarkers;VTO_name=subcutaneous adipose thickness;CMO_name=back fat thickness, 10th rib;Map_Type=Linkage;Model=Mendelian;peak_cM=76;Significance=Significant;P-value=<0.0001;Additive_Effect=0.06;gene_ID=397359;gene_IDsrc=NCBIgene
 </pre>
+
+See the corresponding [QTL](http://www.animalgenome.org/cgi-bin/QTLdb/SS/qdetails?QTL_ID=10628&submit=go) entry in the pigQTLdb. Note: The QTL symbol _10RIBBFT_ in this entry corresponds to Gene symbol _10RIBBFT_ of the NCBI's Gene database (Gene ID: [100529885](http://www.ncbi.nlm.nih.gov/gene/?term=100529885)); however, the GFF line above does not contain a reference to this gene but rather to Gene ID: [397359](http://www.ncbi.nlm.nih.gov/gene/?term=397359), which is a candidate gene [_MC4R_](http://www.ncbi.nlm.nih.gov/gene/?term=397359) for this entry. So, the million-dollar question is where does _10RIBBFT_ come from?
 
 There are 258 QTLs associated with the trait "teat number". Here is the distribution of QTLs across the chromosomes:
 
