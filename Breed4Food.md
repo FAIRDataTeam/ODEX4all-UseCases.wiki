@@ -150,6 +150,8 @@ Feature types/counts in the GFF files ('*' indicates non-standard feature key; '
    1 D_loop (*, D-loop)
 </pre>
 
+In total 1175376 features.
+
 `zcat ref_Sscrofa10.2_scaffolds.gff3.gz|grep -v '#'|cut -f 3|sort|uniq -c|sort -nr`
 
 <pre>
@@ -171,6 +173,8 @@ Feature types/counts in the GFF files ('*' indicates non-standard feature key; '
    1 D_loop
 </pre>
 
+In total 1180483 features.
+
 `zcat ref_Sscrofa10.2_top_level.gff3.gz|grep -v '#'|cut -f 3|sort|uniq -c|sort -nr`
 
 <pre>
@@ -191,4 +195,7 @@ Feature types/counts in the GFF files ('*' indicates non-standard feature key; '
    1 repeat_region
    1 D_loop
 </pre>
-Note: There are no introns and 3'/5' UTRs.
+
+In total 1175160 features.
+
+Note: The GFF files differ in the total numbers of features and do not contain _intron_ and [five_prime|tree_prime]_UTR features.
