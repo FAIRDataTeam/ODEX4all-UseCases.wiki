@@ -153,13 +153,13 @@ Feature types/counts in the GFF files ('*' indicates non-standard feature key):
 `zcat ref_Sscrofa10.2_scaffolds.gff3.gz|grep -v '#'|cut -f 3|sort|uniq -c|sort -nr`
 
 <pre>
-563942 exon <- !!!
-456477 CDS  <- !!!
+563942 exon (!)
+456477 CDS  (!)
 47405 mRNA
 43266 cDNA_match
 39488 gene
 16715 ncRNA
-9906 region <- !!!
+9906 region (!)
 2044 transcript
  501 tRNA
  343 primary_transcript
@@ -180,7 +180,7 @@ Feature types/counts in the GFF files ('*' indicates non-standard feature key):
 43266 cDNA_match
 39488 gene
 16715 ncRNA
-4583 region <- !!!
+4583 region (!)
 2044 transcript
  501 tRNA
  343 primary_transcript
