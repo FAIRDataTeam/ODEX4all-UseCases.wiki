@@ -94,7 +94,32 @@ NC_010443.4	RefSeq	region	1	315321322	.	+	.	ID=id0;Dbxref=taxon:9823;Name=1;bree
 NC_010443.4	Gnomon	gene	13708	21219	.	-	.	ID=gene0;Dbxref=GeneID:100620291;Name=LOC100620291;gbkey=Gene;gene=LOC100620291;gene_biotype=protein_coding;partial=true;start_range=.,13708
 </pre>
 
-The _attributes_ field (9th column) contains cross-references to NCBI's Gene (e.g. GeneID: 100620291, gene symbol: LOC100620291) and Refseq(P) databases (e.g. accession: XM_005654318.1 or NP_008645.1).
+The _attributes_ field (9th column) contains cross-references to NCBI's Gene (e.g. GeneID: 100620291, gene symbol: LOC100620291), Refseq(P) databases (e.g. accession: XM_005654318.1 or NP_008645.1) and PubMed (PMID: 11048919). The teat number trait is referred in 22 publications according to the GFF distribution of the pigQTLdb:
+
+`zcat qdwnld58435SMJG.txt.gz|grep nipple|perl -lne 'print "[PMID:$1](http://www.ncbi.nlm.nih.gov/pubmed/$1)" if /PUBMED_ID=(\d+)/'|sort -u`
+
+[PMID:11048919](http://www.ncbi.nlm.nih.gov/pubmed/11048919)
+[PMID:11167524](http://www.ncbi.nlm.nih.gov/pubmed/11167524)
+[PMID:11263822](http://www.ncbi.nlm.nih.gov/pubmed/11263822)
+[PMID:11583418](http://www.ncbi.nlm.nih.gov/pubmed/11583418)
+[PMID:12606397](http://www.ncbi.nlm.nih.gov/pubmed/12606397)
+[PMID:15537760](http://www.ncbi.nlm.nih.gov/pubmed/15537760)
+[PMID:16100052](http://www.ncbi.nlm.nih.gov/pubmed/16100052)
+[PMID:16293122](http://www.ncbi.nlm.nih.gov/pubmed/16293122)
+[PMID:17032781](http://www.ncbi.nlm.nih.gov/pubmed/17032781)
+[PMID:17498628](http://www.ncbi.nlm.nih.gov/pubmed/17498628)
+[PMID:18219525](http://www.ncbi.nlm.nih.gov/pubmed/18219525)
+[PMID:18651874](http://www.ncbi.nlm.nih.gov/pubmed/18651874)
+[PMID:19226448](http://www.ncbi.nlm.nih.gov/pubmed/19226448)
+[PMID:21108822](http://www.ncbi.nlm.nih.gov/pubmed/21108822)
+[PMID:22443659](http://www.ncbi.nlm.nih.gov/pubmed/22443659)
+[PMID:24456574](http://www.ncbi.nlm.nih.gov/pubmed/24456574)
+[PMID:24981054](http://www.ncbi.nlm.nih.gov/pubmed/24981054)
+[PMID:25104247](http://www.ncbi.nlm.nih.gov/pubmed/25104247)
+[PMID:25158056](http://www.ncbi.nlm.nih.gov/pubmed/25158056)
+[PMID:25178368](http://www.ncbi.nlm.nih.gov/pubmed/25178368)
+[PMID:26202474](http://www.ncbi.nlm.nih.gov/pubmed/26202474)
+[PMID:26830357](http://www.ncbi.nlm.nih.gov/pubmed/26830357)
 
 * Transform this GFF file into RDF graph.
 
