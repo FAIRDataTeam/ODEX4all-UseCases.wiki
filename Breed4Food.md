@@ -16,6 +16,16 @@ See the corresponding [QTL](http://www.animalgenome.org/cgi-bin/QTLdb/SS/qdetail
 
 The _attributes_ field (9th column) of the GFF file contains cross-references a.o. to [Vertebrate Trait Ontology](http://purl.bioontology.org/ontology/VT) (VTO) and [Clinical Measurement Ontology](http://purl.bioontology.org/ontology/CMO) (CMO). Unfortunately, VTO/CMO IDs (part of URIs) are missing, only the human-readable names are provided.
 
+Interestingly, the (embedded) GFF line returned for this [QTL](http://www.animalgenome.org/cgi-bin/QTLdb/SS/qdetails?QTL_ID=10628&submit=go) by the AnimalQTLdb API addresses some of the issues above:
+
+`curl "www.animalgenome.org/cgi-bin/QTLdb/API/ifetch?q=10628&s=pig&m=GFF"`
+
+<pre>
+...
+Chr1	Animal QTLdb	Association	155977038	156168386	.	qtlID=10628;name=Backfat at tenth rib;symbl=10RIBBFT;linkageMap=(76);flankMarkers=,,,,;pubmedID=12807784;traitClass=Meat_and_Carcass;vt=VT:1000135;lpt=;cmo=CMO:0000433
+...
+</pre>
+
 There are 258 QTLs associated with the trait "teat number". Here is the distribution of QTLs across the chromosomes:
 
 <pre>
