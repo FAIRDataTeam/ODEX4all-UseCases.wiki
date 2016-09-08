@@ -16,7 +16,7 @@ See the corresponding [QTL](http://www.animalgenome.org/cgi-bin/QTLdb/SS/qdetail
 
 The _attributes_ field (9th column) of the GFF file contains cross-references a.o. to [Vertebrate Trait Ontology](http://purl.bioontology.org/ontology/VT) (VTO) and [Clinical Measurement Ontology](http://purl.bioontology.org/ontology/CMO) (CMO). Unfortunately, VTO/CMO IDs (part of URIs) are missing, only the human-readable names are provided.
 
-Interestingly, the (embedded) GFF line returned for this [QTL](http://www.animalgenome.org/cgi-bin/QTLdb/SS/qdetails?QTL_ID=10628&submit=go) by the AnimalQTLdb API addresses some of the issues above:
+Interestingly, the (embedded) GFF line returned for this [QTL](http://www.animalgenome.org/cgi-bin/QTLdb/SS/qdetails?QTL_ID=10628&submit=go) by the AnimalQTLdb API differs from the GFF file ([issue #8](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues/8)) but addresses some of the above issues:
 
 `curl "www.animalgenome.org/cgi-bin/QTLdb/API/ifetch?q=10628&s=pig&m=GFF"`
 
