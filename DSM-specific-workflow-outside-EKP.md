@@ -26,20 +26,21 @@ These 35 genes are within the subset of these 107 gene list.
 ### Identifying concept id that are common in between terms "resistance to chemicals" and "butanol"
 
 #### resistance to chemicals
-                       Id EKP_Concept_Id                                      name
-1 resistance to chemicals          41742                         social resistance
-2 resistance to chemicals         640662                   tonga (geographic area)
-3 resistance to chemicals         702742                                      togo
-4 resistance to chemicals         831196 tryptophan 2,3-dioxygenase (homo sapiens)
-5 resistance to chemicals        1226570                          toxicity aspects
-6 resistance to chemicals        2862982                        resistance process
-7 resistance to chemicals        3079548                                  t0 stage
-8 resistance to chemicals        3449311            resistance (psychotherapeutic)
-9 resistance to chemicals        3461869                                 chemicals
+
+                           Id EKP_Concept_Id                                      name
+    1 resistance to chemicals          41742                         social resistance
+    2 resistance to chemicals         640662                   tonga (geographic area)
+    3 resistance to chemicals         702742                                      togo
+    4 resistance to chemicals         831196 tryptophan 2,3-dioxygenase (homo sapiens)
+    5 resistance to chemicals        1226570                          toxicity aspects
+    6 resistance to chemicals        2862982                        resistance process
+    7 resistance to chemicals        3079548                                  t0 stage
+    8 resistance to chemicals        3449311            resistance (psychotherapeutic)
+    9 resistance to chemicals        3461869                                 chemicals
 
 #### butanol
 
-       Id EKP_Concept_Id      name
-1 butanol         588040 1-butanol
-2 butanol        5225634  butanols
+           Id EKP_Concept_Id      name
+    1 butanol         588040 1-butanol
+    2 butanol        5225634  butanols
  
