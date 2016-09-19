@@ -1,7 +1,7 @@
 #Gut-commensals with a health benefit#
 
 ##Use case description#
-**Goal:** Identify novel relationships between gut-commensals and health benefits#
+**Goal:** Identify novel relationships between gut-commensals and health benefits
 
 **Workflow:** the query will start with a list of bacteria to find direct and indirect relations with a list of health benefits.
 
