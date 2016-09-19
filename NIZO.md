@@ -10,11 +10,12 @@
 Intermediate concepts relevant to this search: other bacteria and/or metabolites/food components.
 
 ![Indirect relations](https://cloud.githubusercontent.com/assets/22056309/18631734/fea99808-7e73-11e6-996e-bae762f74def.png)
+
 ![Zooming in on metabolite](https://cloud.githubusercontent.com/assets/22056309/18631736/01f13476-7e74-11e6-96aa-c0c7b31ec9dd.png)
 
 Possible extensions: bacterial metabolic pathways, human physiological pathways and genes. 
 
-
+![All possible](https://cloud.githubusercontent.com/assets/22056309/18631950/2fa40c26-7e75-11e6-89cc-de324d7b6285.png)
 
 **Search result output:** clickable HTML pages; interactive graph.
 
