@@ -1,31 +1,37 @@
 #Gut-commensals with a health benefit#
 
-##Use case description#
-**Goal:** Identify novel relationships between gut-commensals and health benefits
-![Gut health use case](https://cloud.githubusercontent.com/assets/22056309/18634025/8395accc-7e7f-11e6-9a42-b21a0101d9a1.png)
-Fig1.  Gut health use case
+##Background#
+The human body carries about 100 trillion microorganisms in its intestines, a number ten times greater than the total number of human cells in the body. These microorganisms perform several useful functions, such as fermenting unused energy substrates, training the immune system, preventing growth of harmful, pathogenic bacteria, regulating the development of the gut, producing vitamins for the host, such as vitamins B and K, and producing hormones to direct the host to store fats. In return, these microorganisms procure within the host a protected, nutrient-rich environment in which they can thrive.  
 
-**Workflow:** the query will start with a list of bacteria to find direct and indirect relations with a list of health benefits.
+An ever-growing number of studies have demonstrated that changes in the composition of our microbiomes correlate with numerous disease states, raising the possibility that manipulation of these communities could be used to treat disease. The gut microbiota has been implicated not only in diseases of the gastrointestinal tract but also in several extra-intestinal disorders, such as obesity, diabetes, and metabolic syndrome.  
+
+Key question to be addressed is which commensal bacteria and their metabolites may have a prebiotic or health improving function associated with gut health.  
+![Gut health use case](https://cloud.githubusercontent.com/assets/22056309/18634025/8395accc-7e7f-11e6-9a42-b21a0101d9a1.png)
+Fig.1  Gut health use case
+
+##Use case description#
+**Goal:** Identify novel relationships between gut-commensals and health benefits.  
+
+**Workflow:** the query will start with a list of bacteria to find direct (Fig.2) and indirect (Fig.3) relations with a list of health benefits.  
+Intermediate concepts relevant to this search: other bacteria and/or metabolites/food compound (Fig.4).  
+Possible extensions: bacterial metabolic pathways, human physiological pathways and genes (Fig.5).  
+
+**Search result output:** clickable HTML pages; interactive graph.  
+
+**Additional functionality:** an automated search and reporting system generating state-of-the-art overviews on a regular basis supplemented with an alerting system of new findings.  
 
 ![Direct relations](https://cloud.githubusercontent.com/assets/22056309/18631727/f9570a16-7e73-11e6-8acb-f7b4b0e4fe3e.png)
 Fig.2  Direct relations scheme
 
-Intermediate concepts relevant to this search: other bacteria and/or metabolites/food components.
 ![Indirect relations](https://cloud.githubusercontent.com/assets/22056309/18631734/fea99808-7e73-11e6-996e-bae762f74def.png)
 Fig.3  Indirect relations scheme
 
-Zooming in on the intermediate concept 'metabolite/food component'.
+Zooming in on Figure 3, Figure 4 shows an overview of the metabolites and associated metabolic pathways, foods, human genes and pathways (including the relevant data sources). 
 ![Zooming in on metabolite](https://cloud.githubusercontent.com/assets/22056309/18633568/3d8bb02a-7e7d-11e6-92a6-8726e5e2543d.png)
-Fig.4  Mapping of metabolite/food component data
-
-Possible extensions: bacterial metabolic pathways, human physiological pathways and genes. 
+Fig.4  Linking metabolite/food compound data
 
 ![All possible](https://cloud.githubusercontent.com/assets/22056309/18631950/2fa40c26-7e75-11e6-89cc-de324d7b6285.png)
-Fig.5  Great scheme of all
-
-**Search result output:** clickable HTML pages; interactive graph.
-
-**Additional functionality:** an automated search and reporting system generating state-of-the-art overviews on a regular basis supplemented with an alerting system of new findings.
+Fig.5  The bigger picture
 
 ##Pilot workflow#
 A pilot workflow (old EKP API) was generated to search for relations between 10 commensal and 6 health benefit terms. These input terms were automatically mapped to concepts in EKP and the workflow resulted in two direct relations. For comparison, co-occurrence text-mining revealed 16 relations between 10 commensals and 4 (out of the 6) health benefit terms in Medline abstracts. Possible explanations for the different result:
