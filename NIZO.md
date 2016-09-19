@@ -4,8 +4,17 @@
 **Goal:** Identify novel relationships between gut-commensals and health benefits#
 
 **Workflow:** the query will start with a list of bacteria to find direct and indirect relations with a list of health benefits.
+
+![Direct relations](https://cloud.githubusercontent.com/assets/22056309/18631727/f9570a16-7e73-11e6-8acb-f7b4b0e4fe3e.png)
+
 Intermediate concepts relevant to this search: other bacteria and/or metabolites/food components.
+
+![Indirect relations]()
+![Zooming in on metabolite]()
+
 Possible extensions: bacterial metabolic pathways, human physiological pathways and genes. 
+
+
 
 **Search result output:** clickable HTML pages; interactive graph.
 
