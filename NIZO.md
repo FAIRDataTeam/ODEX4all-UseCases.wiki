@@ -6,16 +6,20 @@
 **Workflow:** the query will start with a list of bacteria to find direct and indirect relations with a list of health benefits.
 
 ![Direct relations](https://cloud.githubusercontent.com/assets/22056309/18631727/f9570a16-7e73-11e6-8acb-f7b4b0e4fe3e.png)
+Fig.1  Direct relations scheme
 
 Intermediate concepts relevant to this search: other bacteria and/or metabolites/food components.
-
 ![Indirect relations](https://cloud.githubusercontent.com/assets/22056309/18631734/fea99808-7e73-11e6-996e-bae762f74def.png)
+Fig.2  Indirect relations scheme
 
+Zooming in on the intermediate concept 'metabolite/food component'.
 ![Zooming in on metabolite](https://cloud.githubusercontent.com/assets/22056309/18631736/01f13476-7e74-11e6-96aa-c0c7b31ec9dd.png)
+Fig.3  Mapping of metabolite/food component data
 
 Possible extensions: bacterial metabolic pathways, human physiological pathways and genes. 
 
 ![All possible](https://cloud.githubusercontent.com/assets/22056309/18631950/2fa40c26-7e75-11e6-89cc-de324d7b6285.png)
+Fig.4  Great scheme of all
 
 **Search result output:** clickable HTML pages; interactive graph.
 
