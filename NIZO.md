@@ -2,7 +2,7 @@
 
 ##Use case description#
 **Goal:** Identify novel relationships between gut-commensals and health benefits
-![Gut health use case](https://cloud.githubusercontent.com/assets/22056309/18633868/af0a8888-7e7e-11e6-9965-f9a108fc32e4.png)
+![Gut health use case](https://cloud.githubusercontent.com/assets/22056309/18634025/8395accc-7e7f-11e6-9a42-b21a0101d9a1.png)
 Fig1.  Gut health use case
 
 **Workflow:** the query will start with a list of bacteria to find direct and indirect relations with a list of health benefits.
