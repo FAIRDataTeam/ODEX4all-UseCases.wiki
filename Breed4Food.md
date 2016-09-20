@@ -126,17 +126,13 @@ Note: Use of non-standard _feature types_ (keys) in the 3rd column (see DDBJ/ENA
 These features could be mapped to _misc_feature_ key.
 
 * Download pig (_Sus scrofa_, assembly Sscrofa10.2) genome annotation in GFF from the NCBI's Genome database.
-There are different download URLs:
-[1](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF_000003025.5_Sscrofa10.2/GCF_000003025.5_Sscrofa10.2_genomic.gff.gz),
-[2](ftp://ftp.ncbi.nlm.nih.gov/genomes/Sus_scrofa/GFF/). Alternatively, use genome annotations directly in RDF from [Ensembl](ftp://ftp.ensembl.org/pub/release-83/rdf). Note: How similar/different are these data sets?
+There are two different download URLs for the GFFs. Alternatively, use genome annotations directly in RDF from [Ensembl](ftp://ftp.ensembl.org/pub/release-83/rdf). Note: How similar/different are these data sets?
 
-Example lines in the GFF file:
+Example lines in the GFF file [[1](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF_000003025.5_Sscrofa10.2/GCF_000003025.5_Sscrofa10.2_genomic.gff.gz),[2](ftp://ftp.ncbi.nlm.nih.gov/genomes/Sus_scrofa/GFF/ref_Sscrofa10.2_top_level.gff3.gz)]:
 <pre>
 NC_010443.4	RefSeq	region	1	315321322	.	+	.	ID=id0;Dbxref=taxon:9823;Name=1;breed=mixed;chromosome=1;gbkey=Src;genome=chromosome;mol_type=genomic DNA
 NC_010443.4	Gnomon	gene	13708	21219	.	-	.	ID=gene0;Dbxref=GeneID:100620291;Name=LOC100620291;gbkey=Gene;gene=LOC100620291;gene_biotype=protein_coding;partial=true;start_range=.,13708
 </pre>
-
-The _attributes_ field (9th column) contains cross-references to NCBI's Gene (e.g. GeneID: 100620291, gene symbol: LOC100620291) and Refseq(P) databases (e.g. accession: XM_005654318.1 or NP_008645.1).
 
 * Transform this GFF file into RDF graph.
 
@@ -165,39 +161,16 @@ Feature types/counts in the GFF files ('*' indicates non-standard feature key; '
 
 In total 1175376 features.
 
-`zcat ref_Sscrofa10.2_scaffolds.gff3.gz|grep -v '#'|cut -f 3|sort|uniq -c|sort -nr`
-
-<pre>
-563942 exon (!)
-456477 CDS  (!)
-47405 mRNA
-43266 cDNA_match
-39488 gene
-16715 ncRNA
-9906 region (!)
-2044 transcript
- 501 tRNA
- 343 primary_transcript
- 290 match
-  91 V_gene_segment
-   9 C_gene_segment
-   4 rRNA
-   1 repeat_region
-   1 D_loop
-</pre>
-
-In total 1180483 features.
-
 `zcat ref_Sscrofa10.2_top_level.gff3.gz|grep -v '#'|cut -f 3|sort|uniq -c|sort -nr`
 
 <pre>
-563942 exon
-456477 CDS
+563942 exon (!)
+456477 CDS (!)
 47405 mRNA
 43266 cDNA_match
 39488 gene
 16715 ncRNA
-4583 region (!)
+4583 region
 2044 transcript
  501 tRNA
  343 primary_transcript
@@ -211,4 +184,4 @@ In total 1180483 features.
 
 In total 1175160 features.
 
-Note: The GFF files differ in the total numbers of features. This begs the question of which one to use. Moreover, none of these files contain _intron_ and _[five_prime|tree_prime]_UTR_ feature types.
+Note: The GFF files differ in the total numbers of features. This begs the question of which one to use (both NCBI genome build: Sscrofa10.2 and accession: GCF_000003025.5, annotation release ?/105) Moreover, none of these files contain _intron_ and _[five_prime|tree_prime]_UTR_ feature types.
