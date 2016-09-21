@@ -112,7 +112,7 @@ Note: Use of non-standard _feature types_ (keys) in the 3rd column (see DDBJ/ENA
 <pre>
  321 Meat_and_Carcass_QTL
   96 Meat_and_Carcass_eQTL
-  73 Reproduction_QTL
+  73 Reproduction_QTL *
   60 Meat_and_Carcass_Association
   51 Production_QTL
   46 Health_QTL
@@ -120,10 +120,10 @@ Note: Use of non-standard _feature types_ (keys) in the 3rd column (see DDBJ/ENA
   21 Health_Association
   15 Exterior_Association
   14 Production_Association
-   9 Reproduction_Association
+   9 Reproduction_Association *
 </pre>
 
-These features could be mapped to _misc_feature_ key.
+These features could be mapped to _misc_feature_ FT key. Feature types indicated with '*' are associated with the trait of interest.
 
 * Download pig (_Sus scrofa_, assembly Sscrofa10.2) genome annotation in GFF from the NCBI's Genome database.
 There are two different download URLs for the GFFs. Alternatively, use genome annotations directly in RDF from [Ensembl](ftp://ftp.ensembl.org/pub/release-83/rdf). Note: How similar/different are these data sets?
