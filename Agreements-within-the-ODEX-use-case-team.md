@@ -27,8 +27,7 @@ Nov: VLPB, Bayer
 Dec: Text-mined data  
 	
 - Status 
-
-	
+![](https://cloud.githubusercontent.com/assets/22056309/19120322/b8895d70-8b22-11e6-993d-9602e099fccf.png)
 Of note, Euretos is updating the data integration street. Integration of our data sources will be done next week. 
 	
 - Received first documentation on data sources to be integrated (needs to be checked with Arnold/Egon?)  
