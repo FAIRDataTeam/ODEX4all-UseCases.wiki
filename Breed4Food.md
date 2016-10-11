@@ -1,5 +1,3 @@
-# Breed4Food use case
-
 **Goal:** Integrate genomic/phenotypic data to rank candidate genes associated with the number of teats in (domesticated) pig.
 
 The Swine Genome Sequencing Consortium ([SGSC](http://www.animalgenome.org/pig/genome/)) provides regular updates on the pig genome/annotation.
