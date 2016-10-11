@@ -1,6 +1,6 @@
 **Goal:** Integrate genomic/phenotypic data to rank candidate genes associated with the number of teats in pig (_Sus scrofa_).
 
-The Swine Genome Sequencing Consortium ([SGSC](http://www.animalgenome.org/pig/genome/)) provides regular updates on the pig genome/annotation.
+For regular updates on the pig genome/annotation see the [website](http://www.animalgenome.org/pig/genome/) of the Swine Genome Sequencing Consortium.
 
 ### Data collection & processing
 * Download the [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/download?file=gbpSS_10.2) data in [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) format. This data set is part of a larger collection of trait mappings in animals called [Animal QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/index).
