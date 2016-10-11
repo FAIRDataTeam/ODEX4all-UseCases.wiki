@@ -6,4 +6,4 @@
 ### [Limagrain](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Limagrain)
 ### [Bayer Crop Science](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Bayer-Crop-Science)
 ### [VLPB](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/VLPB)
-### [Other](https://github.com/DTL-FAIRData/wiki/Other)
+### [Other](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Other)
