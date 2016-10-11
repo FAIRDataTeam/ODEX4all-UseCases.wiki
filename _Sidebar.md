@@ -1,4 +1,4 @@
-* [DSM](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/DSM-specific-workflow-outside-EKP)
+* [DSM](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/DSM)
 * [NIZO](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/NIZO)
 * [Breed4Food](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food)
 * [Roche](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Roche)
