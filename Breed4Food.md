@@ -3,7 +3,7 @@
 The Swine Genome Sequencing Consortium ([SGSC](http://www.animalgenome.org/pig/genome/)) provides regular updates on the pig genome/annotation.
 
 ### Data collection & processing
-* Download the [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/download?file=gbpSS_10.2) data in [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) format. This data set is part of a larger collection of trait mappings in animals called [Animal QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/index). Alternatively, the data set(s) can be accessed remotely via Animal QTLdb RESTful [API](http://www.animalgenome.org/QTLdb/API/), [Ensembl](http://www.ensembl.org/Sus_scrofa/Info/WhatsNew?db=core#change_2210)'s Perl [API](http://www.ensembl.org/info/docs/Doxygen/variation-api/classBio_1_1EnsEMBL_1_1Variation_1_1DBSQL_1_1PhenotypeFeatureAdaptor.html#aa38da694f05cbf1af020b98780f34d63) or [MySQL database dump](ftp://ftp.ensembl.org/pub/release-85/mysql/sus_scrofa_variation_85_102/).
+* Download the [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/download?file=gbpSS_10.2) data in [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) format. This data set is part of a larger collection of trait mappings in animals called [Animal QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/index).
 
 Example line in this GFF file:
 <pre>
@@ -14,7 +14,7 @@ See the corresponding [QTL](http://www.animalgenome.org/cgi-bin/QTLdb/SS/qdetail
 
 The _attributes_ field (9th column) of the GFF file contains cross-references a.o. to [Livestock Product Trait Ontology](https://bioportal.bioontology.org/ontologies/LPT) (LPT, [issue #15](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues/15)), [Vertebrate Trait Ontology](http://obofoundry.org/ontology/vt.html) (VT, [issue #16](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues/16)) and [Clinical Measurement Ontology](http://obofoundry.org/ontology/cmo.html) (CMO, [issue #17](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues/17)). Unfortunately, LPT/VT/CMO IDs (part of URIs) are not provided along the human-readable names.
 
-Interestingly, the (embedded) GFF line returned for this [QTL](http://www.animalgenome.org/cgi-bin/QTLdb/SS/qdetails?QTL_ID=10628&submit=go) by the AnimalQTLdb API differs from the GFF file ([issue #8](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues/8)) but addresses some of the above issues:
+Note: When using the [Animal QTLdb API](http://www.animalgenome.org/QTLdb/API/) the GFF line returned for this [QTL](http://www.animalgenome.org/cgi-bin/QTLdb/SS/qdetails?QTL_ID=10628&submit=go) differs from the GFF file ([issue #8](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues/8)):
 
 `curl "www.animalgenome.org/cgi-bin/QTLdb/API/ifetch?q=10628&s=pig&m=GFF"`
 
@@ -103,8 +103,6 @@ Note: PMID:24981054 includes suppl. tables in MS Excel files:
 [list of genes in QTLs](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4092218/bin/12864_2013_6221_MOESM1_ESM.xlsx) (Ensembl gene IDs),
 [QTL studies](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4092218/bin/12864_2013_6221_MOESM2_ESM.xlsx) (N=19 instead of 22!)
 
-* Transform this GFF file to [RDF](https://www.w3.org/TR/rdf11-concepts/) graph using e.g. the [SIGA.py](https://github.com/NLeSC/candYgene) or [OpenRefine](http://openrefine.org/).
-
 Note: Use of non-standard _feature types_ (keys) in the 3rd column (see DDBJ/ENA/GenBank [Feature Table Definition](http://www.insdc.org/) for  reference), namely
 
 <pre>
@@ -122,6 +120,8 @@ Note: Use of non-standard _feature types_ (keys) in the 3rd column (see DDBJ/ENA
 </pre>
 
 These features could be mapped to _misc_feature_ FT key. Feature types indicated with '*' are associated with the trait of interest.
+
+* Data cleaning & transformation into [RDF](https://www.w3.org/TR/rdf11-concepts/) graph using [OpenRefine](http://openrefine.org/) and [Virtuoso R2RML processor](http://docs.openlinksw.com/virtuoso/r2rml/).
 
 * Download pig (_Sus scrofa_, assembly Sscrofa10.2) genome annotation in GFF from the NCBI's Genome database.
 There are two different download URLs for the GFFs. Alternatively, use genome annotations directly in RDF from [Ensembl](ftp://ftp.ensembl.org/pub/release-83/rdf). Note: How similar/different are these data sets?
