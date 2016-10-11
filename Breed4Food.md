@@ -1,4 +1,4 @@
-**Goal:** Integrate genomic/phenotypic data to rank candidate genes associated with the number of teats in (domesticated) pig.
+**Goal:** Integrate genomic/phenotypic data to rank candidate genes associated with the number of teats in pig (_Sus scrofa_).
 
 The Swine Genome Sequencing Consortium ([SGSC](http://www.animalgenome.org/pig/genome/)) provides regular updates on the pig genome/annotation.
 
