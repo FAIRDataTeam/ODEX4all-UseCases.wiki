@@ -16,6 +16,8 @@ download date/time: 26-09-2016
 
 distribution format: GFF3, https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md
 
+checksum md5:
+
 Data record metadata
 --------------------
 
