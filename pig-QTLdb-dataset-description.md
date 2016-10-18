@@ -31,6 +31,7 @@ Column 1 "seqid": pig chromosome numbers (e.g. Chr.[0-9,X,Y)], mandatory
 Note: Link the chromosome numbers to RefSeq accessions (e.g. Chr.1 -> NC_010443)
 
 Column 2 "source": data source name (Animal QTLdb), mandatory
+
 Column 3 "type": association/QTL type, optional
 Note: Use of non-standard feature types in this field (e.g. Reproduction_Association) that group QTLs into categories.
 
