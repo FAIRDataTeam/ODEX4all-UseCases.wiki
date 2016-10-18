@@ -1,7 +1,7 @@
 Data set/catalog level metadata (use e.g. DCAT)
 ----------------------------------------------
  
-dataset title: Pig QTLdb
+dataset title: pig QTLdb
 
 dataset description: Pig Quantitative Trait Locus (QTL) Database (Pig QTLdb), which is part of the Animal QTLdb, contains pig QTL and association data curated from published data. The database is designed to facilitate the process for users to compare, confirm, and locate the most plausible location for genes responsible for quantitative traits important to pig production.
 
