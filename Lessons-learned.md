@@ -11,4 +11,4 @@
 
 * Have engineers involved in detailed workflow and data sources planning from the start
 
-* Data preparation for ingestion is laborious
+* Data preparation for ingestion/integration is laborious
