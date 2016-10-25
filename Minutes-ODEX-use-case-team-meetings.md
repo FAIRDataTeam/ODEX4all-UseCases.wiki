@@ -1,3 +1,43 @@
+##Minutes meeting on 26-10-2016 
+Arnold, Anand, Wytze, and Anneke at DTL
+
+####Agenda
+Agenda points in **bold** need thorough discussion
+
+Start 10.30 am
+
+Announcements (15')  
+1. IOS Press  
+2. SPOT visualization  
+3. Data integration (status, documentation)  
+4. Planning December  
+5. ORKA  
+
+Updates use cases we work on:  
+1. Roche (15')  
+2. NIZO (15')  
+3. B4F (15')  
+4. VLPB (15')  
+5. DSM (15')  
+**6. Limagrain (25')**  
+**7. Text-mining plan (VLPB? Bayer?) (25')**  
+
+Other points related to workflows (40')  
+**1. Workflow refinement**  
+2. New concepts: final guideline  
+**3. Updating scheme: proposal**  
+4. Documenting/Reporting Github  
+5. Partner contact (content team, partner meeting, planning)  
+6. Data output/visualization  
+
+Other?   
+
+We aim to finish the meeting around 13.30  
+15.30 - 17.00 Telco with Bayer (unfortunately the only time slot possible)  
+
+
+__________________________________________________________________________________________________________________________
+
 ##Minutes meeting on 05-10-2016
 Anand, Anneke and Wytze by Skype
 
