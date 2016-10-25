@@ -18,7 +18,7 @@ Updates use cases we work on:
 2. NIZO (15')  
 3. B4F (15')  
 4. VLPB (15')  
-5. DSM (15')  
+**5. DSM (25')**  
 **6. Limagrain (25')**  
 **7. Text-mining plan (VLPB? Bayer?) (25')**  
 
