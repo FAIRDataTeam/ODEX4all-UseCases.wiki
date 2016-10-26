@@ -1,6 +1,120 @@
 ##Minutes meeting on 26-10-2016 
 Arnold, Anand, Wytze, and Anneke at DTL
 
+Agenda points in *italics* will be dealt with in the next meeting
+
+####Announcements  
+
+IOS Press  
+Deadline for detailed use case description and content expert communicated to Astrid.  
+
+SPOT visualization  
+Network visualization is added, infrastructure updated. Anand will be updated tomorrow. Further developments will not take ODEX budget.  
+
+Data integration (status, documentation)  
+Delayed, postponed every time. NIZO and DSM usecases can run into problems. Communicate with Albert/Luiz and the respective partners. Data will be ingested over the weekend and NOT wait for complete VLPB data sources set (no decision yet on OMA/Ensembl COMPARA).  
+
+PigQTLdb data import document serves as a template (heading and descriptions added), standard is not possible for different data sources formats. No further detailed discussions. Docs provided by Aram will be carefully read and checked and amendments should be communicated with Aram. Docs are checked by use case/workflow owner. **Anneke** to send docs DSM data sources (when received from Aram) as well as HumanCyc doc to Anand.  
+
+**Anneke** to ask Aram for data ingestion reports  (unitesting).  
+
+Planning December  
+Wytze: no holidays  
+Anand: last 2 wks Dec/2 wks Jan  
+Arnold: last 2 wks Dec  
+Anneke: last wk of Dec  
+
+ORKA  
+Triple annotator (ODEX product). Availability and use will be discussed with partners interested (Bayer, VLPB) at partner meeting.  
+
+####Updates use cases we work on:  
+
+Roche  
+Research question redefined. Target genes - diseases. Output from EKP target identification workflow for confirmed targets, random genes - random diseases set. Not completely clear yet how all measures (eg functional association, drugability, are calculated). **Anand/Arnold** will discuss machine learning techniques with Wytze after meeting.  
+
+NIZO  
+Wytze showed first output results of workflow for direct and indirect interactions.  
+Next, start discussing refinement steps (filtering etc.) also with Aram  
+SPOT: no possibility to display provenance (PubmedID, source and evidence)  
+Code: blocks with wrapper -> Taverna for biologist to play around without having to work with the code  
+
+B4F  
+Arnold: PigQTLdb (GFF) using OpenRefine. Next, Ensembl (all annotations genes, functions, orthologs, disease associations) and proprietary GWAS data (different breeds) (Virtuoso only).  
+
+VLPB  
+Arnold: Virtuoso 3 months to add SGN (GFF, mappings to UniProt missing). Generated for CandyGene project. Currently, 3 graphs: SGN HEINZ and wild tomato, Ensembl HEINZ (no wild tomato available). Could be cross-mapped through the genetic markers. Next, Ensembl - UniProt - links out anywhere. Phenotype data will be the mutation database (TGRC, micro_tom mutants).  
+- Ranking (set enrichment) outside Virtuoso  
+- Visualization tool for network is available  
+- Interface only if there is time left  
+- To be documented  
+RijkZwaan (former collegue of Arnold) is working on Semantic web, interested in a training. How this has been built? how to add proprietary data?  
+
+Wytze: when is workflow output feasible? Building knowledge base instead of creating workflow output. Is it not too much?  
+Discussion: present it as a generic platform to other partners. Different subjects, different (technical) solutions. It's a learning process and we are educating the partners about linked data (integration). Euretos cut corners, because of the semantics, deliver earlier.  
+Lessons learned: think big, act small (lots of nice to haves, but choices have to be made). This is recognized by VLPB and they are happy with plan B (Virtuoso and table mining instead of text-mining).  
+
+DSM  
+Research question: how do these genes have a role in butanol-1 tolerance.  
+Anand used: Jupiter Notebook, Python (infrastructure and notebook), R (analysis)  
+- Downstream analysis SPOT, exploratory analysis with network graph  
+- R wrapper around EKP - possible to make a library out of it? Put it in CWL (turn into machine readable)  
+- Composite concept -> use intersections  
+- Data sources: STRINGdb -> put in all  
+- Refinements:  
+Wytze: don't search with free text  
+look at code together before consulting Aram. Inform partner after meeting with Aram.  
+
+Limagrain  
+Anand showed flowchart for patent-mining workflow  
+Prior art set = collection of TR abstracts  
+Search within patents (pattern matching)  
+Date is important  
+Text-mining: normalise the terms (stemming etc)  
+Generate doc - term matrix in two weeks  
+Validation will be done by Limagrain  
+Possible extensions: EKP or journal articles for prior art database. Ontology mapping is nice to have.  
+
+Text-mining plan  
+Text-mining will be done for the Limagrain use case. If results are added to the KP (nice to have), the search terms will be mapped to ontologies later. In principle, the text-mining and analysis of the results will be done outside ODEX KP and  for that reason we will use the keywords provided by Limagrain and not ontology terms at the start.  
+
+Text-mining was communicated as outside the scope of the project. Textminig for B4F, NIZO and DSM was deprioritised (without opposition of partners).  
+
+Text-mining was discussed last week with VLPB. Text-mining will be replaced with table mining (more relevant). Text-mining terms collected by VLPB will be used to select relevant papers, identify traits in the tables? Gold standard?  
+
+Textmining to be discussed with Bayer: table mining will be proposed (QTLs: Gramene, textmining: STRING?)  
+
+Engineers are no curators  
+Set up text-mining pipeline as general as possible  
+
+####Other points related to workflows  
+
+Workflow refinement  
+How to deal with many different questions - through very flexible interface to EKP/data set. **Anand/Arnold** set up meeting with Wytze with eScience to discuss this.  
+
+*New concepts: final guideline*  
+*-> tbd next meeting*  
+
+Updating scheme: proposal  
+Proposal to run the update every Monday morning. Run scripts every week before updates. **Wytze** will contact Aram.  
+
+*Documenting/Reporting Github*  
+*-> tbd next meeting*  
+
+*Partner contact (content team, partner meeting, planning)*  
+*-> tbd next meeting*  
+
+*Data output/visualization*  
+*-> tbd next meeting*  
+
+####Other?  
+
+Extension: if there is no budget left, Wytze will stop working on the project from March 1. eScience engineers work all possible hours on ODEX.  
+
+Division of tasks, overflow of meetings: agreed upon two-weekly focussed meetings, alternating Skype and f2f. Discuss use cases plenary.  
+ 
+
+
+
 ####Agenda
 Agenda points in **bold** need thorough discussion
 
