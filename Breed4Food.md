@@ -127,7 +127,7 @@ These features could be mapped to _misc_feature_ FT key. Feature types indicated
 * Data cleaning & transformation into [RDF](https://www.w3.org/TR/rdf11-concepts/) graph using [OpenRefine+RDF extension](http://openrefine.org/) and/or [Virtuoso R2RML processor](http://docs.openlinksw.com/virtuoso/r2rml/).
 
 * Download pig (_Sus scrofa_, assembly Sscrofa10.2) genome annotation in GFF from the NCBI's Genome database.
-There are two different download URLs for the GFFs. Alternatively, use genome annotations directly in RDF from [Ensembl](ftp://ftp.ensembl.org/pub/release-83/rdf). Note: How similar/different are these data sets?
+There are two different download URLs for the GFFs. Alternatively, use genome annotations directly in RDF distribution from [Ensembl](ftp://ftp.ensembl.org/pub/current_rdf/sus_scrofa/). Note: How similar/different are these data sets?
 
 Example lines in the GFF file [[1](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF_000003025.5_Sscrofa10.2/GCF_000003025.5_Sscrofa10.2_genomic.gff.gz),[2](ftp://ftp.ncbi.nlm.nih.gov/genomes/Sus_scrofa/GFF/ref_Sscrofa10.2_top_level.gff3.gz)]:
 <pre>
@@ -186,3 +186,5 @@ In total 1175376 features.
 In total 1175160 features.
 
 Note: The GFF files differ in the total numbers of features. This begs the question of which one to use (both NCBI genome build: Sscrofa10.2 and accession: GCF_000003025.5, annotation release ?/105) Moreover, none of these files contain _intron_ and _[five_prime|tree_prime]_UTR_ feature types.
+
+* Download the pig genome RDF graph from [Ensembl](ftp://ftp.ensembl.org/pub/current_rdf/sus_scrofa/).
