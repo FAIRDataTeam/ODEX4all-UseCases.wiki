@@ -124,7 +124,7 @@ Note: Use of non-standard _feature types_ (keys) in the 3rd column (see DDBJ/ENA
 
 These features could be mapped to _misc_feature_ FT key. Feature types indicated with '*' are associated with the trait of interest.
 
-* Data cleaning & transformation into [RDF](https://www.w3.org/TR/rdf11-concepts/) graph using [OpenRefine](http://openrefine.org/) and [Virtuoso R2RML processor](http://docs.openlinksw.com/virtuoso/r2rml/).
+* Data cleaning & transformation into [RDF](https://www.w3.org/TR/rdf11-concepts/) graph using [OpenRefine+RDF extension](http://openrefine.org/) and/or [Virtuoso R2RML processor](http://docs.openlinksw.com/virtuoso/r2rml/).
 
 * Download pig (_Sus scrofa_, assembly Sscrofa10.2) genome annotation in GFF from the NCBI's Genome database.
 There are two different download URLs for the GFFs. Alternatively, use genome annotations directly in RDF from [Ensembl](ftp://ftp.ensembl.org/pub/release-83/rdf). Note: How similar/different are these data sets?
