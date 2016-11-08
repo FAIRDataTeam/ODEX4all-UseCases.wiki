@@ -189,7 +189,7 @@ Note: The GFF files differ in the total numbers of features. This begs the quest
 
 * Download the pig genome annotations in RDF from [Ensembl](ftp://ftp.ensembl.org/pub/current_rdf/sus_scrofa/) (release 86).
 
-Note: The numbers of feature types differ significantly from the GFF files above.
+Note: The numbers of [SO](http://www.sequenceontology.org/) feature types differ significantly from the GFF files above.
 <pre><code>209609	exon
 25511	mRNA
 21607	protein_coding_gene
