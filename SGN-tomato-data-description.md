@@ -233,6 +233,38 @@ Release/version: ?
 
 Release issue date: 08-10-2014
 
-Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) (missing `gff-version` pragma)
+Distribution format: [GFF](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) (missing `gff-version` pragma)
 
 MD5 checksum: `047c9b3b8ed0bd0f813bd897e502529b`
+
+5. Data record metadata
+--------------------
+
+Example:
+
+<pre><code>Spenn-ch12      sgn_markers     match   2621812 2622049 .       +       .       Alias=SGN-M1347;ID=T0028;Note=marker name(s): T0028 SGN-M1347 |identity=99.58|escore=2e-126</code></pre>
+
+Column 1 "seqid": chromosome numbers (e.g. Spenn-ch00..ch12), mandatory
+
+Column 2 "source": data source (constant: sgn_markers), mandatory
+
+Column 3 "type": feature type `match` (although `variant` would be more correct)
+
+Column 4 "start": start coordinate of the feature, mandatory
+
+Column 5 "end": end coordinate of the feature, mandatory
+
+Column 6 "score": not relevant
+
+Column 7 "strand": not relevant
+
+Column 8 "phase": not relevant
+
+Column 9 "attributes": contains _key_=value pairs separated by `;`
+
+   * _ID_: marker ID (e.g. T0028), mandatory
+
+   * _Alias_ : alternative name for the marker (e.g. SGN-M1347)
+
+
+
