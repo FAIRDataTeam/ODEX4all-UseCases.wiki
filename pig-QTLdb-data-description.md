@@ -1,4 +1,4 @@
-Data set/catalog level metadata
+Data set metadata
 ----------------------------------------------
  
 dataset title: pig QTLdb
