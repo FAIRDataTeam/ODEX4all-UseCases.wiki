@@ -31,9 +31,9 @@ SL2.50ch00	ITAG_eugene	exon	16437	17275	.	+	.	ID=exon:Solyc00g005000.2.1.1;Paren
 
 GFF3 files are nine-column, tab-delimited, plain text files:
 
-Column 1 "seqid": tomato chromosome numbers (e.g. SL2.50ch00..ch12), mandatory
+Column 1 "seqid": chromosome numbers (e.g. SL2.50ch00..ch12), mandatory
 
-Note: Link the chromosomes to [ENA](http://www.ebi.ac.uk/ena/data/view/GCA_000188115.2)/[GenBank](https://www.ncbi.nlm.nih.gov/nuccore/AEKE00000000.2) accessions (e.g. SL2.50ch01 -> [CM001064.2](http://www.ebi.ac.uk/ena/data/view/CM001064.2)).
+   * Note: Link the chromosomes to [ENA](http://www.ebi.ac.uk/ena/data/view/GCA_000188115.2)/[GenBank](https://www.ncbi.nlm.nih.gov/nuccore/AEKE00000000.2) accessions (e.g. SL2.50ch01 -> [CM001064.2](http://www.ebi.ac.uk/ena/data/view/CM001064.2)).
 
 Column 2 "source": data source (constant: ITAG_eugene, refers to [Eugene](http://eugene.toulouse.inra.fr/) gene predictor), mandatory
 
@@ -87,7 +87,7 @@ Example:
 
 <pre><code>SL2.50ch00	ITAG_sgn_markers	match	3999461	4000061	0.989	-	.	Alias=SGN-M676;ID=gene1_0-i2;Name=SSR3;Note=marker name(s): SSR3%2C SGN-M676;Target=SGN-M676 1 601 +</code></pre>
 
-Column 1 "seqid": tomato chromosome numbers (e.g. SL2.50ch00..ch12), mandatory
+Column 1 "seqid": chromosome numbers (e.g. SL2.50ch00..ch12), mandatory
 
 Column 2 "source": data source (constant: ITAG_sgn_markers), mandatory
 
@@ -138,7 +138,7 @@ Example:
 
 <pre><code>SL2.50ch00	ITAG_sgn_markers	match	16728330	16728330	.	+	.	ID=solcap_snp_sl_100476;Name=solcap_snp_sl_100476;Alias=solcap_snp_sl_100476;Note=marker name(s): solcap_snp_sl_100476;Target=solcap_snp_sl_100476 1 1 +</code></pre>
 
-Column 1 "seqid": tomato chromosome numbers (e.g. SL2.50ch00..ch12), mandatory
+Column 1 "seqid": chromosome numbers (e.g. SL2.50ch00..ch12), mandatory
 
 Column 2 "source": data source (constant: ITAG_sgn_markers), mandatory
 
@@ -177,3 +177,44 @@ Release issue date: 27-08-2014
 Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) (according to `gff-version` pragma)
 
 MD5 checksum: `71158bb0bf7bb323644c52c0fde37dc8`
+
+5. Data record metadata
+--------------------
+
+Example:
+
+<pre><code>
+Spenn-ch01	AUGUSTUS	gene	6838142	6841569	0.2	+	.	ID=Sopen01g006750;Name=Sopen01g006750;
+Spenn-ch01	AUGUSTUS	mRNA	6838142	6841569	0.2	+	.	ID=Sopen01g006750.1;Name=Sopen01g006750.1;Parent=Sopen01g006750;Note=Member of the R2R3 factor gene family. | myb domain protein 16 (MYB16) | CONTAINS InterPro DOMAIN/s: SANT, DNA-binding , Homeodomain-like , Myb, DNA-binding , Homeodomain-related , Myb transcription factor , HTH transcriptional regulator, Myb-type, DNA-binding | BEST Arabidopsis thaliana protein match is: myb domain protein 106;
+Spenn-ch01	AUGUSTUS	exon	6838142	6838355	.	+	.
+</code></pre>
+
+GFF3 files are nine-column, tab-delimited, plain text files:
+
+Column 1 "seqid": chromosome numbers (e.g. Spenm-ch00..ch12), mandatory
+
+   * Note: Link the chromosomes to ENA/GenBank. Apparently, there are three _S.pennellii_ genome assemblies in [ENA](http://www.ebi.ac.uk/ena/data/view/Taxon:28526&portal=assembly).
+
+Column 2 "source": data source (constant: [AUGUSTUS](http://augustus.gobics.de/) gene predictor), mandatory
+
+Column 3 "type": feature types (gene, mRNA, CDS, exon, intron but no five_prime_UTR or three_prime_UTR), mandatory
+
+Column 4 "start": start coordinate of the feature, mandatory
+
+Column 5 "end": end coordinate of the feature, mandatory
+
+Column 6 "score": values between 0 and 4 for gene, mRNA, CDS and intron features but '.' for exons
+
+Column 7 "strand": DNA strandedness (+/-), mandatory
+
+Column 8 "phase": the phase of feature type (CDS or exon) indicates where the feature begins with reference to the reading frame (0, 1 or 2; and '.' used for other features), mandatory
+
+Column 9 "attributes": contains _key_=value pairs separated by `;`
+
+   * _ID_: gene/mRNA feature ID (e.g. Sopen01g006750 or Sopen01g006750.1) but CDS/exon/intron ID prefixed with feature type (e.g. cds:Sopen01g006750.1.1)
+
+   * _Name_: same as _ID_ (redundant)
+
+   * _Parent_: refers to the parent ID of this (child) feature, indicates part-of relation (e.g. to group transcripts into genes or exons into transcripts)
+
+   * _Note_: function annotation of transcripts but without reference to e.g. UniProtKB, InterPro or GO term accessions/IDs
