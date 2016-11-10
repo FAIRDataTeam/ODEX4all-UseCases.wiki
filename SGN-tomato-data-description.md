@@ -3,7 +3,7 @@
  
 Dataset title: Tomato gene models
 
-Dataset description: The ITAG2.4 release of the official tomato genome annotation with 34,725 gene models, available from the [Sol Genomics Network](https://solgenomics.net/) (SGN).
+Dataset description: The ITAG2.4 release of the official _Solanum lycopersicum_ (cultivar Heinz 1706) genome annotation with 34,725 gene models, available from the [Sol Genomics Network](https://solgenomics.net/) (SGN).
 
 Download URL: ftp://ftp.solgenomics.net/genomes/Solanum_lycopersicum/annotation/ITAG2.4_release/ITAG2.4_gene_models.gff3
 
@@ -13,9 +13,9 @@ Release/version: ITAG2.4 genome annotation (based on [SL2.50](http://www.ebi.ac.
 
 Release issue date: 23-02-2014 (DD-MM-YYYY)
 
-Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md)
+Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) (according to `gff-version` pragma)
 
-   * Note: Strictly speaking, the GFF file does not comply with this specification (despite the file suffix/gff-version pragma indicates otherwise).
+   * Note: Strictly speaking, the GFF file does not comply with this specification.
 
 MD5 checksum: `4bf947efde8b0f8101e3bcb9746e5986`
 
@@ -65,7 +65,7 @@ Column 9 "attributes": contains _key_=value pairs separated by `;`
 -----------------
 Dataset title: Tomato SGN genetic markers
 
-Dataset description: The original dataset contains alignments to SGN unigenes, SGN marker sequences and SGN locus sequences. Only SGN markers are imported (`ITAG_sgn_markers`).
+Dataset description: The original dataset contains alignments to SGN unigenes, SGN marker sequences and SGN locus sequences. Only SGN markers are imported (in total 5077 `ITAG_sgn_markers`).
 
 Download URL: ftp://ftp.solgenomics.net/genomes/Solanum_lycopersicum/annotation/ITAG2.4_release/ITAG2.4_sgn_data.gff3
 
@@ -75,7 +75,7 @@ Release/version: ITAG2.4
 
 Release issue date: 23-02-2014
 
-Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md)
+Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) (according to `gff-version` pragma)
 
 MD5 checksum: `939cf6f468eab5572653b626d5078aaa`
 
@@ -127,7 +127,7 @@ Release/version: ITAG2.4
 
 Release issue date: 11-07-2014
 
-Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md)
+Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) (according to `gff-version` pragma)
 
 MD5 checksum: `6d1e291acfa8f20cf89438e521315c80`
 
@@ -159,3 +159,21 @@ Column 9 "attributes": contains _key_=value pairs separated by `;`
    * _ID_: feature ID (e.g. solcap_snp_sl_100476), mandatory
 
    * _Name_, _Alias_ and _Note_: same as _ID_ (redundant)
+
+4. Data set metadata
+-----------------
+Dataset title: Wild tomato genome annotation
+
+Dataset description: The genome of the stress-tolerant wild tomato species _Solanum pennellii_ ([Bolger _et al._ 2014](http://dx.doi.org/10.1038/ng.3046)).
+
+Download URL: ftp://ftp.solgenomics.net/genomes/Solanum_pennellii/spenn_v2.0_gene_models_annot.gff
+
+License: ?
+
+Release/version: 2.0 (based on the file name)
+
+Release issue date: 27-08-2014
+
+Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) (according to `gff-version` pragma)
+
+MD5 checksum: `71158bb0bf7bb323644c52c0fde37dc8`
