@@ -5,7 +5,7 @@
 For regular updates on the pig genome/annotation see the [website](http://www.animalgenome.org/pig/genome/) of the Swine Genome Sequencing Consortium.
 
 ### Data collection & processing
-* Download the [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/download?file=gbpSS_10.2) data in [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) format. This data set is part of a larger collection of trait mappings in animals called [Animal QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/index).
+* Download the [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/download?file=gbpSS_10.2) data in [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) format. This data set is part of a larger collection of trait mappings in animals called [Animal QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/index). For detailed description of the data set (metadata) visit [this](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-data-description) page.
 
 Example lines in this GFF file:
 <pre>
