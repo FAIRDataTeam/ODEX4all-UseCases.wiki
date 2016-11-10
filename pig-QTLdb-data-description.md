@@ -13,7 +13,7 @@ Release/version: 30
 
 Release issue date: 29-08-2016
 
-License: not available
+License: ?
 
 Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md)
 
