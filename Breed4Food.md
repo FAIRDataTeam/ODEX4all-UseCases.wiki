@@ -27,55 +27,32 @@ Chr1	Animal QTLdb	Association	155977038	156168386	.	qtlID=10628;name=Backfat at 
 ...
 </pre>
 
-There are 258 QTLs associated with the trait "teat number". Here is the distribution of QTLs across the chromosomes:
+There are 289 QTLs associated with terms `teat number` and/or `nipple quantity` and are found across 19 out of 20 chromosomes:
 
 <pre>
-  54 Chr.7
-  49 Chr.8
-  22 Chr.1
-  19 Chr.12
-  17 Chr.4
-  15 Chr.3
-  13 Chr.6
-  11 Chr.2
-  10 Chr.15
-  10 Chr.10
-   9 Chr.16
-   8 Chr.5
-   5 Chr.17
-   4 Chr.14
-   4 Chr.11
-   3 Chr.9
-   3 Chr.18
-   1 Chr.X
-   1 Chr.13
+     #N #chr
+     56 7
+     51 8
+     23 1
+     20 12
+     19 4
+     18 3
+     17 6
+     14 2
+     11 16
+     11 15
+     11 10
+     10 5
+      6 11
+      5 17
+      5 14
+      4 9
+      4 18
+      3 13
+      1 X
 </pre>
 
-Similarly, keyword search by "nipple" returned 289 QTLs, i.e. 31 more compared to the previous search.
-
-<pre>
-  56 Chr.7
-  51 Chr.8
-  23 Chr.1
-  20 Chr.12
-  19 Chr.4
-  18 Chr.3
-  17 Chr.6
-  14 Chr.2
-  11 Chr.16
-  11 Chr.15
-  11 Chr.10
-  10 Chr.5
-   6 Chr.11
-   5 Chr.17
-   5 Chr.14
-   4 Chr.9
-   4 Chr.18
-   3 Chr.13
-   1 Chr.X
-</pre>
-
-The teat number trait is referred in 22 publications (see PUBMED_IDs in the _attributes_ field of the GFF file).
+The trait is referred in 22 publications (see PUBMED_IDs in the _attributes_ field of the GFF file).
 
 `zcat qdwnld58435SMJG.txt.gz|grep nipple|perl -lne 'print "[PMID:$1](http://www.ncbi.nlm.nih.gov/pubmed/$1)" if /PUBMED_ID=(\d+)/'|sort -u`
 
