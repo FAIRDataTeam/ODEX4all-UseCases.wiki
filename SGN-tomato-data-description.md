@@ -51,7 +51,7 @@ Column 8 "phase": the phase of feature type (CDS or exon) indicates where the fe
 
 Column 9 "attributes": contains _key_=value pairs separated by `;`
 
-   * _ID_: SGN feature ID (redundantly) prefixed with feature type (e.g. [gene:Solyc00g005000.2](https://solgenomics.net/locus/Solyc00g005000.2/view) or mRNA:Solyc00g005000.2.1) and (inconsistently) used in the non-prefixed form at the web front-end.
+   * _ID_: unique feature ID (redundantly) prefixed with feature type (e.g. [gene:Solyc00g005000.2](https://solgenomics.net/locus/Solyc00g005000.2/view) or mRNA:Solyc00g005000.2.1) and (inconsistently) used in the non-prefixed form at the web front-end.
 
    * _Name_: the non-prefixed form of feature ID (e.g. Solyc00g005000.2 or Solyc00g005000.2.1)
 
@@ -105,7 +105,7 @@ Column 8 "phase": not relevant
 
 Column 9 "attributes": contains _key_=value pairs separated by `;`
 
-   * _ID_: feature ID (e.g. gene1_0-i2), mandatory
+   * _ID_: unique marker ID (e.g. gene1_0-i2), mandatory
 
    * _Name_: maker as known in literature? (e.g. cLER-14-H18), mandatory
 
@@ -156,7 +156,7 @@ Column 8 "phase": not relevant
 
 Column 9 "attributes": contains _key_=value pairs separated by `;`
 
-   * _ID_: feature ID (e.g. solcap_snp_sl_100476), mandatory
+   * _ID_: unique marker ID (e.g. solcap_snp_sl_100476), mandatory
 
    * _Name_, _Alias_ and _Note_: same as _ID_ (redundant)
 
@@ -211,7 +211,7 @@ Column 8 "phase": the phase of feature type (CDS or exon) indicates where the fe
 
 Column 9 "attributes": contains _key_=value pairs separated by `;`
 
-   * _ID_: gene/mRNA feature ID (e.g. Sopen01g006750 or Sopen01g006750.1) but CDS/exon/intron ID prefixed with feature type (e.g. cds:Sopen01g006750.1.1)
+   * _ID_: unique feature ID (e.g. Sopen01g006750 or Sopen01g006750.1) but CDS/exon/intron IDs are prefixed with feature type (e.g. cds:Sopen01g006750.1.1)!
 
    * _Name_: same as _ID_ (redundant)
 
@@ -233,7 +233,7 @@ Release/version: ?
 
 Release issue date: 08-10-2014
 
-Distribution format: [GFF](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) (missing `gff-version` pragma)
+Distribution format: [GFF](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) (non-standard, `gff-version` pragma missing)
 
 MD5 checksum: `047c9b3b8ed0bd0f813bd897e502529b`
 
@@ -262,9 +262,9 @@ Column 8 "phase": not relevant
 
 Column 9 "attributes": contains _key_=value pairs separated by `;`
 
-   * _ID_: marker ID (e.g. T0028), mandatory
+   * _ID_: unique marker ID (e.g. T0028), mandatory
+     * Note: There are 25 duplicates (markers) found with the same ID (e.g. P1).
 
-   * _Alias_ : alternative name for the marker (e.g. SGN-M1347)
+   * _Alias_ : alternative name/ID for the marker (e.g. SGN-M1347)
 
-
-
+   * _Note_ : contains both _ID_ and _Alias_ (redundant) followed by ill-formated/delimited pairs `|identity=...|escore=...`
