@@ -7,17 +7,17 @@ Dataset description: Pig Quantitative Trait Locus (QTL) Database (Pig QTLdb), wh
 
 Download URL: http://www.animalgenome.org/cgi-bin/QTLdb/SS/download?file=gbpSS_10.2
 
-Note: This is an indirect link as the actual GFF file name changes with the session.
+   * Note: This is an indirect link as the actual GFF file name changes with the session.
 
 Release/version: 30
 
 Release issue date: 29-08-2016
 
-Download date/time:
+License: not available
 
 Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md)
 
-Note: Strictly speaking, the file does not comply with the latest spec.
+   * Note: Strictly speaking, the file does not comply with the latest spec.
 
 MD5 checksum: `201bc6689eae8f2da843e27b370a2eac`
 
