@@ -84,5 +84,5 @@ Column 9 "attributes": key=value pairs separated by ';', mandatory keys:
 
    * gene_ID: NCBI Gene ID
 
-Note: Unfortunately, LPT/VT/CMO IDs are not provided along the names so this needs to be reconciled.
+Note: Unfortunately, LPT/VT/CMO term IDs are not provided along the names so these need to be mapped/reconciled.
 
