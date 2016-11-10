@@ -1,6 +1,6 @@
 # [Breed4Food](http://breed4food.com/)
 
-**Goal:** Integrate genomic/phenotypic data to rank candidate genes associated with the number of teats in pig (_Sus scrofa_).
+**Goal:** Semantic integration of genomic and phenotypic data to enable ranking of candidate genes associated with the number of teats in pig (_Sus scrofa_).
 
 For regular updates on the pig genome/annotation see the [website](http://www.animalgenome.org/pig/genome/) of the Swine Genome Sequencing Consortium.
 
