@@ -1,7 +1,7 @@
 1. Data set metadata
 -------------------------------
  
-Dataset title: tomato gene models
+Dataset title: Tomato gene models
 
 Dataset description: The ITAG2.4 release of the official tomato genome annotation with 34,725 gene models, available from the [Sol Genomics Network](https://solgenomics.net/) (SGN).
 
@@ -9,7 +9,7 @@ Download URL: ftp://ftp.solgenomics.net/genomes/Solanum_lycopersicum/annotation/
 
 Release/version: ITAG2.4 genome annotation (based on [SL2.50](http://www.ebi.ac.uk/ena/data/view/GCA_000188115.2) genome assembly)
 
-Release issue date: 23-02-2014
+Release issue date: 23-02-2014 (DD-MM-YYYY)
 
 Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md)
 
@@ -61,9 +61,9 @@ Column 9 "attributes": contains _key_=value pairs separated by `;`
 
 2. Data set metadata
 -----------------
-Dataset title: SGN genetic markers
+Dataset title: Tomato SGN genetic markers
 
-Dataset description: The original dataset contains alignments to SGN unigenes, SGN marker sequences and SGN locus sequences. We use SGN marker sequences only (`ITAG_sgn_markers`).
+Dataset description: The original dataset contains alignments to SGN unigenes, SGN marker sequences and SGN locus sequences. Only SGN markers are imported (`ITAG_sgn_markers`).
 
 Download URL: ftp://ftp.solgenomics.net/genomes/Solanum_lycopersicum/annotation/ITAG2.4_release/ITAG2.4_sgn_data.gff3
 
@@ -87,7 +87,7 @@ Column 1 "seqid": tomato chromosome numbers (e.g. SL2.50ch00..ch12), mandatory
 
 Column 2 "source": data source (constant: ITAG_sgn_markers), mandatory
 
-Column 3 "type": feature type `match` used only (although use of `variant` would be more precise)
+Column 3 "type": feature type `match` used only (although `variant` would be more correct)
 
 Column 4 "start": start coordinate of the feature, mandatory
 
@@ -109,3 +109,47 @@ Column 9 "attributes": contains _key_=value pairs separated by `;`
 
    * _Note_: concatenation of both _Name_ and _Alias_ values (redundant)
 
+3. Data set metadata
+-----------------
+Dataset title: Tomato SolCAP genetic markers
+
+Dataset description: The dataset contains SolCAP genetic markers (in total 8760 SNPs).
+
+Download URL: ftp://ftp.solgenomics.net/genomes/Solanum_lycopersicum/annotation/ITAG2.4_release/ITAG2.4_solCAP.gff3
+
+Release/version: ITAG2.4
+
+Release issue date: 11-07-2014
+
+Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md)
+
+MD5 checksum: `6d1e291acfa8f20cf89438e521315c80`
+
+2. Data record metadata
+--------------------
+
+Example:
+
+<pre><code>SL2.50ch00	ITAG_sgn_markers	match	16728330	16728330	.	+	.	ID=solcap_snp_sl_100476;Name=solcap_snp_sl_100476;Alias=solcap_snp_sl_100476;Note=marker name(s): solcap_snp_sl_100476;Target=solcap_snp_sl_100476 1 1 +</code></pre>
+
+Column 1 "seqid": tomato chromosome numbers (e.g. SL2.50ch00..ch12), mandatory
+
+Column 2 "source": data source (constant: ITAG_sgn_markers), mandatory
+
+Column 3 "type": feature type `match` (although `variant` would be more correct)
+
+Column 4 "start": start coordinate of the feature, mandatory
+
+Column 5 "end": end coordinate of the feature, mandatory
+
+Column 6 "score": not relevant
+
+Column 7 "strand": not relevant
+
+Column 8 "phase": not relevant
+
+Column 9 "attributes": contains _key_=value pairs separated by `;`
+
+   * _ID_: feature ID (e.g. solcap_snp_sl_100476), mandatory
+
+   * _Name_, _Alias_ and _Note_: same as _ID_ (redundant)
