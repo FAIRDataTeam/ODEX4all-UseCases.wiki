@@ -1,7 +1,7 @@
-Data set/catalog level metadata
+Data set metadata
 -------------------------------
  
-Dataset title: _Solanum lycopersicum_ gene models
+Dataset title: tomato gene models
 
 Dataset description: The ITAG2.4 release of the official tomato genome annotation with 34,725 gene models, available from the [Sol Genomics Network](https://solgenomics.net/) (SGN).
 
@@ -12,6 +12,8 @@ Release/version: ITAG2.4 genome annotation (based on [SL2.50](http://www.ebi.ac.
 Release issue date: 23-02-2014
 
 Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md)
+
+Note: Strictly speaking, the GFF file does not comply with this specification (despite the file suffix/gff-version pragma indicates otherwise).
 
 MD5 checksum: `4bf947efde8b0f8101e3bcb9746e5986`
 
@@ -45,14 +47,39 @@ Column 7 "strand": DNA strandedness (+/-), mandatory
 
 Column 8 "phase": the phase of feature type (CDS or exon) indicates where the feature begins with reference to the reading frame (0, 1 or 2; and '.' used for other features), mandatory
 
-Column 9 "attributes": _key_=value pairs separated by `;`
+Column 9 "attributes": contains _key_=value pairs separated by `;` and use the following list of keys:
 
    * _ID_: SGN feature ID (redundantly) prefixed with feature type (e.g. [gene:Solyc00g005000.2](https://solgenomics.net/locus/Solyc00g005000.2/view) or mRNA:Solyc00g005000.2.1) and (inconsistently) used in the non-prefixed form at the web front-end.
 
    * _Name_: the non-prefixed form of feature ID (e.g. Solyc00g005000.2 or Solyc00g005000.2.1)
 
-   * _Parent_: refers to the parent ID of this (child) feature, indicates part-of relation (e.g. to group transcripts into genes or exons into transcripts, see the example above)
+   * _Parent_: refers to the parent ID of this (child) feature, indicates part-of relation (e.g. to group transcripts into genes or exons into transcripts)
 
    * _Note_: function annotation of transcripts based on homology to (plant) proteins in [UniProtKB](http://www.uniprot.org/), domains/motifs in [InterPro](https://www.ebi.ac.uk/interpro/)
 
    * _Ontology_term_, _interpro2go_term_ or _Sifter_term_ cross-references to Gene Ontology term IDs
+
+-----------------
+Data set metadata
+-----------------
+Dataset title: SGN genetic markers
+
+Dataset description: The original dataset contains alignments to SGN unigenes, SGN marker sequences and SGN locus sequences. We use SGN marker sequences only (`ITAG_sgn_markers`).
+
+Download URL: ftp://ftp.solgenomics.net/genomes/Solanum_lycopersicum/annotation/ITAG2.4_release/ITAG2.4_sgn_data.gff3
+
+Release/version: ITAG2.4
+
+Release issue date: 23-02-2014
+
+Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md)
+
+MD5 checksum: `939cf6f468eab5572653b626d5078aaa`
+
+
+Data record metadata
+--------------------
+
+Example:
+
+<pre><code>SL2.50ch00	ITAG_sgn_markers	match	3999461	4000061	0.989	-	.	Alias=SGN-M676;ID=gene1_0-i2;Name=SSR3;Note=marker name(s): SSR3%2C SGN-M676;Target=SGN-M676 1 601 +</code></pre>
