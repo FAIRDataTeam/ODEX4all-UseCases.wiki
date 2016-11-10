@@ -31,7 +31,7 @@ Column 1 "seqid": tomato chromosome numbers (e.g. SL2.50ch00..ch12), mandatory
 
 Note: Link the chromosomes to [ENA](http://www.ebi.ac.uk/ena/data/view/GCA_000188115.2)/[GenBank](https://www.ncbi.nlm.nih.gov/nuccore/AEKE00000000.2) accessions (e.g. SL2.50ch01 -> [CM001064.2](http://www.ebi.ac.uk/ena/data/view/CM001064.2)).
 
-Column 2 "source": data source (constant: `ITAG_eugene`, refers to [Eugene](http://eugene.toulouse.inra.fr/) gene predictor), mandatory
+Column 2 "source": data source (constant: ITAG_eugene, refers to [Eugene](http://eugene.toulouse.inra.fr/) gene predictor), mandatory
 
 Column 3 "type": feature types (gene, mRNA, CDS, exon, intron, five_prime_UTR, three_prime_UTR), mandatory
 
@@ -45,7 +45,7 @@ Column 7 "strand": DNA strandedness (+/-), mandatory
 
 Column 8 "phase": the phase of feature type (CDS or exon) indicates where the feature begins with reference to the reading frame (0, 1 or 2; and '.' used for other features), mandatory
 
-Column 9 "attributes": key=value pairs separated by ';', mandatory keys:
+Column 9 "attributes": key=value pairs separated by `;`, mandatory keys:
 
 ---
 TODO
