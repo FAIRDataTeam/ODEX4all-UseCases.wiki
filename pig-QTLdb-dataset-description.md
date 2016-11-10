@@ -1,4 +1,4 @@
-Data set/catalog level metadata (use e.g. DCAT)
+Data set/catalog level metadata
 ----------------------------------------------
  
 dataset title: pig QTLdb
@@ -6,7 +6,8 @@ dataset title: pig QTLdb
 dataset description: Pig Quantitative Trait Locus (QTL) Database (Pig QTLdb), which is part of the Animal QTLdb, contains pig QTL and association data curated from published data. The database is designed to facilitate the process for users to compare, confirm, and locate the most plausible location for genes responsible for quantitative traits important to pig production.
 
 download URL: http://www.animalgenome.org/cgi-bin/QTLdb/SS/download?file=gbpSS_10.2
-Note: This is an indirect link to the actual GFF file as the actual file changes its name based on session
+
+Note: This is an indirect link as the actual GFF file name changes with the session.
 
 release/version: 30
 
@@ -14,9 +15,9 @@ release issue date: 29-08-2016
 
 download date/time: 26-09-2016
 
-distribution format: GFF3, https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md
+distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md)
 
-checksum md5:
+checksum md5: `201bc6689eae8f2da843e27b370a2eac`
 
 Data record metadata
 --------------------
