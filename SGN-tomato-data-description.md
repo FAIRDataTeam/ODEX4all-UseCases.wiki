@@ -7,13 +7,15 @@ Dataset description: The ITAG2.4 release of the official tomato genome annotatio
 
 Download URL: ftp://ftp.solgenomics.net/genomes/Solanum_lycopersicum/annotation/ITAG2.4_release/ITAG2.4_gene_models.gff3
 
+License: ?
+
 Release/version: ITAG2.4 genome annotation (based on [SL2.50](http://www.ebi.ac.uk/ena/data/view/GCA_000188115.2) genome assembly)
 
 Release issue date: 23-02-2014 (DD-MM-YYYY)
 
 Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md)
 
-Note: Strictly speaking, the GFF file does not comply with this specification (despite the file suffix/gff-version pragma indicates otherwise).
+   * Note: Strictly speaking, the GFF file does not comply with this specification (despite the file suffix/gff-version pragma indicates otherwise).
 
 MD5 checksum: `4bf947efde8b0f8101e3bcb9746e5986`
 
@@ -67,6 +69,8 @@ Dataset description: The original dataset contains alignments to SGN unigenes, S
 
 Download URL: ftp://ftp.solgenomics.net/genomes/Solanum_lycopersicum/annotation/ITAG2.4_release/ITAG2.4_sgn_data.gff3
 
+License: ?
+
 Release/version: ITAG2.4
 
 Release issue date: 23-02-2014
@@ -117,6 +121,8 @@ Dataset description: The dataset contains SolCAP genetic markers (in total 8760 
 
 Download URL: ftp://ftp.solgenomics.net/genomes/Solanum_lycopersicum/annotation/ITAG2.4_release/ITAG2.4_solCAP.gff3
 
+License: ?
+
 Release/version: ITAG2.4
 
 Release issue date: 11-07-2014
@@ -125,7 +131,7 @@ Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specificati
 
 MD5 checksum: `6d1e291acfa8f20cf89438e521315c80`
 
-2. Data record metadata
+3. Data record metadata
 --------------------
 
 Example:
