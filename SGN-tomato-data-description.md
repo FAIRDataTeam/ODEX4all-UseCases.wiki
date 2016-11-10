@@ -170,7 +170,7 @@ Download URL: ftp://ftp.solgenomics.net/genomes/Solanum_pennellii/spenn_v2.0_gen
 
 License: ?
 
-Release/version: 2.0 (based on the file name)
+Release/version: 2.0 (not official but deduced from the file name)
 
 Release issue date: 27-08-2014
 
