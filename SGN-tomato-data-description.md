@@ -178,7 +178,7 @@ Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specificati
 
 MD5 checksum: `71158bb0bf7bb323644c52c0fde37dc8`
 
-5. Data record metadata
+4. Data record metadata
 --------------------
 
 Example:
@@ -218,3 +218,21 @@ Column 9 "attributes": contains _key_=value pairs separated by `;`
    * _Parent_: refers to the parent ID of this (child) feature, indicates part-of relation (e.g. to group transcripts into genes or exons into transcripts)
 
    * _Note_: function annotation of transcripts but without reference to e.g. UniProtKB, InterPro or GO term accessions/IDs
+
+5. Data set metadata
+-----------------
+Dataset title: Wild tomato SGN genetic markers
+
+Dataset description: The dataset contains SGN genetic markers for _S.pennellii_ (in total 2225).
+
+Download URL: ftp://ftp.solgenomics.net/genomes/Solanum_pennellii/sgnMarkersSpenn.gff3
+
+License: ?
+
+Release/version: ?
+
+Release issue date: 08-10-2014
+
+Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) (missing `gff-version` pragma)
+
+MD5 checksum: `047c9b3b8ed0bd0f813bd897e502529b`
