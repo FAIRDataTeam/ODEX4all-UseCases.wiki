@@ -1,4 +1,4 @@
-Data set metadata
+1. Data set metadata
 -------------------------------
  
 Dataset title: tomato gene models
@@ -17,7 +17,7 @@ Note: Strictly speaking, the GFF file does not comply with this specification (d
 
 MD5 checksum: `4bf947efde8b0f8101e3bcb9746e5986`
 
-Data record metadata
+1. Data record metadata
 --------------------
 
 Example:
@@ -59,8 +59,7 @@ Column 9 "attributes": contains _key_=value pairs separated by `;`
 
    * _Ontology_term_, _interpro2go_term_ or _Sifter_term_ cross-references to Gene Ontology term IDs
 
------------------
-Data set metadata
+2. Data set metadata
 -----------------
 Dataset title: SGN genetic markers
 
@@ -77,7 +76,7 @@ Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specificati
 MD5 checksum: `939cf6f468eab5572653b626d5078aaa`
 
 
-Data record metadata
+2. Data record metadata
 --------------------
 
 Example:
