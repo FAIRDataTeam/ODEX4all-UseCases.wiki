@@ -47,3 +47,5 @@ Column 8 "phase": the phase of feature type (CDS or exon) indicates where the fe
 
 Column 9 "attributes": key=value pairs separated by ';', mandatory keys:
 
+---
+TODO
