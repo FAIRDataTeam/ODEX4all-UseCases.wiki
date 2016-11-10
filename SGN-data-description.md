@@ -47,7 +47,7 @@ Column 7 "strand": DNA strandedness (+/-), mandatory
 
 Column 8 "phase": the phase of feature type (CDS or exon) indicates where the feature begins with reference to the reading frame (0, 1 or 2; and '.' used for other features), mandatory
 
-Column 9 "attributes": contains _key_=value pairs separated by `;` and use the following list of keys:
+Column 9 "attributes": contains _key_=value pairs separated by `;`
 
    * _ID_: SGN feature ID (redundantly) prefixed with feature type (e.g. [gene:Solyc00g005000.2](https://solgenomics.net/locus/Solyc00g005000.2/view) or mRNA:Solyc00g005000.2.1) and (inconsistently) used in the non-prefixed form at the web front-end.
 
@@ -83,3 +83,30 @@ Data record metadata
 Example:
 
 <pre><code>SL2.50ch00	ITAG_sgn_markers	match	3999461	4000061	0.989	-	.	Alias=SGN-M676;ID=gene1_0-i2;Name=SSR3;Note=marker name(s): SSR3%2C SGN-M676;Target=SGN-M676 1 601 +</code></pre>
+
+Column 1 "seqid": tomato chromosome numbers (e.g. SL2.50ch00..ch12), mandatory
+
+Column 2 "source": data source (constant: ITAG_sgn_markers), mandatory
+
+Column 3 "type": feature type `match` used only (although use of `variant` would be more precise)
+
+Column 4 "start": start coordinate of the feature, mandatory
+
+Column 5 "end": end coordinate of the feature, mandatory
+
+Column 6 "score": not relevant
+
+Column 7 "strand": not relevant
+
+Column 8 "phase": not relevant
+
+Column 9 "attributes": contains _key_=value pairs separated by `;`
+
+   * _ID_: feature ID (e.g. gene1_0-i2), mandatory
+
+   * _Name_: maker as known in literature? (e.g. cLER-14-H18), mandatory
+
+   * _Alias_: alternative name for the marker (e.g. SGN-M2995), mandatory
+
+   * _Note_: concatenation of both _Name_ and _Alias_ values (redundant)
+
