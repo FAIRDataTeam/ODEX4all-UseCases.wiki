@@ -17,6 +17,8 @@ Download date/time:
 
 Distribution format: [GFF3](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md)
 
+Note: Strictly speaking, the file does not comply with the latest spec.
+
 MD5 checksum: `201bc6689eae8f2da843e27b370a2eac`
 
 Data record metadata
