@@ -1,4 +1,10 @@
-![lookup traits](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/B4F/01.png)
+![lookup chromosome](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/B4F/08.png)
+
+![lookup breed](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/B4F/07.png)
+
+![lookup QTL](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/B4F/06.png)
+
+![lookup trait](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/B4F/01.png)
 
 ![trait](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/B4F/02.png)
 
