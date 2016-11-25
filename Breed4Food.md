@@ -164,7 +164,7 @@ In total 1175160 features.
 
 Note: The GFF files differ in the total numbers of features. This begs the question of which one to use (both NCBI genome build: Sscrofa10.2 and accession: GCF_000003025.5, annotation release ?/105) Moreover, none of these files contain _intron_ and _[five_prime|tree_prime]_UTR_ feature types.
 
-* Download the pig genome annotations in RDF from [Ensembl](ftp://ftp.ensembl.org/pub/current_rdf/sus_scrofa/) (release 86).
+* Download the pig genome annotations in RDF from [EnsEMBL](ftp://ftp.ensembl.org/pub/release-86/rdf/sus_scrofa/) (release 86).
 
 Note: The numbers of [SO](http://www.sequenceontology.org/) feature types differ significantly from the GFF files above.
 <pre><code>209609	exon
