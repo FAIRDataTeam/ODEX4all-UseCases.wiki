@@ -12,6 +12,7 @@ Other useful resources:
 * [EnsemblPlants](http://plants.ensembl.org/)
    * [_Solanum lycopersicum_](ftp://ftp.ensemblgenomes.org/pub/plants/current/gff3/solanum_lycopersicum/)
 
-* [Tomato Genetics Resource Center](http://tgrc.ucdavis.edu/)
+* [Tomato Genetics Resource Center (TGRC)](http://tgrc.ucdavis.edu/)
+   * [mutants](http://tgrc.ucdavis.edu/Data/Acc/Genes.aspx)
 
 TODO
