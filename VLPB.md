@@ -10,9 +10,9 @@ Other useful resources:
    * [_Solanum pennellii_](ftp://ftp.ncbi.nlm.nih.gov/genomes/Solanum_pennellii/) (wild tomato)
 
 * [EnsemblPlants](http://plants.ensembl.org/)
-   * [_Solanum lycopersicum_](ftp://ftp.ensemblgenomes.org/pub/plants/current/gff3/solanum_lycopersicum/)
+   * [_Solanum lycopersicum_](ftp://ftp.ensemblgenomes.org/pub/plants/release-32/rdf/solanum_lycopersicum/solanum_lycopersicum.ttl.gz)
 
 * [Tomato Genetics Resource Center (TGRC)](http://tgrc.ucdavis.edu/)
-   * [mutants](http://tgrc.ucdavis.edu/Data/Acc/Genes.aspx)
+   * [tomato mutant types/phenotypes](http://tgrc.ucdavis.edu/Data/Acc/Genes.aspx)
 
 TODO
