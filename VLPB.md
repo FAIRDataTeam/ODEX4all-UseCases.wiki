@@ -12,5 +12,7 @@ Other useful resources:
    * [_Solanum lycopersicum_](ftp://ftp.ncbi.nlm.nih.gov/genomes/Solanum_lycopersicum/) (tomato)
    * [_Solanum pennellii_](ftp://ftp.ncbi.nlm.nih.gov/genomes/Solanum_pennellii/) (wild tomato)
 
-* [Tomato Genetics Resource Center (TGRC)](http://tgrc.ucdavis.edu/) (TODO)
-   * [tomato mutant types/phenotypes](http://tgrc.ucdavis.edu/Data/Acc/Genes.aspx)
+---
+* Tomato mutants
+   * [TGRC](http://tgrc.ucdavis.edu/Data/Acc/Genes.aspx)
+   * [HCPD-Lab Micro-Tom](http://www.esalq.usp.br/tomato/)
