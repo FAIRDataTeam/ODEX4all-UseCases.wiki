@@ -5,7 +5,7 @@
 We use (wild) tomato genome data mainly from the [Sol Genomics Network (SGN)](https://solgenomics.net/). For detailed description of the SGN data sets, please visit [this](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/SGN-tomato-data-description) page.
 
 Other useful resources:
-* [EnsemblPlants](http://plants.ensembl.org/)
+* [EnsemblPlants](http://plants.ensembl.org/) (release 32)
    * [_Solanum lycopersicum_](ftp://ftp.ensemblgenomes.org/pub/plants/release-32/rdf/solanum_lycopersicum/solanum_lycopersicum.ttl.gz)
 
 * [NCBI Genome](https://www.ncbi.nlm.nih.gov/genome/) (NOT IMPORTED)
