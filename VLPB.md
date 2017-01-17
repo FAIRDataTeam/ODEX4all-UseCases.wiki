@@ -9,5 +9,5 @@ Other useful resources:
    * [_Solanum lycopersicum_](ftp://ftp.ensemblgenomes.org/pub/plants/release-32/rdf/solanum_lycopersicum/solanum_lycopersicum.ttl.gz)
 
 * Tomato mutants
-   * [TGRC](http://tgrc.ucdavis.edu/Data/Acc/Genes.aspx)
+   * [TGRC](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/TGRC-tomato-mutants)
    * [HCPD-Lab Micro-Tom](http://www.esalq.usp.br/tomato/)
