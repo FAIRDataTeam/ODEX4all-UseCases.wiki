@@ -38,4 +38,4 @@ col.num	col.name
 8	Marker Type
 9	Mutant Type
 ```
-Only columns indicated by `*` were found relevant. For linking to UniProt and Ensembl tomato data we used both gene name (1st) and chromosome information (7th).
+Only columns indicated by '*' were found relevant. For linking to UniProt and Ensembl tomato data we used both gene name (1st) and chromosome information (7th).
