@@ -1,4 +1,4 @@
-Goal: Graph pattern for drug efficacy in knowledge graph with semantic data
+#Goal: Graph pattern for drug efficacy in knowledge graph with semantic data#
 
 This use case is based on the following paper: 
 
