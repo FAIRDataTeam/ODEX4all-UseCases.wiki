@@ -138,3 +138,16 @@ WHERE {
    }
 }
 ```
+
+### 10. Count UniProt accessions cross-referenced from Ensembl.
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+SELECT
+   COUNT(*)
+FROM <http://ensembl.org/Sus_scrofa>
+WHERE {
+   ?gene a obo:SO_0001217 ;
+      rdfs:seeAlso ?xref .
+   FILTER regex(?xref, 'uniprot')
+}
+```
