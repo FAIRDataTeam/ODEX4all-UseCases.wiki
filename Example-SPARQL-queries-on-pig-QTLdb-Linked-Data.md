@@ -139,7 +139,7 @@ WHERE {
 }
 ```
 
-### 10. Count UniProt references (accessions) from Ensembl.
+### 10. Count UniProt accessions referenced from Ensembl.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 SELECT
@@ -152,7 +152,7 @@ WHERE {
 }
 ```
 
-### 11. Count UniProt references from Ensembl and coded by genes associated with the trait of interest.
+### 11. Count UniProt accessions referenced from Ensembl and coded by genes associated with the trait of interest.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 SELECT
