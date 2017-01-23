@@ -62,3 +62,19 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
 ```
+
+### 6. List articles sorted by the number of QTLs associated with the trait of interest.
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX bibo: <http://purl.org/ontology/bibo/>
+SELECT
+   ?pmid
+   COUNT(?qtl) AS ?n
+FROM <http://www.animalgenome.org/QTLdb/pig> {
+   ?qtl a obo:SO_0000771 ;
+      obo:RO_0002610 ?trait ;
+      bibo:isReferencedBy ?pmid .
+   FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
+}
+GROUP BY ?pmid ORDER BY DESC(?n)
+```
