@@ -120,9 +120,10 @@ GROUP BY ?qtl_id ORDER BY DESC(?n)
 ### 9. List gene-QTL associations incl. chromosome info.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
+
 SELECT
    DISTINCT(str(?qtl_id)) as ?qtl_id
-   str(?gene_lb) as ?gene
+   str(?gene_symb) as ?gene_symb
    REPLACE(str(?chr), '.+/', '') AS ?chr
 WHERE {
    GRAPH <http://www.animalgenome.org/QTLdb/pig> {
@@ -134,7 +135,7 @@ WHERE {
       FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
    }
    GRAPH <http://ensembl.org/Sus_scrofa> {
-      ?gene rdfs:label ?gene_lb
+      ?gene rdfs:label ?gene_symb
    }
 }
 ```
