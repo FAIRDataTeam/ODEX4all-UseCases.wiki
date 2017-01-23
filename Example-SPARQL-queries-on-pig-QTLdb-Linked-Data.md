@@ -1,4 +1,4 @@
-### 1. Count all known QTLs in pig.
+### 1. Count all known quantitative trait loci (QTLs) in pig.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -10,7 +10,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 ```
 
-### 2. Count trait-associated QTLs in pig.
+### 2. Count QTLs associated with the trait of interest (ToI).
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -23,7 +23,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 ```
 
-### 3. Count QTLs across the chromosomes.
+### 3. Count QTLs across the pig chromosomes.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -37,7 +37,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 GROUP BY ?chr ORDER BY DESC(?n)
 ```
 
-### 4. Count trait-associated QTLs across the chromosomes.
+### 4. Count trait-associated QTLs across the pig chromosomes.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -53,7 +53,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 GROUP BY ?chr ORDER BY DESC(?n)
 ```
 
-### 5. Count articles (PubMed IDs) that reference QTLs associated with the trait of interest.
+### 5. Count articles (PubMed IDs) that reference QTLs associated with ToI.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
@@ -68,7 +68,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 ```
 
-### 6. List articles sorted by the number of QTLs associated with the trait of interest.
+### 6. List articles sorted by the number of QTLs associated with ToI.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
@@ -85,7 +85,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 GROUP BY ?pmid ORDER BY DESC(?n)
 ```
 
-### 7. List pig breeds sorted by the number of QTLs associated with the trait of interest.
+### 7. List pig breeds sorted by the number of QTLs associated with ToI.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
@@ -125,7 +125,21 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 GROUP BY ?qtl_id ORDER BY DESC(?n)
 ```
 
-### 9. List gene-QTL associations incl. chromosome info.
+### 9. Count Ensembl genes that overlap with QTLs associated with ToI.
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+
+SELECT
+   COUNT(DISTINCT ?gene)
+FROM <http://www.animalgenome.org/QTLdb/pig> {
+   ?qtl a obo:SO_0000771 ;
+      obo:SO_overlaps ?gene ;
+      obo:RO_0002610 ?trait .
+   FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
+}
+```
+
+### 10. List gene(symbol)-QTL associations incl. chromosome info.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -148,7 +162,7 @@ WHERE {
 }
 ```
 
-### 10. Count UniProt accessions referenced from Ensembl.
+### 11. Count UniProt accessions referenced from Ensembl.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -162,7 +176,7 @@ WHERE {
 }
 ```
 
-### 11. Count UniProt accessions referenced from Ensembl and coded by genes associated with the trait of interest.
+### 12. Count UniProt accessions referenced from Ensembl and coded by genes associated with ToI.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
