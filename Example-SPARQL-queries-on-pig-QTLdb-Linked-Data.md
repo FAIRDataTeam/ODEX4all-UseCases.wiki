@@ -1,4 +1,4 @@
-### 1. Count QTLs known in pig
+### 1. Count QTLs known in pig.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 SELECT
@@ -9,7 +9,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 ```
 
-### 2. Count trait-associated QTLs known in pig
+### 2. Count trait-associated QTLs known in pig.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 SELECT
@@ -21,7 +21,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 ```
 
-### 3. Count QTLs across the chromosomes
+### 3. Count QTLs across the chromosomes.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 SELECT
@@ -34,7 +34,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 GROUP BY ?chr ORDER BY DESC(?n);
 ```
 
-### 4. Count trait-associated QTLs across the chromosomes
+### 4. Count trait-associated QTLs across the chromosomes.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 SELECT
@@ -47,4 +47,18 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
 GROUP BY ?chr ORDER BY DESC(?n);
+```
+
+### 5. Count articles (PubMed IDs) that reference QTLs associated with the trait of interest.
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX bibo: <http://purl.org/ontology/bibo/>
+SELECT
+   COUNT(DISTINCT ?pmid) AS ?n
+FROM <http://www.animalgenome.org/QTLdb/pig> {
+   ?qtl a obo:SO_0000771 ;
+      obo:RO_0002610 ?trait ;
+      bibo:isReferencedBy ?pmid .
+   FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
+}
 ```
