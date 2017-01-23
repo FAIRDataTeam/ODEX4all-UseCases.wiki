@@ -1,4 +1,5 @@
 ### Supported namespaces (prefixes)
+* Graph URI: `http://www.animalgenome.org/QTLdb/pig`
 ```
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -10,6 +11,59 @@
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix faldo: <http://biohackathon.org/resource/faldo#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+```
+* Graph URI: `http://ensembl.org/Sus_scrofa`
+```
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix sio: <http://semanticscience.org/resource/> .
+@prefix pirsf: <http://purl.uniprot.org/pirsf/> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix blastprodom: <http://purl.uniprot.org/prodom/> .
+@prefix uniprot_gn: <http://purl.uniprot.org/uniprot/> .
+@prefix identifiers: <http://identifiers.org/> .
+@prefix gene3d: <http://purl.uniprot.org/gene3d/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix scanprosite: <http://purl.uniprot.org/prosite/> .
+@prefix prints: <http://purl.uniprot.org/prints/> .
+@prefix exon: <http://rdf.ebi.ac.uk/resource/ensembl.exon/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix prodom: <http://purl.uniprot.org/prodom/> .
+@prefix dctypes: <http://purl.org/dc/dcmitype/> .
+@prefix dcmit: <http://purl.org/dc/dcmitype/> .
+@prefix superfamily: <http://purl.uniprot.org/supfam/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix tigrfam: <http://purl.uniprot.org/tigrfams/> .
+@prefix prosite_patterns: <http://purl.uniprot.org/prosite/> .
+@prefix faldo: <http://biohackathon.org/resource/faldo#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix transcript: <http://rdf.ebi.ac.uk/resource/ensembl.transcript/> .
+@prefix ensemblvariation: <http://rdf.ebi.ac.uk/terms/ensemblvariation/> .
+@prefix hmmpanther: <http://purl.uniprot.org/panther/> .
+@prefix term: <http://rdf.ebi.ac.uk/terms/ensembl/> .
+@prefix interpro: <http://purl.uniprot.org/interpro/> .
+@prefix pfam: <http://purl.uniprot.org/pfam/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix smart: <http://purl.uniprot.org/smart/> .
+@prefix ensembl: <http://rdf.ebi.ac.uk/resource/ensembl/> .
+@prefix pfscan: <http://purl.uniprot.org/profile/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ident_type: <http://idtype.identifiers.org/> .
+@prefix oban: <http://purl.org/oban/> .
+@prefix dataset: <http://rdf.ebi.ac.uk/dataset/ensembl/> .
+@prefix prosite_profiles: <http://purl.uniprot.org/prosite/> .
+@prefix taxon: <http://identifiers.org/taxonomy/> .
+@prefix panther: <http://purl.uniprot.org/panther/> .
+@prefix uniparc: <http://purl.uniprot.org/uniparc/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix protein: <http://rdf.ebi.ac.uk/resource/ensembl.protein/> .
+@prefix ensembl_variant: <http://rdf.ebi.ac.uk/resource/ensembl.variant/> .
+@prefix freq: <http://purl.org/cld/freq/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix hamap: <http://purl.uniprot.org/hamap/> .
 ```
 
 ### 1. Count all known QTLs in pig.
