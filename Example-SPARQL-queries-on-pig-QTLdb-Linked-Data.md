@@ -99,3 +99,20 @@ WHERE {
 }
 GROUP BY ?breed_name ORDER BY DESC(?n)
 ```
+
+### 8. List QTLs sorted by the number of genes with which they overlap.
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+SELECT
+   ?qtl_id
+   COUNT(?gene) AS ?n
+FROM <http://www.animalgenome.org/QTLdb/pig> {
+   ?qtl a obo:SO_0000771 ;
+      dcterms:source ?qtl_id ;
+      obo:SO_overlaps ?gene ;
+      obo:RO_0002610 ?trait .
+   FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
+}
+GROUP BY ?qtl_id ORDER BY DESC(?n)
+```
