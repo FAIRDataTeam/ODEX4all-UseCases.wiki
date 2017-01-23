@@ -1,4 +1,4 @@
-### Namespaces
+### Supported namespaces (prefixes)
 ```
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
