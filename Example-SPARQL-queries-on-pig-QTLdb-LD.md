@@ -33,6 +33,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 GROUP BY ?chr ORDER BY DESC(?n);
 ```
+
 ### 4. Count trait-associated QTLs across the chromosomes
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
