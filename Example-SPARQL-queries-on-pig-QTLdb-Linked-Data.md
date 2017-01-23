@@ -165,14 +165,15 @@ WHERE {
 ### 11. Count UniProt accessions referenced from Ensembl.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX sio: <http://semanticscience.org/resource/>
 
 SELECT
-   COUNT(*)
+   COUNT(DISTINCT ?uniprot_acc)
 FROM <http://ensembl.org/Sus_scrofa>
 WHERE {
-   ?gene a obo:SO_0001217 ;
-      rdfs:seeAlso ?xref .
-   FILTER regex(?xref, 'uniprot')
+   ?s a <http://identifiers.org/uniprot> ;
+      sio:SIO_000671 [ sio:SIO_000300 ?uniprot_acc ]
+   FILTER regex(?uniprot_acc, '^[A-Z0-9]+$')
 }
 ```
 
@@ -186,7 +187,7 @@ WHERE {
    GRAPH <http://ensembl.org/Sus_scrofa> {
       ?gene a obo:SO_0001217 ;
          rdfs:seeAlso ?uniprot .
-      FILTER regex(?uniprot, 'uniprot')
+      FILTER regex(?uniprot, 'uniprot/')
    }
    GRAPH <http://www.animalgenome.org/QTLdb/pig> {
       ?qtl a obo:SO_0000771 ;
