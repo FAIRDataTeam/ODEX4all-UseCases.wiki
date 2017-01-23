@@ -139,7 +139,7 @@ WHERE {
 }
 ```
 
-### 10. Count UniProt accessions cross-referenced from Ensembl.
+### 10. Count UniProt references (accessions) from Ensembl.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 SELECT
@@ -149,5 +149,25 @@ WHERE {
    ?gene a obo:SO_0001217 ;
       rdfs:seeAlso ?xref .
    FILTER regex(?xref, 'uniprot')
+}
+```
+
+### 11. Count UniProt references from Ensembl and coded by genes associated with the trait of interest.
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+SELECT
+   COUNT(DISTINCT ?uniprot)
+WHERE {
+   GRAPH <http://ensembl.org/Sus_scrofa> {
+      ?gene a obo:SO_0001217 ;
+         rdfs:seeAlso ?uniprot .
+      FILTER regex(?uniprot, 'uniprot')
+   }
+   GRAPH <http://www.animalgenome.org/QTLdb/pig> {
+      ?qtl a obo:SO_0000771 ;
+      obo:SO_overlaps ?gene ;
+         obo:RO_0002610 ?trait .
+      FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
+   }
 }
 ```
