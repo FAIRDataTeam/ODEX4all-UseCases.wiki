@@ -1,6 +1,7 @@
 ### 1. Count all known QTLs in pig.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
+
 SELECT
    COUNT(DISTINCT ?qtl) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
@@ -12,6 +13,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 ### 2. Count trait-associated QTLs in pig.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
+
 SELECT
    COUNT(DISTINCT ?qtl) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
@@ -24,6 +26,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 ### 3. Count QTLs across the chromosomes.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
+
 SELECT
    REPLACE(str(?chr), '.+/', '') AS ?chr
    COUNT(DISTINCT ?qtl) AS ?n
@@ -37,6 +40,7 @@ GROUP BY ?chr ORDER BY DESC(?n)
 ### 4. Count trait-associated QTLs across the chromosomes.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
+
 SELECT
    REPLACE(str(?chr), '.+/', '') AS ?chr
    COUNT(DISTINCT ?qtl) AS ?n
@@ -53,6 +57,7 @@ GROUP BY ?chr ORDER BY DESC(?n)
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
+
 SELECT
    COUNT(DISTINCT ?pmid) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
@@ -67,6 +72,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
+
 SELECT
    ?pmid
    COUNT(?qtl) AS ?n
@@ -83,6 +89,7 @@ GROUP BY ?pmid ORDER BY DESC(?n)
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
+
 SELECT
    str(?breed_name) AS ?breed_name
    COUNT(?qtl) AS ?n
@@ -104,6 +111,7 @@ GROUP BY ?breed_name ORDER BY DESC(?n)
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
+
 SELECT
    ?qtl_id
    COUNT(?gene) AS ?n
@@ -143,6 +151,7 @@ WHERE {
 ### 10. Count UniProt accessions referenced from Ensembl.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
+
 SELECT
    COUNT(*)
 FROM <http://ensembl.org/Sus_scrofa>
@@ -156,6 +165,7 @@ WHERE {
 ### 11. Count UniProt accessions referenced from Ensembl and coded by genes associated with the trait of interest.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
+
 SELECT
    COUNT(DISTINCT ?uniprot)
 WHERE {
