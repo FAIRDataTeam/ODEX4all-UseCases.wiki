@@ -1,4 +1,4 @@
-### 1. Count QTLs known in pig.
+### 1. Count all known QTLs in pig.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 SELECT
@@ -9,7 +9,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 ```
 
-### 2. Count trait-associated QTLs known in pig.
+### 2. Count trait-associated QTLs in pig.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 SELECT
@@ -77,4 +77,25 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
 GROUP BY ?pmid ORDER BY DESC(?n)
+```
+
+### 7. List pig breeds sorted by the number of QTLs associated with the trait of interest.
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX bibo: <http://purl.org/ontology/bibo/>
+SELECT
+   str(?breed_name) AS ?breed_name
+   COUNT(?qtl) AS ?n
+WHERE {
+   GRAPH <http://www.animalgenome.org/QTLdb/pig> {
+      ?qtl a obo:SO_0000771 ;
+         obo:RO_0002610 ?trait ;
+         obo:RO_0002162 ?breed .
+      FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
+   }
+   GRAPH <http://purl.bioontology.org/ontology/LBO> {
+      ?breed rdfs:label ?breed_name
+   }
+}
+GROUP BY ?breed_name ORDER BY DESC(?n)
 ```
