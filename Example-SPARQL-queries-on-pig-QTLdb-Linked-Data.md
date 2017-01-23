@@ -31,7 +31,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
    ?qtl a obo:SO_0000771 .
    ?qtl obo:SO_part_of ?chr .
 }
-GROUP BY ?chr ORDER BY DESC(?n);
+GROUP BY ?chr ORDER BY DESC(?n)
 ```
 
 ### 4. Count trait-associated QTLs across the chromosomes.
@@ -46,7 +46,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
       obo:RO_0002610 ?trait .
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
-GROUP BY ?chr ORDER BY DESC(?n);
+GROUP BY ?chr ORDER BY DESC(?n)
 ```
 
 ### 5. Count articles (PubMed IDs) that reference QTLs associated with the trait of interest.
