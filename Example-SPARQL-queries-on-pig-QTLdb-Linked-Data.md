@@ -1,4 +1,4 @@
-### 1. Count all known quantitative trait loci (QTLs) in pig.
+### 1. Count all known QTLs in pig.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -10,7 +10,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 ```
 
-### 2. Count QTLs associated with the trait of interest (ToI).
+### 2. Count QTLs associated with the trait of interest.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -53,7 +53,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 GROUP BY ?chr ORDER BY DESC(?n)
 ```
 
-### 5. Count articles (PubMed IDs) that reference QTLs associated with ToI.
+### 5. Count articles (PubMed IDs) that reference trait-associated QTLs.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
@@ -68,7 +68,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 ```
 
-### 6. List articles sorted by the number of QTLs associated with ToI.
+### 6. List articles sorted by the number of trait-associated QTLs.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
@@ -85,7 +85,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 GROUP BY ?pmid ORDER BY DESC(?n)
 ```
 
-### 7. List pig breeds sorted by the number of QTLs associated with ToI.
+### 7. List pig breeds sorted by the number of trait-associated QTLs.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
@@ -107,7 +107,7 @@ WHERE {
 GROUP BY ?breed_name ORDER BY DESC(?n)
 ```
 
-### 8. List QTLs sorted by the number of genes with which they overlap.
+### 8. List trait-associated QTLs sorted by the number of genes with which they overlap.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
@@ -125,7 +125,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 GROUP BY ?qtl_id ORDER BY DESC(?n)
 ```
 
-### 9. Count Ensembl genes that overlap with QTLs associated with ToI.
+### 9. Count Ensembl genes that overlap with trait-associated QTLs.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -176,7 +176,7 @@ WHERE {
 }
 ```
 
-### 12. Count UniProt accessions referenced from Ensembl and coded by genes associated with ToI.
+### 12. Count UniProt accessions referenced from Ensembl and coded by genes associated with the trait of interest.
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
