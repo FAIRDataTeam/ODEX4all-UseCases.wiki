@@ -1,7 +1,19 @@
+### Namespaces
+```
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix qtldb: <http://identifiers.org/pigQTLdb/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix pubmed: <http://identifiers.org/pubmed/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix faldo: <http://biohackathon.org/resource/faldo#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+```
+
 ### 1. Count all known QTLs in pig.
 ```
-PREFIX obo: <http://purl.obolibrary.org/obo/>
-
 SELECT
    COUNT(DISTINCT ?qtl) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
@@ -12,8 +24,6 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 
 ### 2. Count QTLs associated with the trait of interest.
 ```
-PREFIX obo: <http://purl.obolibrary.org/obo/>
-
 SELECT
    COUNT(DISTINCT ?qtl) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
@@ -25,8 +35,6 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 
 ### 3. Count QTLs across the pig chromosomes.
 ```
-PREFIX obo: <http://purl.obolibrary.org/obo/>
-
 SELECT
    REPLACE(str(?chr), '.+/', '') AS ?chr
    COUNT(DISTINCT ?qtl) AS ?n
@@ -39,8 +47,6 @@ GROUP BY ?chr ORDER BY DESC(?n)
 
 ### 4. Count trait-associated QTLs across the pig chromosomes.
 ```
-PREFIX obo: <http://purl.obolibrary.org/obo/>
-
 SELECT
    REPLACE(str(?chr), '.+/', '') AS ?chr
    COUNT(DISTINCT ?qtl) AS ?n
@@ -55,9 +61,6 @@ GROUP BY ?chr ORDER BY DESC(?n)
 
 ### 5. Count articles (PubMed IDs) that reference trait-associated QTLs.
 ```
-PREFIX obo: <http://purl.obolibrary.org/obo/>
-PREFIX bibo: <http://purl.org/ontology/bibo/>
-
 SELECT
    COUNT(DISTINCT ?pmid) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
@@ -70,9 +73,6 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 
 ### 6. List articles sorted by the number of trait-associated QTLs.
 ```
-PREFIX obo: <http://purl.obolibrary.org/obo/>
-PREFIX bibo: <http://purl.org/ontology/bibo/>
-
 SELECT
    ?pmid
    COUNT(?qtl) AS ?n
@@ -87,9 +87,6 @@ GROUP BY ?pmid ORDER BY DESC(?n)
 
 ### 7. List pig breeds sorted by the number of trait-associated QTLs.
 ```
-PREFIX obo: <http://purl.obolibrary.org/obo/>
-PREFIX bibo: <http://purl.org/ontology/bibo/>
-
 SELECT
    str(?breed_name) AS ?breed_name
    COUNT(?qtl) AS ?n
@@ -109,9 +106,6 @@ GROUP BY ?breed_name ORDER BY DESC(?n)
 
 ### 8. List trait-associated QTLs sorted by the number of genes with which they overlap.
 ```
-PREFIX obo: <http://purl.obolibrary.org/obo/>
-PREFIX dcterms: <http://purl.org/dc/terms/>
-
 SELECT
    ?qtl_id
    COUNT(?gene) AS ?n
@@ -127,8 +121,6 @@ GROUP BY ?qtl_id ORDER BY DESC(?n)
 
 ### 9. Count Ensembl genes that overlap with trait-associated QTLs.
 ```
-PREFIX obo: <http://purl.obolibrary.org/obo/>
-
 SELECT
    COUNT(DISTINCT ?gene)
 FROM <http://www.animalgenome.org/QTLdb/pig> {
@@ -141,8 +133,6 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 
 ### 10. List gene(symbol)-QTL associations incl. chromosome info.
 ```
-PREFIX obo: <http://purl.obolibrary.org/obo/>
-
 SELECT
    DISTINCT(str(?qtl_id)) as ?qtl_id
    str(?gene_symb) as ?gene_symb
@@ -164,9 +154,6 @@ WHERE {
 
 ### 11. Count UniProt accessions referenced from Ensembl.
 ```
-PREFIX obo: <http://purl.obolibrary.org/obo/>
-PREFIX sio: <http://semanticscience.org/resource/>
-
 SELECT
    COUNT(DISTINCT ?uniprot_acc)
 FROM <http://ensembl.org/Sus_scrofa>
@@ -179,8 +166,6 @@ WHERE {
 
 ### 12. Count UniProt accessions referenced from Ensembl and coded by genes associated with the trait of interest.
 ```
-PREFIX obo: <http://purl.obolibrary.org/obo/>
-
 SELECT
    COUNT(DISTINCT ?uniprot)
 WHERE {
