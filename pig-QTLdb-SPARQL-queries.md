@@ -1,4 +1,27 @@
-### Query #1: Distribution of QTLs across pig chromosomes
+### 1. Count QTLs known in pig
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+SELECT
+   COUNT(DISTINCT ?qtl) AS ?n
+FROM <http://www.animalgenome.org/QTLdb/pig> {
+   ?qtl a obo:SO_0000771 ;
+      obo:RO_0002610 ?trait
+}
+```
+
+### 2. Count trait-associated QTLs known in pig
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+SELECT
+   COUNT(DISTINCT ?qtl) AS ?n
+FROM <http://www.animalgenome.org/QTLdb/pig> {
+   ?qtl a obo:SO_0000771 ;
+      obo:RO_0002610 ?trait .
+   FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
+}
+```
+
+### 3. Count QTLs across the chromosomes
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 SELECT
@@ -10,7 +33,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 GROUP BY ?chr ORDER BY DESC(?n);
 ```
-### Query #2: Distribution of trait-associated QTLs across pig chromosomes
+### 4. Count trait-associated QTLs across the chromosomes
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 SELECT
