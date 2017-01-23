@@ -116,3 +116,25 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 GROUP BY ?qtl_id ORDER BY DESC(?n)
 ```
+
+### 9. List gene-QTL associations incl. chromosome info.
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+SELECT
+   DISTINCT(str(?qtl_id)) as ?qtl_id
+   str(?gene_lb) as ?gene
+   REPLACE(str(?chr), '.+/', '') AS ?chr
+WHERE {
+   GRAPH <http://www.animalgenome.org/QTLdb/pig> {
+      ?qtl a obo:SO_0000771 ;
+         rdfs:label ?qtl_id ;
+         obo:SO_part_of ?chr ;
+         obo:SO_overlaps ?gene ;
+         obo:RO_0002610 ?trait .
+      FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
+   }
+   GRAPH <http://ensembl.org/Sus_scrofa> {
+      ?gene rdfs:label ?gene_lb
+   }
+}
+```
