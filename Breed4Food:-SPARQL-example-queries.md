@@ -1,45 +1,45 @@
 ### Supported namespaces (prefixes)
 * Graph URI: `http://www.animalgenome.org/QTLdb/pig`
 ```
-@prefix obo: <http://purl.obolibrary.org/obo/> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix bibo: <http://purl.org/ontology/bibo/> .
-@prefix qtldb: <http://identifiers.org/pigQTLdb/> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix pubmed: <http://identifiers.org/pubmed/> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix faldo: <http://biohackathon.org/resource/faldo#> .
-@prefix dcterms: <http://purl.org/dc/terms/> .
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX bibo: <http://purl.org/ontology/bibo/>
+PREFIX qtldb: <http://identifiers.org/pigQTLdb/>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX pubmed: <http://identifiers.org/pubmed/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX faldo: <http://biohackathon.org/resource/faldo#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
 ```
 * Graph URI: `http://ensembl.org/Sus_scrofa`
 ```
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix xml: <http://www.w3.org/XML/1998/namespace> .
-@prefix void: <http://rdfs.org/ns/void#> .
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix dc: <http://purl.org/dc/elements/1.1/> .
-@prefix obo: <http://purl.obolibrary.org/obo/> .
-@prefix sio: <http://semanticscience.org/resource/> .
-@prefix identifiers: <http://identifiers.org/> .
-@prefix ident_type: <http://idtype.identifiers.org/> .
-@prefix prosite: <http://purl.uniprot.org/prosite/> .
-@prefix prints: <http://purl.uniprot.org/prints/> .
-@prefix pirsf: <http://purl.uniprot.org/pirsf/> .
-@prefix superfamily: <http://purl.uniprot.org/supfam/> .
-@prefix tigrfam: <http://purl.uniprot.org/tigrfams/> .
-@prefix pfam: <http://purl.uniprot.org/pfam/> .
-@prefix smart: <http://purl.uniprot.org/smart/> .
-@prefix faldo: <http://biohackathon.org/resource/faldo#> .
-@prefix ensembl: <http://rdf.ebi.ac.uk/resource/ensembl/> .
-@prefix transcript: <http://rdf.ebi.ac.uk/resource/ensembl.transcript/> .
-@prefix protein: <http://rdf.ebi.ac.uk/resource/ensembl.protein/> .
-@prefix exon: <http://rdf.ebi.ac.uk/resource/ensembl.exon/> .
-@prefix term: <http://rdf.ebi.ac.uk/terms/ensembl/> .
-@prefix taxon: <http://identifiers.org/taxonomy/> ..
-@prefix uniparc: <http://purl.uniprot.org/uniparc/> .
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX xml: <http://www.w3.org/XML/1998/namespace>
+PREFIX void: <http://rdfs.org/ns/void#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX sio: <http://semanticscience.org/resource/>
+PREFIX identifiers: <http://identifiers.org/>
+PREFIX ident_type: <http://idtype.identifiers.org/>
+PREFIX prosite: <http://purl.uniprot.org/prosite/>
+PREFIX prints: <http://purl.uniprot.org/prints/>
+PREFIX pirsf: <http://purl.uniprot.org/pirsf/>
+PREFIX superfamily: <http://purl.uniprot.org/supfam/>
+PREFIX tigrfam: <http://purl.uniprot.org/tigrfams/>
+PREFIX pfam: <http://purl.uniprot.org/pfam/>
+PREFIX smart: <http://purl.uniprot.org/smart/>
+PREFIX faldo: <http://biohackathon.org/resource/faldo#>
+PREFIX ensembl: <http://rdf.ebi.ac.uk/resource/ensembl/>
+PREFIX transcript: <http://rdf.ebi.ac.uk/resource/ensembl.transcript/>
+PREFIX protein: <http://rdf.ebi.ac.uk/resource/ensembl.protein/>
+PREFIX exon: <http://rdf.ebi.ac.uk/resource/ensembl.exon/>
+PREFIX term: <http://rdf.ebi.ac.uk/terms/ensembl/>
+PREFIX taxon: <http://identifiers.org/taxonomy/>
+PREFIX uniparc: <http://purl.uniprot.org/uniparc/>
 ```
 
 ### 1. Count all known QTLs in pig.
