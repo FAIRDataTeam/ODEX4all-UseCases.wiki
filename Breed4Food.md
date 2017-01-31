@@ -190,3 +190,6 @@ Note: The numbers of [SO](http://www.sequenceontology.org/) feature types differ
 2	pseudogenic_transcript
 2	C_gene_segment
 </code></pre>
+
+* Download the [UniProt](http://www.uniprot.org/proteomes/UP000008227) reference proteome for pig in RDF/XML (release 2016_11).
+   * 26103 proteins in total
