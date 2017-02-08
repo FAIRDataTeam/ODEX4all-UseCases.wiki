@@ -2,12 +2,16 @@
 
 **Goal**: Semantic integration of genomic and phenotypic data to enable ranking of candidate genes associated with fruit ripening in tomatoes.
 
-We use (wild) tomato genome data mainly from the [Sol Genomics Network (SGN)](https://solgenomics.net/). For detailed description of the SGN data sets, please visit [this](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/SGN-tomato-data-description) page.
+### Non-RDF sources
+* [Sol Genomics Network (SGN)](https://solgenomics.net/) for (wild) tomato genome annotations and genetic markers (detailed description [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/SGN-tomato-data-description))
+  * [_Solanum lycopersicum_](ftp://ftp.solgenomics.net/genomes/Solanum_lycopersicum/annotation/ITAG2.4_release/)
+  * [_Solanum pennellii_](ftp://ftp.solgenomics.net/genomes/Solanum_pennellii/)
 
-Other useful resources:
-* [Ensembl Plants](http://plants.ensembl.org/) (release 32)
-   * [_Solanum lycopersicum_](ftp://ftp.ensemblgenomes.org/pub/plants/release-32/rdf/solanum_lycopersicum/solanum_lycopersicum.ttl.gz)
+* [TGRC](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/TGRC-tomato-mutants) for tomato mutants (not used)
 
-* Tomato mutants
-   * [TGRC](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/TGRC-tomato-mutants)
-   * [HCPD-Lab Micro-Tom](http://www.esalq.usp.br/tomato/)
+### RDF sources
+* [Ensembl Plants](http://plants.ensembl.org/) (release 33)
+   * [_Solanum lycopersicum_](ftp://ftp.ensemblgenomes.org/pub/plants/release-33/rdf/solanum_lycopersicum)
+
+* [UniProt Reference Proteomes](http://www.uniprot.org/proteomes/) (release 2016_11)
+   * [_Solanum lycopersicum_](http://www.uniprot.org/proteomes/UP000004994)
