@@ -7,7 +7,9 @@
   * [_Solanum lycopersicum_](ftp://ftp.solgenomics.net/genomes/Solanum_lycopersicum/annotation/ITAG2.4_release/)
   * [_Solanum pennellii_](ftp://ftp.solgenomics.net/genomes/Solanum_pennellii/)
 
-* [TGRC](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/TGRC-tomato-mutants) for tomato mutants
+* QTLs mined from literature (tables)
+
+* [TGRC](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/TGRC-tomato-mutants) for tomato mutants (deprecated)
 
 ### RDF sources
 * [Ensembl Plants](http://plants.ensembl.org/): tomato genome annotations ([release 33](ftp://ftp.ensemblgenomes.org/pub/plants/release-33/rdf/solanum_lycopersicum))
