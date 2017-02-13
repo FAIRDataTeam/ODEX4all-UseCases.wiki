@@ -2,8 +2,10 @@
 
 **Objective:** Generate prioritized list of candidate genes from a QTL region based on phenotype information.  
   
-**Output:** Semantic integration of genomic and phenotypic data to enable ranking of candidate genes associated with the number of teats in pig (_Sus scrofa_).
-
+**Output:** Semantic integration of genomic and phenotypic data to enable ranking of candidate genes associated with the number of teats in pig (_Sus scrofa_).  
+  
+![workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20platform%20for%20final%20report.png)  
+  
 **Platform:** Virtuoso  
   
 **Data sources:** (versions- what fields are in – curation, are these documented and is it reproducible?) 
