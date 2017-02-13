@@ -6,12 +6,12 @@
   
 ![workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20platform%20for%20final%20report.png)  
   
-**Platform:** Virtuoso  
+**Platform:** Virtuoso. Installation & deployment doc ([README](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/B4F/README.md))  
   
 **Data sources:** (versions- what fields are in – curation, are these documented and is it reproducible?) 
  
 -**Non-RDF sources**
-* [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/download?file=gbpSS_10.2): QTLs compiled manually from literature (detailed description [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-data-description))  
+* [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/download?file=gbpSS_10.2): QTLs compiled manually from literature (detailed description [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-data-description))    
   
 -**RDF sources**
 * [Ensembl](http://www.ensembl.org/pig): pig genome annotations ([release 86](ftp://ftp.ensembl.org/pub/release-86/rdf/sus_scrofa/))
@@ -19,16 +19,16 @@
 
 **Mappings:** (info on Github, then put in links here)  
   
-**Precomputed:** genes in QTL region, others?  
+**Precomputed:** genes in QTL region, others? Data processing and some preliminary data analyses can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food-data-processing-&-analysis)  
   
 **Links to external sources:** name data sources  
   
 **Query and output:** being a list of candidate genes and their orthologues with associated phenotypes for a given QTL (SSC7 102.01-105.22)  
   
-**Other example queries:** (links to Github)  
+**Other example queries:** Pig QTLdb-LD example queries in SPARQL can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-SPARQL-example-querieslinks to Github)  
   
 **Features:**  
--	Browsing functionality  
+-	Browsing functionality (Pig QTLdb-LD Linked Data Browser [screenshots](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-Linked-Data-browser))  
 -	All packed in a Docker (link)  
 -	Others?  
   
