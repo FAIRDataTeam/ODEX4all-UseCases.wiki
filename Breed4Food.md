@@ -4,7 +4,7 @@
   
 **Output:** Semantic integration of genomic and phenotypic data to enable ranking of candidate genes associated with the number of teats in pig (_Sus scrofa_).  
   
-![workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20platform%20for%20final%20report.png)  
+![workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20platform%20for%20final%20report2.png)  
   
 **Platform:** Virtuoso. Installation & deployment doc ([README](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/B4F/README.md))  
   
