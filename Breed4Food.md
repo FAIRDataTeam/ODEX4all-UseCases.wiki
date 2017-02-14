@@ -14,8 +14,9 @@
 * [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/download?file=gbpSS_10.2): QTLs compiled manually from literature (detailed description [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-data-description))    
   
 -**RDF sources**
-* [Ensembl](http://www.ensembl.org/pig): pig genome annotations ([release 86](ftp://ftp.ensembl.org/pub/release-86/rdf/sus_scrofa/))
+* [Ensembl](http://www.ensembl.org): genome annotations for [pig](ftp://ftp.ensembl.org/pub/release-86/rdf/sus_scrofa/) and [human](ftp://ftp.ensembl.org/pub/release-86/rdf/homo_sapiens) (release 86)
 * [UniProt](http://www.uniprot.org/proteomes/UP000008227): (reference) pig proteome (release 2016_11)
+* [Bio2RDF OMIM](http://download.bio2rdf.org/release/4/omim/) genotype-phenotype data (release 4)
 
 **Mappings:** (info on Github, then put in links here)  
   
