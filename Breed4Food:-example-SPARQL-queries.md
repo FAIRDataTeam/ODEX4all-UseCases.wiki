@@ -52,8 +52,10 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 ```
 
-**2. Count QTLs associated with the trait of interest.**
+**2. Count QTLs associated with the trait of interest (i.e. nipple quantity/teat number via VT/CMO ontologies).**
 ```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+
 SELECT
    COUNT(DISTINCT ?qtl) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
@@ -62,6 +64,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
 ```
+->258
 
 **3. Count QTLs across the pig chromosomes.**
 ```
@@ -89,8 +92,11 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 GROUP BY ?chr ORDER BY DESC(?n)
 ```
 
-**5. Count articles (PubMed IDs) that reference trait-associated QTLs.**
+**5. Count articles (or PubMed IDs) in which the trait-associated QTLs are described.**
 ```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX bibo: <http://purl.org/ontology/bibo/>
+
 SELECT
    COUNT(DISTINCT ?pmid) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
@@ -100,6 +106,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
 ```
+->20
 
 **6. List articles sorted by the number of trait-associated QTLs.**
 ```
