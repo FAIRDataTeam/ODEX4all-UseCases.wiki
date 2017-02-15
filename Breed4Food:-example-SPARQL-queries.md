@@ -218,19 +218,19 @@ PREFIX dcterms: <http://purl.org/dc/terms/>
 
 SELECT
    str(?qtl_id) as ?qtl_id
-   ?pid
+   ?qtldb
    COUNT(?gene) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
    ?qtl a obo:SO_0000771 ;
       dcterms:identifier ?qtl_id ;
-      dcterms:source ?pid ;
+      dcterms:source ?qtldb ;
       obo:SO_overlaps ?gene ;
       obo:RO_0002610 ?trait .
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
-GROUP BY ?qtl_id ?pid ORDER BY DESC(?n)
+GROUP BY ?qtl_id ?qtldb ORDER BY DESC(?n)
 ```
-|qtl_id|pid                                 |n
+|qtl_id|qtldb                               |n
 |------|------------------------------------|----
 |5226  |http://identifiers.org/pigQTLdb/5226|3034
 |5223  |http://identifiers.org/pigQTLdb/5223|2546
