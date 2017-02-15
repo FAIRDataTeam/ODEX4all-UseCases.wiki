@@ -214,7 +214,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 ```
 ->10165
 
-**10. List genes contained in QTL regions incl. chromosome and PubMed ID info.**
+**10. List gene-QTL associations incl. chromosome and PubMed ID info.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
