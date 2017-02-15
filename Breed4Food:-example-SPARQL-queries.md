@@ -315,7 +315,7 @@ WHERE {
          sio:SIO_000558 ?ortholog 
    }
    GRAPH <http://www.ensembl.org/human> {
-     ?ortholog obo:RO_0002331 ?omim
+      ?ortholog obo:RO_0002331 ?omim
    }
 }
 ```
