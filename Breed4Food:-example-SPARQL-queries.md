@@ -151,6 +151,8 @@ GROUP BY ?qtl_id ORDER BY DESC(?n)
 
 **9. Count Ensembl genes that overlap with trait-associated QTLs.**
 ```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+
 SELECT
    COUNT(DISTINCT ?gene)
 FROM <http://www.animalgenome.org/QTLdb/pig> {
@@ -160,6 +162,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
 ```
+->10165
 
 **10. List genes contained in QTL regions incl. chromosome and PubMed ID info.**
 ```
