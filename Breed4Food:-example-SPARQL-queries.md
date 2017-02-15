@@ -255,34 +255,39 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 
 **12. List genes in QTLs associated with the trait of interest (incl. chromosome and PubMed ID info).**
 ```
+
+
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
 
 SELECT
    DISTINCT(str(?qtl_id)) as ?qtl_id
-   str(?gene_symb) as ?gene_symb
+   str(?gene_symbol) as ?gene_symbol
    replace(str(?chr), '.+/', '') AS ?chr
-   ?pmid
+   ?pubmed
 WHERE {
    GRAPH <http://www.animalgenome.org/QTLdb/pig> {
       ?qtl a obo:SO_0000771 ;
-         rdfs:label ?qtl_id ;
+         dcterms:identifier ?qtl_id ;
          obo:SO_part_of ?chr ;
          obo:SO_overlaps ?gene ;
          obo:RO_0002610 ?trait ;
-         bibo:isReferencedBy ?pmid .
+         bibo:isReferencedBy ?pubmed .
       FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
    }
    GRAPH <http://www.ensembl.org/pig> {
-      ?gene rdfs:label ?gene_symb
+      ?gene rdfs:label ?gene_symbol
    }
 }
 ```
-|qtl_id |gene_symb|chr|pmid
-|-------|---------|---|--------
-|QTL:277|EIF2S1   |7  |http://identifiers.org/pubmed/11167524
-|QTL:277|MAX      |7  |http://identifiers.org/pubmed/11167524
+|qtl_id|gene_symbol|chr|pubmed
+|------|---------|---|--------
+|277   |EIF2S1   |7  |http://identifiers.org/pubmed/11167524
+|277   |MAX      |7  |http://identifiers.org/pubmed/11167524
 ...
 
 (12114 rows in total)
