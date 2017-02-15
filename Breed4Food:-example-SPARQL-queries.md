@@ -68,7 +68,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 ```
 ->258
 
-**3. Count only those trait-associated QTLs that do contain/overlap with protein-coding genes.
+**3. Count only those trait-associated QTLs that do contain/overlap with protein-coding genes.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
