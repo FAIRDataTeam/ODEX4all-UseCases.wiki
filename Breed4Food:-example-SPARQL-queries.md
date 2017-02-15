@@ -12,7 +12,7 @@ PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX faldo: <http://biohackathon.org/resource/faldo#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 ```
-* Graph URI: `http://ensembl.org/pig`
+* Graph URI: `http://www.ensembl.org/pig`
 ```
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -161,22 +161,28 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 ```
 
-**10. List gene-QTL associations incl. chromosome info.**
+**10. List gene-QTL associations incl. chromosome and PubMed ID info.**
 ```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX bibo: <http://purl.org/ontology/bibo/>
+
 SELECT
    DISTINCT(str(?qtl_id)) as ?qtl_id
    str(?gene_symb) as ?gene_symb
    replace(str(?chr), '.+/', '') AS ?chr
+   ?pmid
 WHERE {
    GRAPH <http://www.animalgenome.org/QTLdb/pig> {
       ?qtl a obo:SO_0000771 ;
          rdfs:label ?qtl_id ;
          obo:SO_part_of ?chr ;
          obo:SO_overlaps ?gene ;
-         obo:RO_0002610 ?trait .
+         obo:RO_0002610 ?trait ;
+         bibo:isReferencedBy ?pmid .
       FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
    }
-   GRAPH <http://ensembl.org/Sus_scrofa> {
+   GRAPH <http://www.ensembl.org/pig> {
       ?gene rdfs:label ?gene_symb
    }
 }
@@ -184,22 +190,28 @@ WHERE {
 
 **11. Count UniProt accessions referenced from Ensembl.**
 ```
+PREFIX sio: <http://semanticscience.org/resource/>
+
 SELECT
    COUNT(DISTINCT ?uniprot_acc)
-FROM <http://ensembl.org/pig>
+FROM <http://www.ensembl.org/pig>
 WHERE {
    ?s a <http://identifiers.org/uniprot> ;
       sio:SIO_000671 [ sio:SIO_000300 ?uniprot_acc ]
    FILTER regex(?uniprot_acc, '^[A-Z0-9]+$')
 }
 ```
+->25202
 
 **12. Count UniProt accessions referenced from Ensembl and coded by genes associated with the trait of interest.**
 ```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
 SELECT
    COUNT(DISTINCT ?uniprot)
 WHERE {
-   GRAPH <http://ensembl.org/pig> {
+   GRAPH <http://www.ensembl.org/pig> {
       ?gene a obo:SO_0001217 ;
          rdfs:seeAlso ?uniprot .
       FILTER regex(?uniprot, 'uniprot/')
@@ -212,3 +224,4 @@ WHERE {
    }
 }
 ```
+->811
