@@ -298,7 +298,7 @@ WHERE {
 
 (9371 rows in total)
 
-**12. Count UniProt accessions referenced from Ensembl.**
+**12. Count unique protein accessions from UniProt that are referenced in Ensembl.**
 ```
 PREFIX sio: <http://semanticscience.org/resource/>
 
