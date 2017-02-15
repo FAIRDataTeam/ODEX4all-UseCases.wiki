@@ -1,4 +1,4 @@
-### Supported namespaces (prefixes)
+**Namespace prefixes**
 * Graph URI: `http://www.animalgenome.org/QTLdb/pig`
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
@@ -12,7 +12,7 @@ PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX faldo: <http://biohackathon.org/resource/faldo#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 ```
-* Graph URI: `http://ensembl.org/Sus_scrofa`
+* Graph URI: `http://ensembl.org/pig`
 ```
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -42,7 +42,7 @@ PREFIX taxon: <http://identifiers.org/taxonomy/>
 PREFIX uniparc: <http://purl.uniprot.org/uniparc/>
 ```
 
-### 1. Count all known QTLs in pig.
+**1. Count all known QTLs in pig.**
 ```
 SELECT
    COUNT(DISTINCT ?qtl) AS ?n
@@ -52,7 +52,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 ```
 
-### 2. Count QTLs associated with the trait of interest.
+**2. Count QTLs associated with the trait of interest.**
 ```
 SELECT
    COUNT(DISTINCT ?qtl) AS ?n
@@ -63,7 +63,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 ```
 
-### 3. Count QTLs across the pig chromosomes.
+**3. Count QTLs across the pig chromosomes.**
 ```
 SELECT
    REPLACE(str(?chr), '.+/', '') AS ?chr
@@ -75,7 +75,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 GROUP BY ?chr ORDER BY DESC(?n)
 ```
 
-### 4. Count trait-associated QTLs across the pig chromosomes.
+**4. Count trait-associated QTLs across the pig chromosomes.**
 ```
 SELECT
    REPLACE(str(?chr), '.+/', '') AS ?chr
@@ -89,7 +89,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 GROUP BY ?chr ORDER BY DESC(?n)
 ```
 
-### 5. Count articles (PubMed IDs) that reference trait-associated QTLs.
+**5. Count articles (PubMed IDs) that reference trait-associated QTLs.**
 ```
 SELECT
    COUNT(DISTINCT ?pmid) AS ?n
@@ -101,7 +101,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 ```
 
-### 6. List articles sorted by the number of trait-associated QTLs.
+**6. List articles sorted by the number of trait-associated QTLs.**
 ```
 SELECT
    ?pmid
@@ -115,7 +115,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 GROUP BY ?pmid ORDER BY DESC(?n)
 ```
 
-### 7. List pig breeds sorted by the number of trait-associated QTLs.
+**7. List pig breeds sorted by the number of trait-associated QTLs.**
 ```
 SELECT
    str(?breed_name) AS ?breed_name
@@ -134,7 +134,7 @@ WHERE {
 GROUP BY ?breed_name ORDER BY DESC(?n)
 ```
 
-### 8. List trait-associated QTLs sorted by the number of genes with which they overlap.
+**8. List trait-associated QTLs sorted by the number of genes with which they overlap.**
 ```
 SELECT
    ?qtl_id
@@ -149,7 +149,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 GROUP BY ?qtl_id ORDER BY DESC(?n)
 ```
 
-### 9. Count Ensembl genes that overlap with trait-associated QTLs.
+**9. Count Ensembl genes that overlap with trait-associated QTLs.**
 ```
 SELECT
    COUNT(DISTINCT ?gene)
@@ -161,12 +161,12 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 ```
 
-### 10. List gene(symbol)-QTL associations incl. chromosome info.
+**10. List gene-QTL associations incl. chromosome info.**
 ```
 SELECT
    DISTINCT(str(?qtl_id)) as ?qtl_id
    str(?gene_symb) as ?gene_symb
-   REPLACE(str(?chr), '.+/', '') AS ?chr
+   replace(str(?chr), '.+/', '') AS ?chr
 WHERE {
    GRAPH <http://www.animalgenome.org/QTLdb/pig> {
       ?qtl a obo:SO_0000771 ;
@@ -182,11 +182,11 @@ WHERE {
 }
 ```
 
-### 11. Count UniProt accessions referenced from Ensembl.
+**11. Count UniProt accessions referenced from Ensembl.**
 ```
 SELECT
    COUNT(DISTINCT ?uniprot_acc)
-FROM <http://ensembl.org/Sus_scrofa>
+FROM <http://ensembl.org/pig>
 WHERE {
    ?s a <http://identifiers.org/uniprot> ;
       sio:SIO_000671 [ sio:SIO_000300 ?uniprot_acc ]
@@ -194,12 +194,12 @@ WHERE {
 }
 ```
 
-### 12. Count UniProt accessions referenced from Ensembl and coded by genes associated with the trait of interest.
+**12. Count UniProt accessions referenced from Ensembl and coded by genes associated with the trait of interest.**
 ```
 SELECT
    COUNT(DISTINCT ?uniprot)
 WHERE {
-   GRAPH <http://ensembl.org/Sus_scrofa> {
+   GRAPH <http://ensembl.org/pig> {
       ?gene a obo:SO_0001217 ;
          rdfs:seeAlso ?uniprot .
       FILTER regex(?uniprot, 'uniprot/')
