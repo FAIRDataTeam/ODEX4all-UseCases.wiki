@@ -136,18 +136,28 @@ GROUP BY ?breed_name ORDER BY DESC(?n)
 
 **8. List trait-associated QTLs sorted by the number of genes with which they overlap.**
 ```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
 SELECT
-   ?qtl_id
+   str(?qtl_id) as ?qtl_id
+   ?pid
    COUNT(?gene) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
    ?qtl a obo:SO_0000771 ;
-      dcterms:source ?qtl_id ;
+      dcterms:identifier ?qtl_id ;
+      dcterms:source ?pid ;
       obo:SO_overlaps ?gene ;
       obo:RO_0002610 ?trait .
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
-GROUP BY ?qtl_id ORDER BY DESC(?n)
+GROUP BY ?qtl_id ?pid ORDER BY DESC(?n)
 ```
+|qtl_id|pid                                 |n
+|------|------------------------------------|----
+|5226  |http://identifiers.org/pigQTLdb/5226|3034
+|5223  |http://identifiers.org/pigQTLdb/5223|2546
+...
 
 **9. Count Ensembl genes that overlap with trait-associated QTLs.**
 ```
