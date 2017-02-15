@@ -69,8 +69,10 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 ```
 ->258
 
-**3. Count QTLs across the pig chromosomes.**
+**3. Count all QTLs (regardless of trait of interest) across the pig chromosomes.**
 ```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+
 SELECT
    REPLACE(str(?chr), '.+/', '') AS ?chr
    COUNT(DISTINCT ?qtl) AS ?n
@@ -80,9 +82,16 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 GROUP BY ?chr ORDER BY DESC(?n)
 ```
+|chr|n
+|---|----
+|1  |2072
+|7  |1732
+...
 
 **4. Count trait-associated QTLs across the pig chromosomes.**
 ```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+
 SELECT
    REPLACE(str(?chr), '.+/', '') AS ?chr
    COUNT(DISTINCT ?qtl) AS ?n
@@ -94,6 +103,11 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 GROUP BY ?chr ORDER BY DESC(?n)
 ```
+|chr|n
+|---|---
+|7  |54
+|8  |49
+...
 
 **5. Count articles (or PubMed IDs) in which the trait-associated QTLs are described.**
 ```
