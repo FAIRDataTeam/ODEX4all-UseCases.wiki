@@ -103,6 +103,9 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 
 **6. List articles sorted by the number of trait-associated QTLs.**
 ```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX bibo: <http://purl.org/ontology/bibo/>
+
 SELECT
    ?pmid
    COUNT(?qtl) AS ?n
@@ -114,9 +117,17 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 GROUP BY ?pmid ORDER BY DESC(?n)
 ```
+|pmid	                               |n
+|--------------------------------------|---
+|http://identifiers.org/pubmed/26830357|130
+|http://identifiers.org/pubmed/24981054|78
+...
 
 **7. List pig breeds sorted by the number of trait-associated QTLs.**
 ```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
 SELECT
    str(?breed_name) AS ?breed_name
    COUNT(?qtl) AS ?n
@@ -133,6 +144,11 @@ WHERE {
 }
 GROUP BY ?breed_name ORDER BY DESC(?n)
 ```
+|breed_name |n
+|-----------|---
+|Large White|310
+Duroc       |116
+...
 
 **8. List trait-associated QTLs sorted by the number of genes with which they overlap.**
 ```
