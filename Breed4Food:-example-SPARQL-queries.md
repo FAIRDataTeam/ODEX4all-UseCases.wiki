@@ -42,18 +42,17 @@ PREFIX taxon: <http://identifiers.org/taxonomy/>
 PREFIX uniparc: <http://purl.uniprot.org/uniparc/>
 ```
 
-**1. Count all QTLs as known in pig QTLdb.**
+**1. Count all QTLs in pig QTLdb.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
 SELECT
-   COUNT(DISTINCT ?qtl) AS ?n
+   COUNT(*)
 FROM <http://www.animalgenome.org/QTLdb/pig> {
-   ?qtl a obo:SO_0000771 ;
-      obo:RO_0002610 ?trait
+   ?qtl a obo:SO_0000771
 }
 ```
-->15746
+->15905
 
 **2. Count QTLs associated with the trait of interest (i.e. nipple quantity/teat number via VT/CMO ontologies).**
 ```
