@@ -161,7 +161,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 }
 ```
 
-**10. List gene-QTL associations incl. chromosome and PubMed ID info.**
+**10. List genes contained in QTL regions incl. chromosome and PubMed ID info.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -171,7 +171,7 @@ SELECT
    DISTINCT(str(?qtl_id)) as ?qtl_id
    str(?gene_symb) as ?gene_symb
    replace(str(?chr), '.+/', '') AS ?chr
-   ?pmid
+   ?pmid_uri
 WHERE {
    GRAPH <http://www.animalgenome.org/QTLdb/pig> {
       ?qtl a obo:SO_0000771 ;
@@ -179,7 +179,7 @@ WHERE {
          obo:SO_part_of ?chr ;
          obo:SO_overlaps ?gene ;
          obo:RO_0002610 ?trait ;
-         bibo:isReferencedBy ?pmid .
+         bibo:isReferencedBy ?pmid_uri .
       FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
    }
    GRAPH <http://www.ensembl.org/pig> {
@@ -187,6 +187,11 @@ WHERE {
    }
 }
 ```
+|qtl_id |gene_symb|chr|pmid_uri
+|-------|---------|---|--------
+|QTL:277|EIF2S1   |7  |http://identifiers.org/pubmed/11167524
+|QTL:277|MAX      |7  |http://identifiers.org/pubmed/11167524
+...
 
 **11. Count UniProt accessions referenced from Ensembl.**
 ```
