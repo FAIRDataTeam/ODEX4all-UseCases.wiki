@@ -293,36 +293,44 @@ PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
 PREFIX sio: <http://semanticscience.org/resource/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
 
 SELECT
    DISTINCT(str(?qtl_id)) as ?qtl_id
-   str(?gene_symb) as ?gene_symb
+   ?qtldb
+   str(?gene_symbol) as ?gene_symbol
    replace(str(?chr), '.+/', '') AS ?chr
-   ?pmid
+   ?pubmed
    ?omim
 WHERE {
    GRAPH <http://www.animalgenome.org/QTLdb/pig> {
       ?qtl a obo:SO_0000771 ;
-         rdfs:label ?qtl_id ;
+         dcterms:identifier ?qtl_id ;
+         dcterms:source ?qtldb ;
          obo:SO_part_of ?chr ;
          obo:SO_overlaps ?gene ;
          obo:RO_0002610 ?trait ;
-         bibo:isReferencedBy ?pmid .
+         bibo:isReferencedBy ?pubmed .
       FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
    }
    GRAPH <http://www.ensembl.org/pig> {
-      ?gene rdfs:label ?gene_symb ;
-         sio:SIO_000558 ?ortholog 
+      ?gene rdfs:label ?gene_symbol;
+         sio:SIO_000558 ?ortholog
    }
    GRAPH <http://www.ensembl.org/human> {
-      ?ortholog obo:RO_0002331 ?omim
+      ?ortholog obo:RO_0002331 ?bio2rdf_omim
+   }
+   GRAPH <http://bio2rdf.org/omim_resource:bio2rdf.dataset.omim.R4> {
+      ?bio2rdf_omim a ?type ;
+         owl:sameAs ?omim
    }
 }
 ```
-|qtl_id|gene_symb|chr|pmid                                  |omim
-|-------|--------|---|--------------------------------------|---
-|QTL:277|EIF2S1  |7  |http://identifiers.org/pubmed/11167524|http://bio2rdf.org/omim:603907
-|QTL:277|MAX     |7  |http://identifiers.org/pubmed/11167524|http://bio2rdf.org/omim:154950
+|qtl_id|qtldb|gene_symbol|chr|pubmed|omim
+|------|-----|-----------|---|------|----
+|277|http://identifiers.org/pigQTLdb/277|MAX|7|http://identifiers.org/pubmed/11167524|http://identifiers.org/omim/154950
+|277|http://identifiers.org/pigQTLdb/277|ANPEP|7|http://identifiers.org/pubmed/11167524|http://identifiers.org/omim/151530
+
 ...
 
 (9371 rows in total)
