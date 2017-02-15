@@ -42,7 +42,7 @@ PREFIX taxon: <http://identifiers.org/taxonomy/>
 PREFIX uniparc: <http://purl.uniprot.org/uniparc/>
 ```
 
-**1. Count all QTLs known in pig (according to pig QTLdb).**
+**1. Count all QTLs as known in pig QTLdb.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -69,7 +69,37 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 ```
 ->258
 
-**3. Count all QTLs (regardless of trait of interest) across the pig chromosomes.**
+**3. Count only those trait-associated QTLs that do contain/overlap with protein-coding genes.
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+
+SELECT
+   COUNT(DISTINCT ?qtl)
+FROM <http://www.animalgenome.org/QTLdb/pig> {
+   ?qtl a obo:SO_0000771 ;
+      obo:RO_0002610 ?trait ;
+      obo:SO_overlaps ?gene .
+   FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
+}
+```
+->173
+
+**4. Count only those trait-associated QTLs that do NOT contain/overlap with protein-coding genes.**
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+
+SELECT
+   COUNT(DISTINCT ?qtl)
+FROM <http://www.animalgenome.org/QTLdb/pig> {
+   ?qtl a obo:SO_0000771 ;
+      obo:RO_0002610 ?trait .
+   MINUS { ?qtl obo:SO_overlaps ?gene } .
+   FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
+}
+```
+->85
+
+**5. Count all QTLs (regardless of trait of interest) across the pig chromosomes.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -90,7 +120,7 @@ GROUP BY ?chr ORDER BY DESC(?n)
 
 (20 rows in total)
 
-**4. Count trait-associated QTLs across the pig chromosomes.**
+**6. Count trait-associated QTLs across the pig chromosomes.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -113,7 +143,7 @@ GROUP BY ?chr ORDER BY DESC(?n)
 
 (19 rows in total)
 
-**5. Count articles (PubMed IDs) that reference QTLs associated with the trait of interest.**
+**7. Count articles (PubMed IDs) that reference QTLs associated with the trait of interest.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
@@ -129,7 +159,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 ```
 ->20
 
-**6. List articles sorted by the number of trait-associated QTLs.**
+**8. List articles sorted by the number of trait-associated QTLs.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
@@ -153,7 +183,7 @@ GROUP BY ?pmid ORDER BY DESC(?n)
 
 (20 rows in total)
 
-**7. List pig breeds sorted by the number of trait-associated QTLs.**
+**9. List pig breeds sorted by the number of trait-associated QTLs.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -182,7 +212,7 @@ Duroc       |116
 
 (7 rows in total)
 
-**8. List trait-associated QTLs sorted by the number of genes with which they overlap.**
+**10. List trait-associated QTLs sorted by the number of genes with which they overlap.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
@@ -209,7 +239,7 @@ GROUP BY ?qtl_id ?pid ORDER BY DESC(?n)
 
 (173 rows in total)
 
-**9. Count Ensembl genes that overlap with trait-associated QTLs.**
+**11. Count Ensembl genes that overlap with trait-associated QTLs.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -224,7 +254,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 ```
 ->10165
 
-**10. List genes in QTLs associated with the trait of interest (incl. chromosome and PubMed ID info).**
+**12. List genes in QTLs associated with the trait of interest (incl. chromosome and PubMed ID info).**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -258,7 +288,7 @@ WHERE {
 
 (12114 rows in total)
 
-**11. List only those pig genes in QTLs associated with the trait of interest which have human orthologs referenced in OMIM (incl. chromosome, PubMed and OMIM IDs).**
+**13. List only those pig genes in QTLs associated with the trait of interest which have human orthologs referenced in OMIM (incl. chromosome, PubMed and OMIM IDs).**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -298,7 +328,7 @@ WHERE {
 
 (9371 rows in total)
 
-**12. Count unique protein accessions from UniProt that are referenced in Ensembl.**
+**14. Count unique protein accessions from UniProt that are referenced in Ensembl.**
 ```
 PREFIX sio: <http://semanticscience.org/resource/>
 
@@ -313,7 +343,7 @@ WHERE {
 ```
 ->25202
 
-**13. Count unique protein accessions from UniProt that are referenced in Ensembl and in pig QTLdb for the trait of interest.**
+**15. Count unique protein accessions from UniProt that are referenced in Ensembl and in pig QTLdb for the trait of interest.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
