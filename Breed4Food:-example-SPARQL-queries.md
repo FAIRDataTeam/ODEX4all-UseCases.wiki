@@ -389,12 +389,13 @@ PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
 SELECT
-   COUNT(DISTINCT ?uniprot) AS ?n
+   COUNT(DISTINCT ?xref) AS ?n
 WHERE {
    GRAPH <http://www.ensembl.org/pig> {
-      ?gene a obo:SO_0001217 ;
-         rdfs:seeAlso ?uniprot .
-      FILTER regex(?uniprot, 'uniprot/')
+      ?transcript obo:SO_transcribed_from ?gene ;
+         obo:SO_translates_to ?protein .
+      ?protein rdfs:seeAlso ?xref .
+      FILTER regex(?xref, 'http://identifiers.org/uniprot')
    }
    GRAPH <http://www.animalgenome.org/QTLdb/pig> {
       ?qtl a obo:SO_0000771 ;
@@ -406,4 +407,4 @@ WHERE {
 ```
 |n
 |---
-|811
+|11667
