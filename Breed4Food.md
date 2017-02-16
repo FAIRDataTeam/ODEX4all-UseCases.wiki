@@ -26,7 +26,7 @@
   
 **Query and output:** being a list of candidate genes and their orthologues with associated phenotypes for a given QTL (SSC7 102.01-105.22)  
   
-**Other example queries:** Pig QTLdb-LD example queries in SPARQL can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-SPARQL-example-querieslinks to Github)  
+**Other example queries:** Pig QTLdb-LD example queries in SPARQL can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-example-SPARQL-queries)  
   
 **Features:**  
 -	Browsing functionality (Pig QTLdb-LD Linked Data Browser [screenshots](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-Linked-Data-browser))  
