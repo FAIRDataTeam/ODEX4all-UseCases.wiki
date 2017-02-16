@@ -100,14 +100,16 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 
 **5. Count QTLs across pig chromosomes (regardless of the trait of interest).**
 ```
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
 SELECT
-   REPLACE(str(?chr), '.+/', '') AS ?chr
+   ?chr
    COUNT(DISTINCT ?qtl) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
    ?qtl a obo:SO_0000771 .
-   ?qtl obo:SO_part_of ?chr .
+   ?qtl obo:SO_part_of/rdfs:label ?chr_lb.
+   BIND(replace(?chr_lb, '.+\\.', '') AS ?chr)
 }
 GROUP BY ?chr
 ORDER BY DESC(?n)
@@ -141,12 +143,13 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
 SELECT
-   replace(?chr, '.+\\.', '') AS ?chr
+   ?chr
    COUNT(DISTINCT ?qtl) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
    ?qtl a obo:SO_0000771 ;
-      obo:SO_part_of/rdfs:label ?chr ;
+      obo:SO_part_of/rdfs:label ?chr_lb ;
       obo:RO_0002610 ?trait .
+   BIND(replace(?chr_lb, '.+\\.', '') AS ?chr)
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
 GROUP BY ?chr
@@ -179,16 +182,19 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 
 **8. List top 3 articles describing most QTLs associated with the trait.**
 ```
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
 
 SELECT
-   concat('[pmid:', replace(str(?pubmed), '.+/', ''), '](', ?pubmed, ')') AS ?pubmed
+   ?pubmed
    COUNT(?qtl) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
    ?qtl a obo:SO_0000771 ;
       obo:RO_0002610 ?trait ;
-      bibo:isReferencedBy ?pubmed .
+      bibo:isReferencedBy ?pmid .
+   ?pmid rdfs:label ?lb
+   BIND(concat('[', ?lb,'](', ?pmid, ')') AS ?pubmed)
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
 GROUP BY ?pubmed
@@ -197,9 +203,9 @@ LIMIT 3
 ```
 |pubmed|n
 |---|---
-|[pmid:26830357](http://identifiers.org/pubmed/26830357)|130
-|[pmid:24981054](http://identifiers.org/pubmed/24981054)|78
-|[pmid:26202474](http://identifiers.org/pubmed/26202474)|60
+|[PMID:26830357](http://identifiers.org/pubmed/26830357)|130
+|[PMID:24981054](http://identifiers.org/pubmed/24981054)|78
+|[PMID:26202474](http://identifiers.org/pubmed/26202474)|60
 
 **9. List pig breeds sorted by the number of trait-associated QTLs.**
 ```
@@ -312,7 +318,7 @@ ORDER BY ?qtldb
 
 (12856 rows in total)
 
-**13. List only those pig genes in QTLs associated with the trait of interest which have human orthologs referenced in OMIM (incl. chromosome, PubMed and OMIM IDs).**
+**13. List only those trait-associated QTLs with (pig) genes that have a corresponding human ortholog(s) referenced in OMIM.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -321,22 +327,22 @@ PREFIX sio: <http://semanticscience.org/resource/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 
 SELECT
-   DISTINCT(str(?qtl_id)) as ?qtl_id
-   ?qtldb
+   DISTINCT(?qtldb) AS ?qtldb
    str(?gene_symbol) as ?gene_symbol
-   replace(str(?chr), '.+/', '') AS ?chr
-   ?pubmed
-   ?omim
+   concat('[', bif:upper(?id), '](', ?bio2rdf_omim, ')') AS ?omim
+   concat('[', ?lb,'](', ?pmid, ')') AS ?pubmed
 WHERE {
    GRAPH <http://www.animalgenome.org/QTLdb/pig> {
       ?qtl a obo:SO_0000771 ;
-         dcterms:identifier ?qtl_id ;
-         dcterms:source ?qtldb ;
+         dcterms:source ?db ;
+         rdfs:label ?qtl_id ;
          obo:SO_part_of ?chr ;
          obo:SO_overlaps ?gene ;
-         obo:RO_0002610 ?trait ;
-         bibo:isReferencedBy ?pubmed .
-      FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
+         bibo:isReferencedBy ?pmid ;
+         obo:RO_0002610 ?trait .
+      ?pmid rdfs:label ?lb .
+      FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473)) .
+      BIND(concat('[', ?qtl_id, '](', ?db, ')') AS ?qtldb)
    }
    GRAPH <http://www.ensembl.org/pig> {
       ?gene rdfs:label ?gene_symbol;
@@ -346,16 +352,16 @@ WHERE {
       ?ortholog obo:RO_0002331 ?bio2rdf_omim
    }
    GRAPH <http://bio2rdf.org/omim_resource:bio2rdf.dataset.omim.R4> {
-      ?bio2rdf_omim a ?type ;
-         owl:sameAs ?omim
+      ?bio2rdf_omim dcterms:identifier ?id
    }
 }
+ORDER BY ?qtldb
 ```
-|qtl_id|qtldb|gene_symbol|chr|pubmed|omim
-|------|-----|-----------|---|------|----
-|277|http://identifiers.org/pigQTLdb/277|MAX|7|http://identifiers.org/pubmed/11167524|http://identifiers.org/omim/154950
-|277|http://identifiers.org/pigQTLdb/277|ANPEP|7|http://identifiers.org/pubmed/11167524|http://identifiers.org/omim/151530
-
+|qtldb|gene_symbol|omim|pubmed
+|---|---|---|---
+|[QTL:17547](http://identifiers.org/pigQTLdb/17547)|HDAC1|[OMIM:601241](http://bio2rdf.org/omim:601241)|[PMID:21108822](http://identifiers.org/pubmed/21108822)
+|[QTL:17547](http://identifiers.org/pigQTLdb/17547)|MYOM1|[OMIM:603508](http://bio2rdf.org/omim:603508)|[PMID:21108822](http://identifiers.org/pubmed/21108822)
+|[QTL:17547](http://identifiers.org/pigQTLdb/17547)|S100PBP|[OMIM:611889](http://bio2rdf.org/omim:611889)|[PMID:21108822](http://identifiers.org/pubmed/21108822)
 ...
 
 (9371 rows in total)
