@@ -1,30 +1,24 @@
 **Namespace prefixes**
-* Graph URI: `http://www.animalgenome.org/QTLdb/pig`
+* some boilerplate ([prefix.cc](http://prefix.cc/) lookup service)
 ```
-PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX bibo: <http://purl.org/ontology/bibo/>
-PREFIX qtldb: <http://identifiers.org/pigQTLdb/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-PREFIX pubmed: <http://identifiers.org/pubmed/>
-PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-PREFIX faldo: <http://biohackathon.org/resource/faldo#>
-PREFIX dcterms: <http://purl.org/dc/terms/>
-```
-* Graph URI: `http://www.ensembl.org/pig`
-```
-PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-PREFIX xml: <http://www.w3.org/XML/1998/namespace>
-PREFIX void: <http://rdfs.org/ns/void#>
-PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+```
+
+* domain-specific
+```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX sio: <http://semanticscience.org/resource/>
-PREFIX identifiers: <http://identifiers.org/>
-PREFIX ident_type: <http://idtype.identifiers.org/>
+PREFIX qtldb: <http://identifiers.org/pigQTLdb/>
+PREFIX bibo: <http://purl.org/ontology/bibo/>
+PREFIX pubmed: <http://identifiers.org/pubmed/>
+PREFIX faldo: <http://biohackathon.org/resource/faldo#>
 PREFIX prosite: <http://purl.uniprot.org/prosite/>
 PREFIX prints: <http://purl.uniprot.org/prints/>
 PREFIX pirsf: <http://purl.uniprot.org/pirsf/>
@@ -47,12 +41,14 @@ PREFIX uniparc: <http://purl.uniprot.org/uniparc/>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
 SELECT
-   COUNT(*)
+   COUNT(*) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
    ?qtl a obo:SO_0000771
 }
 ```
-->15905
+|n
+|---
+|15905
 
 **2. Count QTLs associated with the trait of interest (i.e. nipple quantity/teat number via VT/CMO ontologies).**
 ```
@@ -66,14 +62,16 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
 ```
-->258
+|n
+|---
+|258
 
-**3. Count only those trait-associated QTLs that do contain/overlap with protein-coding genes.**
+**3. Count only those trait-associated QTLs that overlap with protein-coding genes.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
 SELECT
-   COUNT(DISTINCT ?qtl)
+   COUNT(DISTINCT ?qtl) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
    ?qtl a obo:SO_0000771 ;
       obo:RO_0002610 ?trait ;
@@ -81,14 +79,16 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
 ```
-->173
+|n
+|---
+|173
 
-**4. Count only those trait-associated QTLs that do NOT contain/overlap with protein-coding genes.**
+**4. Count only those trait-associated QTLs that do NOT overlap with protein-coding genes.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
 SELECT
-   COUNT(DISTINCT ?qtl)
+   COUNT(DISTINCT ?qtl) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
    ?qtl a obo:SO_0000771 ;
       obo:RO_0002610 ?trait .
@@ -96,7 +96,9 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
 ```
-->85
+|n
+|---
+|85
 
 **5. Count all QTLs (regardless of trait of interest) across the pig chromosomes.**
 ```
