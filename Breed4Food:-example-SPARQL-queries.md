@@ -100,7 +100,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 |---
 |85
 
-**5. Count all QTLs (regardless of trait of interest) across the pig chromosomes.**
+**5. Count QTLs (regardless of trait of interest) across pig chromosomes.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -111,17 +111,33 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
    ?qtl a obo:SO_0000771 .
    ?qtl obo:SO_part_of ?chr .
 }
-GROUP BY ?chr ORDER BY DESC(?n)
+GROUP BY ?chr
+ORDER BY DESC(?n)
 ```
 |chr|n
-|---|----
-|1  |2072
-|7  |1732
-...
+|---|---
+|1|2072
+|7|1732
+|2|1722
+|6|1397
+|4|1181
+|14|938
+|8|870
+|13|761
+|12|672
+|15|651
+|9|646
+|3|603
+|5|581
+|16|495
+|X|406
+|10|317
+|17|288
+|18|287
+|11|285
+|Y|1
 
-(20 rows in total)
-
-**6. Count trait-associated QTLs across the pig chromosomes.**
+**6. List the top 3 chromosomes with the most QTLs associated with the trait of interest.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -134,15 +150,15 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
       obo:RO_0002610 ?trait .
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
-GROUP BY ?chr ORDER BY DESC(?n)
+GROUP BY ?chr
+ORDER BY DESC(?n)
+LIMIT 3
 ```
 |chr|n
 |---|---
-|7  |54
-|8  |49
-...
-
-(19 rows in total)
+|7|54
+|8|49
+|1|22
 
 **7. Count articles (PubMed IDs) that reference QTLs associated with the trait of interest.**
 ```
