@@ -1,5 +1,5 @@
 **Namespace prefixes**
-* some boilerplate ([prefix.cc](http://prefix.cc/) lookup service)
+* some boilerplate (e.g. check [prefix.cc](http://prefix.cc/) lookup service)
 ```
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -26,14 +26,12 @@ PREFIX superfamily: <http://purl.uniprot.org/supfam/>
 PREFIX tigrfam: <http://purl.uniprot.org/tigrfams/>
 PREFIX pfam: <http://purl.uniprot.org/pfam/>
 PREFIX smart: <http://purl.uniprot.org/smart/>
-PREFIX faldo: <http://biohackathon.org/resource/faldo#>
 PREFIX ensembl: <http://rdf.ebi.ac.uk/resource/ensembl/>
 PREFIX transcript: <http://rdf.ebi.ac.uk/resource/ensembl.transcript/>
 PREFIX protein: <http://rdf.ebi.ac.uk/resource/ensembl.protein/>
 PREFIX exon: <http://rdf.ebi.ac.uk/resource/ensembl.exon/>
 PREFIX term: <http://rdf.ebi.ac.uk/terms/ensembl/>
 PREFIX taxon: <http://identifiers.org/taxonomy/>
-PREFIX uniparc: <http://purl.uniprot.org/uniparc/>
 ```
 
 **1. Count all QTLs in pig QTLdb.**
@@ -137,16 +135,17 @@ ORDER BY DESC(?n)
 |11|285
 |Y|1
 
-**6. List the top 3 chromosomes with the most QTLs associated with the trait of interest.**
+**6. List top 3 chromosomes with the most QTLs associated with the trait of interest.**
 ```
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
 SELECT
-   REPLACE(str(?chr), '.+/', '') AS ?chr
+   replace(?chr, '.+\\.', '') AS ?chr
    COUNT(DISTINCT ?qtl) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
    ?qtl a obo:SO_0000771 ;
-      obo:SO_part_of ?chr ;
+      obo:SO_part_of/rdfs:label ?chr ;
       obo:RO_0002610 ?trait .
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
@@ -160,7 +159,7 @@ LIMIT 3
 |8|49
 |1|22
 
-**7. Count articles (PubMed IDs) that reference QTLs associated with the trait of interest.**
+**7. Count articles/PubMed IDs that reference QTLs associated with the trait of interest.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
@@ -174,36 +173,38 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
 ```
-->20
+|n
+|---
+|20
 
-**8. List articles sorted by the number of trait-associated QTLs.**
+**8. List top 3 articles with the most trait-associated QTLs described.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
 
 SELECT
-   ?pmid
+   concat('[pmid:', replace(str(?pubmed), '.+/', ''), '](', ?pubmed, ')') AS ?pubmed
    COUNT(?qtl) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
    ?qtl a obo:SO_0000771 ;
       obo:RO_0002610 ?trait ;
-      bibo:isReferencedBy ?pmid .
+      bibo:isReferencedBy ?pubmed .
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
-GROUP BY ?pmid ORDER BY DESC(?n)
+GROUP BY ?pubmed
+ORDER BY DESC(?n)
+LIMIT 3
 ```
-|pmid	                               |n
-|--------------------------------------|---
-|http://identifiers.org/pubmed/26830357|130
-|http://identifiers.org/pubmed/24981054|78
-...
-
-(20 rows in total)
+|pubmed|n
+|---|---
+|[pmid:26830357](http://identifiers.org/pubmed/26830357)|130
+|[pmid:24981054](http://identifiers.org/pubmed/24981054)|78
+|[pmid:26202474](http://identifiers.org/pubmed/26202474)|60
 
 **9. List pig breeds sorted by the number of trait-associated QTLs.**
 ```
-PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX obo: <http://purl.obolibrary.org/obo/>
 
 SELECT
    str(?breed_name) AS ?breed_name
@@ -219,15 +220,18 @@ WHERE {
       ?breed rdfs:label ?breed_name
    }
 }
-GROUP BY ?breed_name ORDER BY DESC(?n)
+GROUP BY ?breed_name
+ORDER BY DESC(?n)
 ```
-|breed_name |n
-|-----------|---
+|breed_name|n
+|---|---
 |Large White|310
-Duroc       |116
-...
-
-(7 rows in total)
+|Duroc|116
+|Meishan|66
+|Erhualian|56
+|Landrace|48
+|Pietrain|34
+|Yorkshire|4
 
 **10. List trait-associated QTLs sorted by the number of genes with which they overlap.**
 ```
