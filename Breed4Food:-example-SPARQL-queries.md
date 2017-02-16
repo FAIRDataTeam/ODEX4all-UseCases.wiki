@@ -383,7 +383,7 @@ WHERE {
 |---
 |25202
 
-**15. Count unique protein accessions (from UniProt) referenced in Ensembl and in pig QTLdb for the trait of interest.**
+**15. Count unique protein accessions (from UniProt) referenced via Ensembl and pig QTLdb for the trait of interest.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
