@@ -256,7 +256,50 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 |---
 |10165
 
-**11. List top 3 QTLs associated with the trait and with most genes.**
+**11. Count unique protein accessions (from UniProt) referenced in Ensembl.**
+```
+PREFIX sio: <http://semanticscience.org/resource/>
+
+SELECT
+   COUNT(DISTINCT ?uniprot_acc) AS ?n
+FROM <http://www.ensembl.org/pig>
+WHERE {
+   ?s a <http://identifiers.org/uniprot> ;
+      sio:SIO_000671 [ sio:SIO_000300 ?uniprot_acc ]
+   FILTER regex(?uniprot_acc, '^[A-Z0-9]+$')
+}
+```
+|n
+|---
+|25202
+
+**12. Count unique protein accessions (from UniProt) referenced via Ensembl and pig QTLdb for the trait of interest.**
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT
+   COUNT(DISTINCT ?xref) AS ?n
+WHERE {
+   GRAPH <http://www.ensembl.org/pig> {
+      ?transcript obo:SO_transcribed_from ?gene ;
+         obo:SO_translates_to ?protein .
+      ?protein rdfs:seeAlso ?xref .
+      FILTER regex(?xref, 'http://identifiers.org/uniprot')
+   }
+   GRAPH <http://www.animalgenome.org/QTLdb/pig> {
+      ?qtl a obo:SO_0000771 ;
+      obo:SO_overlaps ?gene ;
+         obo:RO_0002610 ?trait .
+      FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
+   }
+}
+```
+|n
+|---
+|11667
+
+**13. List top 3 QTLs associated with the trait and with most genes.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
@@ -284,7 +327,7 @@ LIMIT 3
 |[QTL:5223](http://identifiers.org/pigQTLdb/5223)|2546
 |[QTL:5257](http://identifiers.org/pigQTLdb/5257)|2340
 
-**12. List genes in QTLs associated with the trait.**
+**14. List genes in QTLs associated with the trait.**
 ```
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
@@ -318,7 +361,7 @@ ORDER BY ?qtldb
 
 (12856 rows in total)
 
-**13. List only those trait-associated QTLs with (pig) genes that have human orthologs referenced in OMIM.**
+**15. List only those trait-associated QTLs with (pig) genes that have human orthologs referenced in OMIM.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -365,46 +408,3 @@ ORDER BY ?qtldb
 ...
 
 (9371 rows in total)
-
-**14. Count unique protein accessions (from UniProt) referenced in Ensembl.**
-```
-PREFIX sio: <http://semanticscience.org/resource/>
-
-SELECT
-   COUNT(DISTINCT ?uniprot_acc) AS ?n
-FROM <http://www.ensembl.org/pig>
-WHERE {
-   ?s a <http://identifiers.org/uniprot> ;
-      sio:SIO_000671 [ sio:SIO_000300 ?uniprot_acc ]
-   FILTER regex(?uniprot_acc, '^[A-Z0-9]+$')
-}
-```
-|n
-|---
-|25202
-
-**15. Count unique protein accessions (from UniProt) referenced via Ensembl and pig QTLdb for the trait of interest.**
-```
-PREFIX obo: <http://purl.obolibrary.org/obo/>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-
-SELECT
-   COUNT(DISTINCT ?xref) AS ?n
-WHERE {
-   GRAPH <http://www.ensembl.org/pig> {
-      ?transcript obo:SO_transcribed_from ?gene ;
-         obo:SO_translates_to ?protein .
-      ?protein rdfs:seeAlso ?xref .
-      FILTER regex(?xref, 'http://identifiers.org/uniprot')
-   }
-   GRAPH <http://www.animalgenome.org/QTLdb/pig> {
-      ?qtl a obo:SO_0000771 ;
-      obo:SO_overlaps ?gene ;
-         obo:RO_0002610 ?trait .
-      FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
-   }
-}
-```
-|n
-|---
-|11667
