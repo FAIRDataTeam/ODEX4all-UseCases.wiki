@@ -48,7 +48,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 |---
 |15905
 
-**2. Count QTLs associated with the trait of interest (i.e. nipple quantity/teat number via VT/CMO ontologies).**
+**2. Count QTLs associated with the trait of interest only (i.e. nipple quantity/teat number via VT/CMO ontologies).**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -64,7 +64,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 |---
 |258
 
-**3. Count only those trait-associated QTLs that overlap with protein-coding genes.**
+**3. Count only those QTLs associated with the trait which overlap with protein-coding genes.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -81,7 +81,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 |---
 |173
 
-**4. Count only those trait-associated QTLs that do NOT overlap with protein-coding genes.**
+**4. Count only those QTLs associated with the trait which do NOT overlap with protein-coding genes.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -98,7 +98,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 |---
 |85
 
-**5. Count QTLs (regardless of trait of interest) across pig chromosomes.**
+**5. Count QTLs across pig chromosomes (regardless of the trait of interest).**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -135,7 +135,7 @@ ORDER BY DESC(?n)
 |11|285
 |Y|1
 
-**6. List top 3 chromosomes with the most QTLs associated with the trait of interest.**
+**6. List top 3 chromosomes with most QTLs associated with the trait.**
 ```
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
@@ -159,7 +159,7 @@ LIMIT 3
 |8|49
 |1|22
 
-**7. Count articles/PubMed IDs that reference QTLs associated with the trait of interest.**
+**7. Count articles/PubMed IDs describing QTLs associated with the trait.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
@@ -177,7 +177,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 |---
 |20
 
-**8. List top 3 articles with the most trait-associated QTLs described.**
+**8. List top 3 articles describing most QTLs associated with the trait.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
@@ -233,7 +233,7 @@ ORDER BY DESC(?n)
 |Pietrain|34
 |Yorkshire|4
 
-**10. Count genes (from Ensembl) contained in QTLs associated with the trait.**
+**10. Count unique genes (from Ensembl) in all QTLs associated with the trait.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
@@ -250,7 +250,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 |---
 |10165
 
-**11. List top 3 QTLs associated with the trait which entail most genes.**
+**11. List top 3 QTLs associated with the trait and with most genes.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
@@ -278,30 +278,21 @@ LIMIT 3
 |[QTL:5223](http://identifiers.org/pigQTLdb/5223)|2546
 |[QTL:5257](http://identifiers.org/pigQTLdb/5257)|2340
 
-**12. List genes in QTLs associated with the trait of interest (incl. chromosome and PubMed ID info).**
+**12. List genes in QTLs associated with the trait.**
 ```
-
-
-PREFIX obo: <http://purl.obolibrary.org/obo/>
-PREFIX dcterms: <http://purl.org/dc/terms/>
-
-PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX bibo: <http://purl.org/ontology/bibo/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX obo: <http://purl.obolibrary.org/obo/>
 
 SELECT
-   DISTINCT(str(?qtl_id)) as ?qtl_id
-   str(?gene_symbol) as ?gene_symbol
-   replace(str(?chr), '.+/', '') AS ?chr
-   ?pubmed
+   DISTINCT(str(?qtl_id)) AS ?qtl_id
+   str(?gene_symbol) AS ?gene_symbol
 WHERE {
    GRAPH <http://www.animalgenome.org/QTLdb/pig> {
       ?qtl a obo:SO_0000771 ;
          dcterms:identifier ?qtl_id ;
-         obo:SO_part_of ?chr ;
          obo:SO_overlaps ?gene ;
-         obo:RO_0002610 ?trait ;
-         bibo:isReferencedBy ?pubmed .
+         obo:RO_0002610 ?trait .
       FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
    }
    GRAPH <http://www.ensembl.org/pig> {
@@ -309,13 +300,13 @@ WHERE {
    }
 }
 ```
-|qtl_id|gene_symbol|chr|pubmed
-|------|---------|---|--------
-|277   |EIF2S1   |7  |http://identifiers.org/pubmed/11167524
-|277   |MAX      |7  |http://identifiers.org/pubmed/11167524
+|qtl_id|gene_symbol
+|---|---
+|1110|CDNF
+|1128|ARSG
+|277|EIF2S1
 ...
-
-(12114 rows in total)
+(12856 rows in total)
 
 **13. List only those pig genes in QTLs associated with the trait of interest which have human orthologs referenced in OMIM (incl. chromosome, PubMed and OMIM IDs).**
 ```
