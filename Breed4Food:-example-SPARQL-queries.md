@@ -318,7 +318,7 @@ ORDER BY ?qtldb
 
 (12856 rows in total)
 
-**13. List only those trait-associated QTLs with (pig) genes that have a corresponding human ortholog(s) referenced in OMIM.**
+**13. List only those trait-associated QTLs with (pig) genes that have human orthologs referenced in OMIM.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -366,12 +366,12 @@ ORDER BY ?qtldb
 
 (9371 rows in total)
 
-**14. Count unique protein accessions from UniProt that are referenced in Ensembl.**
+**14. Count unique protein accessions (from UniProt) referenced in Ensembl.**
 ```
 PREFIX sio: <http://semanticscience.org/resource/>
 
 SELECT
-   COUNT(DISTINCT ?uniprot_acc)
+   COUNT(DISTINCT ?uniprot_acc) AS ?n
 FROM <http://www.ensembl.org/pig>
 WHERE {
    ?s a <http://identifiers.org/uniprot> ;
@@ -379,15 +379,17 @@ WHERE {
    FILTER regex(?uniprot_acc, '^[A-Z0-9]+$')
 }
 ```
-->25202
+|n
+|---
+|25202
 
-**15. Count unique protein accessions from UniProt that are referenced in Ensembl and in pig QTLdb for the trait of interest.**
+**15. Count unique protein accessions (from UniProt) referenced in Ensembl and in pig QTLdb for the trait of interest.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
 SELECT
-   COUNT(DISTINCT ?uniprot)
+   COUNT(DISTINCT ?uniprot) AS ?n
 WHERE {
    GRAPH <http://www.ensembl.org/pig> {
       ?gene a obo:SO_0001217 ;
@@ -402,4 +404,6 @@ WHERE {
    }
 }
 ```
-->811
+|n
+|---
+|811
