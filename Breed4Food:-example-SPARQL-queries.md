@@ -285,27 +285,31 @@ PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 
 SELECT
-   DISTINCT(str(?qtl_id)) AS ?qtl_id
+   DISTINCT(?qtldb) AS ?qtldb
    str(?gene_symbol) AS ?gene_symbol
 WHERE {
    GRAPH <http://www.animalgenome.org/QTLdb/pig> {
       ?qtl a obo:SO_0000771 ;
-         dcterms:identifier ?qtl_id ;
+         dcterms:source ?db ;
+         rdfs:label ?qtl_id ;
          obo:SO_overlaps ?gene ;
          obo:RO_0002610 ?trait .
+      BIND(concat('[', ?qtl_id, '](', ?db, ')') AS ?qtldb) .
       FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
    }
    GRAPH <http://www.ensembl.org/pig> {
       ?gene rdfs:label ?gene_symbol
    }
 }
+ORDER BY ?qtldb
 ```
-|qtl_id|gene_symbol
+|qtldb|gene_symbol
 |---|---
-|1110|CDNF
-|1128|ARSG
-|277|EIF2S1
+|[QTL:1100](http://identifiers.org/pigQTLdb/1100)|PRMT9
+|[QTL:1100](http://identifiers.org/pigQTLdb/1100)|DKK2
+|[QTL:1100](http://identifiers.org/pigQTLdb/1100)|LNX1
 ...
+
 (12856 rows in total)
 
 **13. List only those pig genes in QTLs associated with the trait of interest which have human orthologs referenced in OMIM (incl. chromosome, PubMed and OMIM IDs).**
