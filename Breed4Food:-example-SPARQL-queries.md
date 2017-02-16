@@ -233,47 +233,50 @@ ORDER BY DESC(?n)
 |Pietrain|34
 |Yorkshire|4
 
-**10. List trait-associated QTLs sorted by the number of genes with which they overlap.**
+**10. Count genes (from Ensembl) contained in QTLs associated with the trait.**
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+
+SELECT
+   COUNT(DISTINCT ?gene) AS ?n
+FROM <http://www.animalgenome.org/QTLdb/pig> {
+   ?qtl a obo:SO_0000771 ;
+      obo:SO_overlaps ?gene ;
+      obo:RO_0002610 ?trait .
+   FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
+}
+```
+|n
+|---
+|10165
+
+**11. List top 3 QTLs associated with the trait which entail most genes.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 
 SELECT
-   str(?qtl_id) as ?qtl_id
    ?qtldb
    COUNT(?gene) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
    ?qtl a obo:SO_0000771 ;
-      dcterms:identifier ?qtl_id ;
-      dcterms:source ?qtldb ;
+      rdfs:label ?qtl_id ;
+      dcterms:source ?db ;
       obo:SO_overlaps ?gene ;
+      obo:SO_part_of/rdfs:label ?chr ;
       obo:RO_0002610 ?trait .
+   BIND(concat('[', ?qtl_id, '](', ?db, ')') AS ?qtldb)
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
-GROUP BY ?qtl_id ?qtldb ORDER BY DESC(?n)
+GROUP BY ?qtldb
+ORDER BY DESC(?n)
+LIMIT 3
 ```
-|qtl_id|qtldb                               |n
-|------|------------------------------------|----
-|5226  |http://identifiers.org/pigQTLdb/5226|3034
-|5223  |http://identifiers.org/pigQTLdb/5223|2546
-...
-
-(173 rows in total)
-
-**11. Count Ensembl genes that overlap with trait-associated QTLs.**
-```
-PREFIX obo: <http://purl.obolibrary.org/obo/>
-
-SELECT
-   COUNT(DISTINCT ?gene)
-FROM <http://www.animalgenome.org/QTLdb/pig> {
-   ?qtl a obo:SO_0000771 ;
-      obo:SO_overlaps ?gene ;
-      obo:RO_0002610 ?trait .
-   FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
-}
-```
-->10165
+|qtldb|n
+|---|---
+|[QTL:5226](http://identifiers.org/pigQTLdb/5226)|3034
+|[QTL:5223](http://identifiers.org/pigQTLdb/5223)|2546
+|[QTL:5257](http://identifiers.org/pigQTLdb/5257)|2340
 
 **12. List genes in QTLs associated with the trait of interest (incl. chromosome and PubMed ID info).**
 ```
