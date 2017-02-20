@@ -41,6 +41,8 @@
 * _Ensembl_ genes and _pig QTLdb_ linked via (precomputed) triples: genes that overlap with QTLs associated with the trait of interest
 * [some notes](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food-data-processing-&-analysis) on preliminary data processing & analysis
 * web-based [faceted browsing](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-Linked-Data-browser) and programmatic access to data via SPARQL endpoint (some example queries & output [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-example-SPARQL-queries))
+* [Docker](https://www.docker.com/)-_ized_ Virtuoso server
+* automated RDF data ingest & update procedures to enable the use of future versions of data sources
   
 **Issues and solutions:**   
 -	Euretos Knowledge Platform does not contain pig data and is not ready for use. Therefore, it was decided to generate an alternative platform being Virtuoso. 
