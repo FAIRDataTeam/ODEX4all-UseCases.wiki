@@ -38,7 +38,7 @@
 **Mappings:** (info on Github, then put in links here) AK: ???
   
 **Features:**
-* _Ensembl_ genes and _pig QTLdb_ linked via (precomputed) triples: genes that overlap with QTLs associated with the trait of interest
+* new triples are generated to link QTLs in _pig QTLdb_ to genes in _Ensembl_. Note: Only genes that overlap with QTLs associated with the trait of interest are linked.
 * [some notes](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food-data-processing-&-analysis) on preliminary data processing & analysis
 * web-based [faceted browsing](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-Linked-Data-browser) and programmatic access to data via SPARQL endpoint (some example queries & output [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-example-SPARQL-queries))
 * [Docker](https://www.docker.com/)-_ized_ Virtuoso server
