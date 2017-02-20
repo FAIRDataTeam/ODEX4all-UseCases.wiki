@@ -9,7 +9,7 @@
 **Fig 1. Biological concepts and data flow in pig QTLdb-LD.**
 
   - AK: figure needs update...
-  - user input: QTL ID, trait, breed name, chromosome (location), gene symbol, protein accession, PMID
+  - user input: QTL ID, trait, breed name, chromosome (location), gene ID/symbol, protein accession, PMID
   - add trait, breed name and PMID to QTLs box
   - remove EntrezGene from the Genes box
   - remove (direct) links: from QTLs to Orthologs, (pig) Genes to OMIM
