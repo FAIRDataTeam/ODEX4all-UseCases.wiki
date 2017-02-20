@@ -34,9 +34,7 @@
   * [WikiGenes](https://www.wikigenes.org/)
   * [ENA](https://www.ebi.ac.uk/ena)
   * [InterPro](http://www.ebi.ac.uk/interpro/) family members (e.g. PROSITE, Pfam, Gene3D etc.)
-
-**Mappings:** (info on Github, then put in links here) AK: ???
-  
+ 
 **Features:**
 * new triples are generated to link QTLs in _pig QTLdb_ to genes in _Ensembl_. Note: Only genes that overlap with QTLs associated with the trait of interest are linked.
 * [some notes](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food-data-processing-&-analysis) on preliminary data processing & analysis
@@ -51,7 +49,7 @@
 -	Reason for fixed data source versions AK: ???
 -	Others?  
   
-**Possible extensions:** scoring/ranking method, data analysis and visualization not part of platform.   
+**Possible extensions:** scoring/ranking candidate genes, data analysis and visualization   
   
 **Partner experience:** (tbd B4F)  
   
