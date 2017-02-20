@@ -8,25 +8,23 @@
   
 **Platform:** [Virtuoso Universal Server](https://www.openlinksw.com/). Installation & deployment [instructions](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/B4F/README.md).
   
-**Data sources:** (versions- what fields are in – curation, are these documented and is it reproducible?) 
+**Data sources:**
  
--**Non-RDF sources**
-* [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/download?file=gbpSS_10.2): QTLs compiled manually from literature (detailed description [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-data-description))    
+* _Non-RDF sources_
+  * [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/download?file=gbpSS_10.2): QTLs compiled manually from literature (detailed description [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-data-description))    
   
--**RDF sources**
-* [Ensembl](http://www.ensembl.org): genome annotations for [pig](ftp://ftp.ensembl.org/pub/release-86/rdf/sus_scrofa/) and [human](ftp://ftp.ensembl.org/pub/release-86/rdf/homo_sapiens) (release 86)
-* [UniProt](http://www.uniprot.org/proteomes/UP000008227): (reference) pig proteome (release 2016_11)
-* [Bio2RDF OMIM](http://download.bio2rdf.org/release/4/omim/) genotype-phenotype data (release 4)
+* _RDF sources_
+  * [Ensembl](http://www.ensembl.org): genome annotations for [pig](ftp://ftp.ensembl.org/pub/release-86/rdf/sus_scrofa/) and [human](ftp://ftp.ensembl.org/pub/release-86/rdf/homo_sapiens) (release 86)
+  * [UniProt](http://www.uniprot.org/proteomes/UP000008227): (reference) pig proteome (release 2016_11)
+  * [Bio2RDF OMIM](http://download.bio2rdf.org/release/4/omim/) data on human genes and genetic disorders (release 4)
 
-**Mappings:** (info on Github, then put in links here)  
+* _Cross-references_ to other data sources:
+
+**Mappings:** (info on Github, then put in links here) AK: ???
   
-**Precomputed:** genes in QTL region, others? Data processing and some preliminary data analyses can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food-data-processing-&-analysis)  
+**Precomputed:** genes in QTL region, others? Data processing and some preliminary data analyses can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food-data-processing-&-analysis) AK: ???
   
-**Links to external sources:** name data sources  
-  
-**Query and output:** being a list of candidate genes and their orthologues with associated phenotypes for a given QTL (SSC7 102.01-105.22)  
-  
-**Other example queries:** Pig QTLdb-LD example queries in SPARQL can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-example-SPARQL-queries)  
+**Example SPARQL queries & output can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-example-SPARQL-queries)(e.g. list of candidate genes and their human orthologs associated with disease phenotypes in OMIM)
   
 **Features:**  
 -	Browsing functionality (Pig QTLdb-LD Linked Data Browser [screenshots](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-Linked-Data-browser))  
