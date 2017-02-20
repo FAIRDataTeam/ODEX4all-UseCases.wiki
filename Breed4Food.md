@@ -16,7 +16,7 @@
 * _RDF sources_
   * [Ensembl](http://www.ensembl.org): genome annotations for [pig](ftp://ftp.ensembl.org/pub/release-86/rdf/sus_scrofa/) and [human](ftp://ftp.ensembl.org/pub/release-86/rdf/homo_sapiens) (release 86)
   * [UniProt](http://www.uniprot.org/proteomes/UP000008227): (reference) pig proteome (release 2016_11)
-  * [Bio2RDF OMIM](http://download.bio2rdf.org/release/4/omim/) data on human genes and genetic disorders (release 4)
+  * [Bio2RDF OMIM](http://download.bio2rdf.org/release/4/omim/): human genes and genetic disorders (release 4)
 
 * _Cross-references_ to other data sources:
 
