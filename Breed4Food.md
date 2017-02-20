@@ -4,13 +4,17 @@
   
 **Output:** Semantic integration of genomic and phenotypic data to enable ranking of candidate genes associated with the number of teats in pig (_Sus scrofa_).  
   
-![workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20platform%20for%20final%20report2.png)  
+![workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20platform%20for%20final%20report2.png)
+
+**Fig 1. Biological concepts and data flow in pig QTLdb-LD.**
+
   - AK: figure needs update...
   - user input: QTL ID, trait, breed name, chromosome (location), gene symbol, protein accession, PMID
   - add trait, breed name and PMID to QTLs box
   - remove EntrezGene from the Genes box
   - remove (direct) links: from QTLs to Orthologs, (pig) Genes to OMIM
   - what's the difference between dark- vs. light-blue links?
+  - the links should be bi-directional (e.g. you can get from a QTL to genes or from a gene to QTLs)
 
 **Platform:** [Virtuoso Universal Server](https://www.openlinksw.com/). Installation & deployment [instructions](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/B4F/README.md).
   
@@ -39,11 +43,10 @@
 * web-based [faceted browsing](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-Linked-Data-browser) and programmatic access to data via SPARQL endpoint (some example queries & output [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-example-SPARQL-queries))
   
 **Issues and solutions:**   
--	EKP lacking pig data and not ready to use. Therefore, it was decided to generate an alternative platform being Virtuoso.  
+-	Euretos Knowledge Platform does not contain pig data and is not ready for use. Therefore, it was decided to generate an alternative platform being Virtuoso. 
 -	Data curation (lot of manual work)  
--	Phenotype data source  
--	Performance/speed/returned output limited for querying via external link: precomputed  
--	Reason for fixed data source versions  
+-	Performance/speed/returned output limited for querying via external link: precomputed (AK: ???) 
+-	Reason for fixed data source versions AK: ???
 -	Others?  
   
 **Possible extensions:** scoring/ranking method, data analysis and visualization not part of platform.   
