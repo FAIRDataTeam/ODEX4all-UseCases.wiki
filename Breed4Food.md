@@ -16,7 +16,7 @@
   - what's the difference between dark- vs. light-blue links?
   - the links should be bi-directional (e.g. you can get from a QTL to genes or from a gene to QTLs)
 
-**Platform:** [Virtuoso Universal Server](https://www.openlinksw.com/). Installation & deployment [instructions](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/B4F/README.md).
+**Platform:** [Virtuoso Universal Server (OSE)](https://github.com/openlink/virtuoso-opensource). The installation and deployment instructions can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/B4F/README.md).
   
 **Data sources:**
  
