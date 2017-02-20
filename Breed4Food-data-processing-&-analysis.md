@@ -96,6 +96,8 @@ These features could be mapped to _misc_feature_ FT key. Feature types indicated
 
 * Data cleaning & transformation into [RDF](https://www.w3.org/TR/rdf11-concepts/) graph using [OpenRefine+RDF extension](http://openrefine.org/) and/or [Virtuoso R2RML processor](http://docs.openlinksw.com/virtuoso/r2rml/).
 
+_The following sections are nice to know but not used further in the Virtuoso-based platform (deprecated)._
+
 * Download pig (_Sus scrofa_, assembly Sscrofa10.2) genome annotation in GFF from the NCBI's Genome database.
 There are two different download URLs for the GFFs. Alternatively, use genome annotations directly in RDF distribution from [Ensembl](ftp://ftp.ensembl.org/pub/current_rdf/sus_scrofa/). Note: How similar/different are these data sets?
 
@@ -183,6 +185,3 @@ Note: The numbers of [SO](http://www.sequenceontology.org/) feature types differ
 2	pseudogenic_transcript
 2	C_gene_segment
 </code></pre>
-
-* Download the [UniProt](http://www.uniprot.org/proteomes/UP000008227) reference proteome for pig in RDF/XML (release 2016_11).
-   * 26103 proteins in total
