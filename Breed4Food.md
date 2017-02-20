@@ -18,7 +18,11 @@
   * [UniProt](http://www.uniprot.org/proteomes/UP000008227): (reference) pig proteome (release 2016_11)
   * [Bio2RDF OMIM](http://download.bio2rdf.org/release/4/omim/): human genes and genetic disorders (release 4)
 
-* _Cross-references_ to other data sources:
+* _Database cross-references_:
+  * [HGNC](http://www.genenames.org/)
+  * NCBI's [Gene](https://www.ncbi.nlm.nih.gov/gene), [UniGene](https://www.ncbi.nlm.nih.gov/unigene) and [Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy)
+  * [WikiGenes](https://www.wikigenes.org/)
+
 
 **Mappings:** (info on Github, then put in links here) AK: ???
   
