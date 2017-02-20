@@ -5,20 +5,26 @@
 **Output:** Semantic integration of genomic and phenotypic data to enable ranking of candidate genes associated with the number of teats in pig (_Sus scrofa_).  
   
 ![workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20platform%20for%20final%20report2.png)  
-  
+  - AK: figure needs update...
+  - user input: QTL ID, trait, breed name, chromosome (location), gene symbol, protein accession, PMID
+  - add trait, breed name and PMID to QTLs box
+  - remove EntrezGene from the Genes box
+  - remove (direct) links: from QTLs to Orthologs, (pig) Genes to OMIM
+  - what's the difference between dark- vs. light-blue links?
+
 **Platform:** [Virtuoso Universal Server](https://www.openlinksw.com/). Installation & deployment [instructions](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/B4F/README.md).
   
 **Data sources:**
  
 * _Non-RDF sources_
-  * [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/download?file=gbpSS_10.2): QTLs compiled manually from literature (detailed description [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-data-description))    
+  * [Pig QTLdb](http://www.animalgenome.org/cgi-bin/QTLdb/SS/download?file=gbpSS_10.2): QTLs compiled manually from literature; see [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-data-description) for detailed description of data used
   
 * _RDF sources_
   * [Ensembl](http://www.ensembl.org): genome annotations for [pig](ftp://ftp.ensembl.org/pub/release-86/rdf/sus_scrofa/) and [human](ftp://ftp.ensembl.org/pub/release-86/rdf/homo_sapiens) (release 86)
   * [UniProt](http://www.uniprot.org/proteomes/UP000008227): (reference) pig proteome (release 2016_11)
   * [Bio2RDF OMIM](http://download.bio2rdf.org/release/4/omim/): human genes and genetic disorders (release 4)
 
-* _Database cross-references_:
+* _Database cross-references_
   * [HGNC](http://www.genenames.org/)
   * NCBI's [Gene](https://www.ncbi.nlm.nih.gov/gene), [UniGene](https://www.ncbi.nlm.nih.gov/unigene), [Refseq](https://www.ncbi.nlm.nih.gov/refseq/), [Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy) and [PubMed](https://www.ncbi.nlm.nih.gov/pubmed)
   * [WikiGenes](https://www.wikigenes.org/)
@@ -27,14 +33,10 @@
 
 **Mappings:** (info on Github, then put in links here) AK: ???
   
-**Precomputed:** genes in QTL region, others? Data processing and some preliminary data analyses can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food-data-processing-&-analysis) AK: ???
-  
-**Example SPARQL queries & output can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-example-SPARQL-queries)(e.g. list of candidate genes and their human orthologs associated with disease phenotypes in OMIM)
-  
-**Features:**  
--	Browsing functionality (Pig QTLdb-LD Linked Data Browser [screenshots](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-Linked-Data-browser))  
--	All packed in a Docker (link)  
--	Others?  
+**Features:**
+* _Ensembl_ genes and _pig QTLdb_ linked via (precomputed) triples: genes that overlap with QTLs associated with the trait of interest
+* [some notes](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food-data-processing-&-analysis) on preliminary data processing & analysis
+* web-based [faceted browsing](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-Linked-Data-browser) and programmatic access to data via SPARQL endpoint (some example queries & output [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-example-SPARQL-queries))
   
 **Issues and solutions:**   
 -	EKP lacking pig data and not ready to use. Therefore, it was decided to generate an alternative platform being Virtuoso.  
