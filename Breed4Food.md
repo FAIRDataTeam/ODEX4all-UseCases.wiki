@@ -20,7 +20,7 @@
 
 * _Database cross-references_:
   * [HGNC](http://www.genenames.org/)
-  * NCBI's [Gene](https://www.ncbi.nlm.nih.gov/gene), [UniGene](https://www.ncbi.nlm.nih.gov/unigene), [Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy) and [PubMed](https://www.ncbi.nlm.nih.gov/pubmed)
+  * NCBI's [Gene](https://www.ncbi.nlm.nih.gov/gene), [UniGene](https://www.ncbi.nlm.nih.gov/unigene), [Refseq](https://www.ncbi.nlm.nih.gov/refseq/), [Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy) and [PubMed](https://www.ncbi.nlm.nih.gov/pubmed)
   * [WikiGenes](https://www.wikigenes.org/)
 
 
