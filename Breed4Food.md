@@ -36,7 +36,9 @@
   * [InterPro](http://www.ebi.ac.uk/interpro/) family members (e.g. PROSITE, Pfam, Gene3D etc.)
  
 **Features:**
-* new triples are generated to link QTLs in _pig QTLdb_ to genes in _Ensembl_. Note: Only genes that overlap with QTLs associated with the trait of interest are linked.
+* Google-like (full-text) search
+* user input (entity label lookup): QTL ID, trait, breed name, chromosome (location), gene ID/symbol, protein accession or PubMed ID
+* QTLs in _pig QTLdb_ linked to genes in _Ensembl_
 * [some notes](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food-data-processing-&-analysis) on preliminary data processing & analysis
 * web-based [faceted browsing](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-Linked-Data-browser) of (linked) data sets
 * programmatic data access via SPARQL endpoint (some example queries & output [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-example-SPARQL-queries))
