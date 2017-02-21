@@ -52,8 +52,8 @@
 * data licensing & re-use by private partners (e.g. OMIM is NOT distributed as open access)
 
 **Possible extensions:**
-* couple the Linked Data platform with an algorithm(s) to score/rank candidate genes
-* web interface tailored more to domain scientists including data visualization
+* couple the Linked Data platform with an algorithm(s) to score/rank candidate genes associated with the trait of interest
+* web interface including data visualization tailored more to domain scientists (breeders)
   
 **Partner experience:** (tbd B4F)  
   
