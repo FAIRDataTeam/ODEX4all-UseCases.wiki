@@ -36,20 +36,19 @@
   * [InterPro](http://www.ebi.ac.uk/interpro/) family members (e.g. PROSITE, Pfam, Gene3D etc.)
  
 **Features:**
-* Google-like (full-text) search
-* user input (entity label lookup): QTL ID, trait, breed name, chromosome (location), gene ID/symbol, protein accession or PubMed ID
-* QTLs in _pig QTLdb_ linked to genes in _Ensembl_
-* [some notes](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food-data-processing-&-analysis) on preliminary data processing & analysis
+* pig genes in QTLs linked via orthologs to human genetic diseases in OMIM
+* supported Google-like (full-text) search
+* supported user input (entity label lookup): QTL ID, trait, breed name, chromosome (location), gene ID/symbol, protein accession or PubMed ID
 * web-based [faceted browsing](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-Linked-Data-browser) of (linked) data sets
 * programmatic data access via SPARQL endpoint (some example queries & output [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-example-SPARQL-queries))
 * [Docker](https://www.docker.com/)-_ized_ Virtuoso server with automated data ingest and integration procedures (which can aid in future updates when new release of data source(s) is available)
-
 
 **Current issues & limitations**
 * see [this](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues) list of open (or closed) issues
 * only protein-coding genes that overlap with QTLs associated with the trait of interest shown in the QTL facet
 * making pig QTLdb data (in GFF) available in RDF requires manual effort aided by OpenRefine/custom (Python) script
 * (non-)RDF data quality & curation (e.g. some Ensembl links to other resources)
+* [some notes](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food-data-processing-&-analysis) on preliminary data processing & analysis
 * data licensing & re-use by private partners (e.g. OMIM is NOT distributed as open access)
 
 **Possible extensions of the tool:** add scoring/ranking candidate genes, data analysis and visualization   
