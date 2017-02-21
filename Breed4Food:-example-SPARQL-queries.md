@@ -361,7 +361,7 @@ ORDER BY ?qtldb
 
 (12856 rows in total)
 
-**15. List only those trait-associated QTLs with (pig) genes that have human orthologs referenced in OMIM.**
+**15. List only those trait-associated QTLs with (pig) genes that have human orthologs referenced in OMIM (incl. human orthologs and chromosomal location with a link to Ensembl genome browser).**
 ```
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
@@ -373,9 +373,9 @@ PREFIX faldo: <http://biohackathon.org/resource/faldo#>
 SELECT
    DISTINCT(?qtldb) AS ?qtldb
    str(?gene_symbol) as ?pig_gene
-   str(?gene_loc) AS ?gene_loc
+   concat('[', ?gene_loc, '](http://www.ensembl.org/Sus_scrofa/Location/View?r=', replace(?gene_loc, 'chr.+ ', ''), ')') AS ?gene_loc
    str(?human_ortholog) AS ?human_ortholog
-   str(?ortholog_loc) AS ?ortholog_loc
+   concat('[', ?ortholog_loc, '](http://www.ensembl.org/Homo_sapiens/Location/View?r=', replace(?ortholog_loc, 'chr.+ ', ''), ')') AS ?ortholog_loc
    concat('[', bif:upper(?id), '](', ?bio2rdf_omim, ')') AS ?omim
    concat('[', ?lb,'](', ?pmid, ')') AS ?pubmed
 WHERE {
