@@ -46,14 +46,14 @@
 **Current issues & limitations**
 * see [this](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues) list of open (or closed) issues
 * only protein-coding genes that overlap with QTLs associated with the trait of interest are precomputed/shown in the QTL data facet
-* making pig QTLdb data (in GFF) available in RDF requires manual effort aided by OpenRefine/custom (Python) script
+* making pig QTLdb data (in GFF) available in RDF requires manual effort aided by OpenRefine+custom script in Python
 * (non-)RDF data quality & curation (e.g. some Ensembl links to other resources)
 * [some notes](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food-data-processing-&-analysis) on preliminary data processing & analysis
 * data licensing & re-use by private partners (e.g. OMIM is NOT distributed as open access)
 
 **Possible extensions:**
 * couple the Linked Data platform with an algorithm(s) to score/rank (candidate) genes associated with the trait of interest
-* web interface including data visualization tailored more to domain scientists (breeders)
+* web interface including data visualization tailored to domain scientists
   
 **Partner experience:** (tbd B4F)  
   
