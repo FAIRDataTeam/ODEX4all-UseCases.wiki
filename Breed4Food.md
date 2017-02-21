@@ -2,7 +2,7 @@
 
 **Objective:** Generate prioritized list of candidate genes from a QTL region based on phenotype information.  
   
-**Output:** Semantic integration of genomic and phenotypic data to enable ranking of candidate genes associated with the number of teats in pig (_Sus scrofa_).  
+**Output:** Semantic integration of genomic and phenotypic data to enable ranking of candidate genes associated with the _number of teats_ in pig (_Sus scrofa_).  
   
 ![workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20platform%20for%20final%20report2.png)
 
@@ -38,15 +38,17 @@
 **Features:**
 * new triples are generated to link QTLs in _pig QTLdb_ to genes in _Ensembl_. Note: Only genes that overlap with QTLs associated with the trait of interest are linked.
 * [some notes](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food-data-processing-&-analysis) on preliminary data processing & analysis
-* web-based [faceted browsing](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-Linked-Data-browser) and programmatic access to data via SPARQL endpoint (some example queries & output [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-example-SPARQL-queries))
+* web-based [faceted browsing](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-Linked-Data-browser) of (linked) data sets
+* programmatic data access via SPARQL endpoint (some example queries & output [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-example-SPARQL-queries))
 * [Docker](https://www.docker.com/)-_ized_ Virtuoso server with automated data ingest and integration procedures (which can aid in future updates when new release of data source(s) is available)
 
 
 **Current issues & limitations**
 * see [this](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues) list of open (or closed) issues
-* data licensing & re-use by private partners (e.g. OMIM is NOT distributed as open access)
+* only protein-coding genes that overlap with QTLs associated with the trait of interest shown in the QTL facet
 * making pig QTLdb data (in GFF) available in RDF requires manual effort aided by OpenRefine/custom (Python) script
 * (non-)RDF data quality & curation (e.g. some Ensembl links to other resources)
+* data licensing & re-use by private partners (e.g. OMIM is NOT distributed as open access)
 
 **Possible extensions of the tool:** add scoring/ranking candidate genes, data analysis and visualization   
   
