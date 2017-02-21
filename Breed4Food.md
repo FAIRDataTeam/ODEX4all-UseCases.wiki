@@ -39,17 +39,16 @@
 * new triples are generated to link QTLs in _pig QTLdb_ to genes in _Ensembl_. Note: Only genes that overlap with QTLs associated with the trait of interest are linked.
 * [some notes](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food-data-processing-&-analysis) on preliminary data processing & analysis
 * web-based [faceted browsing](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-Linked-Data-browser) and programmatic access to data via SPARQL endpoint (some example queries & output [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-example-SPARQL-queries))
-* [Docker](https://www.docker.com/)-_ized_ Virtuoso server
-* automated RDF data ingest & update procedures to enable the use of future versions of data sources
-  
-**Issues and solutions:**   
--	Euretos Knowledge Platform does not contain pig data and is not ready for use. Therefore, it was decided to generate an alternative platform being Virtuoso. 
--	Data curation (lot of manual work)  
--	Performance/speed/returned output limited for querying via external link: precomputed (AK: ???) 
--	Reason for fixed data source versions AK: ???
--	Others?  
-  
-**Possible extensions:** scoring/ranking candidate genes, data analysis and visualization   
+* [Docker](https://www.docker.com/)-_ized_ Virtuoso server with automated data ingest and integration procedures (which can aid in future updates when new release of data source(s) is available)
+
+
+**Current issues & limitations**
+* see [this](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues) list of open (or closed) issues
+* data licensing & re-use by private partners (e.g. OMIM is NOT distributed as open access)
+* making pig QTLdb data (in GFF) available in RDF requires manual effort aided by OpenRefine/custom (Python) script
+* (non-)RDF data quality & curation (e.g. some Ensembl links to other resources)
+
+**Possible extensions of the tool:** add scoring/ranking candidate genes, data analysis and visualization   
   
 **Partner experience:** (tbd B4F)  
   
