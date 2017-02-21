@@ -40,7 +40,7 @@
 * supported Google-like (full-text) search
 * supported user input (entity label lookup): QTL ID, trait, breed name, chromosome (location), gene ID/symbol, protein accession or PubMed ID
 * web-based [faceted browsing](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/pig-QTLdb-Linked-Data-browser) of (linked) data sets
-* programmatic data access via SPARQL endpoint (some example queries & output [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-example-SPARQL-queries))
+* programmatic data access via SPARQL endpoint including some [example queries & output](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-example-SPARQL-queries))
 * [Docker](https://www.docker.com/)-_ized_ Virtuoso server with automated data ingest and integration procedures (which can aid in future updates when new release of data source(s) is available)
 
 **Current issues & limitations**
