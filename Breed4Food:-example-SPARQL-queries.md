@@ -363,15 +363,19 @@ ORDER BY ?qtldb
 
 **15. List only those trait-associated QTLs with (pig) genes that have human orthologs referenced in OMIM.**
 ```
-PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX bibo: <http://purl.org/ontology/bibo/>
 PREFIX sio: <http://semanticscience.org/resource/>
-PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX faldo: <http://biohackathon.org/resource/faldo#>
 
 SELECT
    DISTINCT(?qtldb) AS ?qtldb
-   str(?gene_symbol) as ?gene_symbol
+   str(?gene_symbol) as ?pig_gene
+   str(?gene_loc) AS ?gene_loc
+   str(?human_ortholog) AS ?human_ortholog
+   str(?ortholog_loc) AS ?ortholog_loc
    concat('[', bif:upper(?id), '](', ?bio2rdf_omim, ')') AS ?omim
    concat('[', ?lb,'](', ?pmid, ')') AS ?pubmed
 WHERE {
@@ -379,20 +383,23 @@ WHERE {
       ?qtl a obo:SO_0000771 ;
          dcterms:source ?db ;
          rdfs:label ?qtl_id ;
+         bibo:isReferencedBy ?pmid ;
          obo:SO_part_of ?chr ;
          obo:SO_overlaps ?gene ;
-         bibo:isReferencedBy ?pmid ;
          obo:RO_0002610 ?trait .
       ?pmid rdfs:label ?lb .
       FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473)) .
       BIND(concat('[', ?qtl_id, '](', ?db, ')') AS ?qtldb)
    }
    GRAPH <http://www.ensembl.org/pig> {
-      ?gene rdfs:label ?gene_symbol;
-         sio:SIO_000558 ?ortholog
+      ?gene rdfs:label ?gene_symbol ;
+         sio:SIO_000558 ?ortholog ;
+         faldo:location/rdfs:label ?gene_loc
    }
    GRAPH <http://www.ensembl.org/human> {
-      ?ortholog obo:RO_0002331 ?bio2rdf_omim
+      ?ortholog obo:RO_0002331 ?bio2rdf_omim ;
+         rdfs:label ?human_ortholog ;
+         faldo:location/rdfs:label ?ortholog_loc
    }
    GRAPH <http://bio2rdf.org/omim_resource:bio2rdf.dataset.omim.R4> {
       ?bio2rdf_omim dcterms:identifier ?id
@@ -400,11 +407,12 @@ WHERE {
 }
 ORDER BY ?qtldb
 ```
-|qtldb|gene_symbol|omim|pubmed
-|---|---|---|---
-|[QTL:17547](http://identifiers.org/pigQTLdb/17547)|HDAC1|[OMIM:601241](http://bio2rdf.org/omim:601241)|[PMID:21108822](http://identifiers.org/pubmed/21108822)
-|[QTL:17547](http://identifiers.org/pigQTLdb/17547)|MYOM1|[OMIM:603508](http://bio2rdf.org/omim:603508)|[PMID:21108822](http://identifiers.org/pubmed/21108822)
-|[QTL:17547](http://identifiers.org/pigQTLdb/17547)|S100PBP|[OMIM:611889](http://bio2rdf.org/omim:611889)|[PMID:21108822](http://identifiers.org/pubmed/21108822)
+|qtldb|pig_gene|gene_loc|human_ortholog|ortholog_loc|omim|pubmed
+|-----|-----------|--------|--------------|------------|----|------
+[QTL:17547](http://identifiers.org/pigQTLdb/17547)|HDAC1|chromosome 6:82882051-82908171:-1|HDAC1 [omim:601241]|chromosome 1:32292086-32333635:1|[OMIM:601241](http://bio2rdf.org/omim:601241)|[PMID:21108822](http://identifiers.org/pubmed/21108822)
+[QTL:17547](http://identifiers.org/pigQTLdb/17547)|HEYL|chromosome 6:88530827-88547931:-1|HEYL [omim:609034]|chromosome 1:39624153-39639945:-1|[OMIM:609034](http://bio2rdf.org/omim:609034)|[PMID:21108822](http://identifiers.org/pubmed/21108822)
+[QTL:17547](http://identifiers.org/pigQTLdb/17547)|B4GALT6|chromosome 6:108153077-108219519:-1|B4GALT6 [omim:604017]|chromosome 18:31622247-31685836:-1|[OMIM:604017](http://bio2rdf.org/omim:604017)|[PMID:21108822](http://identifiers.org/pubmed/21108822)
+
 ...
 
 (9371 rows in total)
