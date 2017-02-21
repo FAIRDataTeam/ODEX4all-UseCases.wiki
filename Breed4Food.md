@@ -45,7 +45,7 @@
 
 **Current issues & limitations**
 * see [this](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues) list of open (or closed) issues
-* only protein-coding genes that overlap with QTLs associated with the trait of interest shown in the QTL facet
+* only protein-coding genes that overlap with QTLs associated with the trait of interest are precomputed/shown in the QTL data facet
 * making pig QTLdb data (in GFF) available in RDF requires manual effort aided by OpenRefine/custom (Python) script
 * (non-)RDF data quality & curation (e.g. some Ensembl links to other resources)
 * [some notes](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food-data-processing-&-analysis) on preliminary data processing & analysis
