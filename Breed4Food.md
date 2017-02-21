@@ -51,7 +51,9 @@
 * [some notes](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food-data-processing-&-analysis) on preliminary data processing & analysis
 * data licensing & re-use by private partners (e.g. OMIM is NOT distributed as open access)
 
-**Possible extensions of the tool:** add scoring/ranking candidate genes, data analysis and visualization   
+**Possible extensions:**
+* couple the Linked Data platform with an algorithm(s) to score/rank candidate genes
+* web interface tailored more to domain scientists including data visualization
   
 **Partner experience:** (tbd B4F)  
   
