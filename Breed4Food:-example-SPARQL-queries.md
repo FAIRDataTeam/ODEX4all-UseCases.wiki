@@ -409,9 +409,9 @@ ORDER BY ?qtldb
 ```
 |qtldb|pig_gene|gene_loc|human_ortholog|ortholog_loc|omim|pubmed
 |-----|-----------|--------|--------------|------------|----|------
-[QTL:17547](http://identifiers.org/pigQTLdb/17547)|HDAC1|chromosome 6:82882051-82908171:-1|HDAC1 [omim:601241]|chromosome 1:32292086-32333635:1|[OMIM:601241](http://bio2rdf.org/omim:601241)|[PMID:21108822](http://identifiers.org/pubmed/21108822)
-[QTL:17547](http://identifiers.org/pigQTLdb/17547)|HEYL|chromosome 6:88530827-88547931:-1|HEYL [omim:609034]|chromosome 1:39624153-39639945:-1|[OMIM:609034](http://bio2rdf.org/omim:609034)|[PMID:21108822](http://identifiers.org/pubmed/21108822)
-[QTL:17547](http://identifiers.org/pigQTLdb/17547)|B4GALT6|chromosome 6:108153077-108219519:-1|B4GALT6 [omim:604017]|chromosome 18:31622247-31685836:-1|[OMIM:604017](http://bio2rdf.org/omim:604017)|[PMID:21108822](http://identifiers.org/pubmed/21108822)
+[QTL:17547](http://identifiers.org/pigQTLdb/17547)|HDAC1|[chromosome 6:82882051-82908171:-1](http://www.ensembl.org/Sus_scrofa/Location/View?r=6:82882051-82908171:-1)|HDAC1 [omim:601241]|[chromosome 1:32292086-32333635:1](http://www.ensembl.org/Homo_sapiens/Location/View?r=1:32292086-32333635:1)|[OMIM:601241](http://bio2rdf.org/omim:601241)|[PMID:21108822](http://identifiers.org/pubmed/21108822)
+[QTL:17547](http://identifiers.org/pigQTLdb/17547)|HEYL|[chromosome 6:88530827-88547931:-1](http://www.ensembl.org/Sus_scrofa/Location/View?r=6:88530827-88547931:-1)|HEYL [omim:609034]|[chromosome 1:39624153-39639945:-1](http://www.ensembl.org/Homo_sapiens/Location/View?r=1:39624153-39639945:-1)|[OMIM:609034](http://bio2rdf.org/omim:609034)|[PMID:21108822](http://identifiers.org/pubmed/21108822)
+[QTL:17547](http://identifiers.org/pigQTLdb/17547)|B4GALT6|[chromosome 6:108153077-108219519:-1](http://www.ensembl.org/Sus_scrofa/Location/View?r=6:108153077-108219519:-1)|B4GALT6 [omim:604017]|[chromosome 18:31622247-31685836:-1](http://www.ensembl.org/Homo_sapiens/Location/View?r=18:31622247-31685836:-1)|[OMIM:604017](http://bio2rdf.org/omim:604017)|[PMID:21108822](http://identifiers.org/pubmed/21108822)
 
 ...
 
