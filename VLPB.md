@@ -6,6 +6,15 @@
 
 ![Workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20VLPB_LD.png)  
 TO ADJUST: **Fig 1. Biological entities and data flow in tomato SGN-LD.**
+- remove TGRC
+- phenotype -> phenotype/trait
+-  _Genome annotation_ needs some explanation in the fig. legend (i.e. gene, primary transcript, exon, intron, CDS, 5' and 3' UTRs)
+- Genetic marker -> genetic marker
+- _Gene_ box: remove _S.pennellii_ incl. its link to SGN
+- EnsemblPlants contains not only genes but also transcripts and proteins -> rename _Gene_ to _Genome annotation_?
+- currently, we don't have gene/protein-based orthology mappings between the two SGN tomato species; however, most of the markers present in one are also in the other tomato
+- Protein box: UniProt (_S. lycopersicum_)
+- GO term/ID
 
 **Platform:** [Virtuoso Universal Server (OSE)](https://github.com/openlink/virtuoso-opensource). The installation and deployment instructions can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/VLPB/README.md).
 
@@ -34,7 +43,7 @@ TO ADJUST: **Fig 1. Biological entities and data flow in tomato SGN-LD.**
 **Features:**
 * web-based [Faceted Browser](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/VLPB:-Faceted-Browser--on-pig-QTLdb-Linked-Data) on Linked Data sets
   * (Google-like)_Text Search_ (e.g. `...`)
-  * _Entity Label Lookup_ including QTL ID, trait, genetic marker/variation, genome, chromosome (location), gene ID/symbol, protein accession, Gene Ontology term or PubMed ID
+  * _Entity Label Lookup_ including QTL ID, trait, genetic marker/variation, genome, chromosome (location), gene ID/symbol, protein accession, GO term/ID or PMID
   * _Entity URI Lookup_ (e.g. `...`)
 * programmatic data access via SPARQL endpoint including some [example queries & output](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/VLPB:-example-SPARQL-queries)
 * [Docker](https://www.docker.com/)-_ized_ Virtuoso server to easy on premise deployment
