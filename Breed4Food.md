@@ -42,8 +42,8 @@
   * _Entity Label Lookup_ including QTL ID, trait, breed name, chromosome (location), gene ID/symbol, protein accession or PubMed ID
   * _Entity URI Lookup_ (e.g. `http://identifiers.org/pigQTLdb/66299`)
 * programmatic data access via SPARQL endpoint including some [example queries & output](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-example-SPARQL-queries)
-* [Docker](https://www.docker.com/)-_ized_ Virtuoso server
-* automated data ingest and integration procedures, which can aid in future updates when new releases of data sources become available (`make` rules: `install-pkgs`, `import-rdf`, `update-rdf`, `post-install`, `clean`)
+* [Docker](https://www.docker.com/)-_ized_ Virtuoso server to easy on premise deployment
+* automated data ingest & reconciliation procedures, which can aid in future updates of the platform when new releases of data sources become available
 
 **Current issues & limitations**
 * see [this](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues) list of open (or closed) issues
