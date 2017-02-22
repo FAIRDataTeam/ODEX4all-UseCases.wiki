@@ -22,4 +22,27 @@ TODO: **Fig 1. Biological entities and data flow in tomato SGN-LD.**
   * [Ensembl Plants](http://plants.ensembl.org/): [tomato](ftp://ftp.ensemblgenomes.org/pub/plants/release-33/rdf/solanum_lycopersicum) genome annotations (release 33)
   * [UniProt](http://www.uniprot.org/proteomes/UP000004994): (reference) tomato proteome (release 2016_11)
 
-* _Database cross-references_
+* TODO: _Database cross-references_
+
+**Features:**
+* web-based [Faceted Browser](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/VLPB:-Faceted-Browser--on-pig-QTLdb-Linked-Data) on Linked Data sets
+  * (Google-like)_Text Search_ (e.g. `...`)
+  * _Entity Label Lookup_ including QTL ID, trait, genetic marker/variation, genome, chromosome (location), gene ID/symbol, protein accession, Gene Ontology term or PubMed ID
+  * _Entity URI Lookup_ (e.g. `...`)
+* programmatic data access via SPARQL endpoint including some [example queries & output](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/VLPB:-example-SPARQL-queries)
+* [Docker](https://www.docker.com/)-_ized_ Virtuoso server to easy on premise deployment
+* automated data ingest & reconciliation procedures, which can aid in future updates of the platform when new releases of data sources become available
+
+**Current issues & limitations**
+* see [this](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues) list of open (or closed) issues
+* making SGN data (in GFF) available in RDF requires manual effort aided by OpenRefine+custom script in Python
+* (non-)RDF data quality & curation (e.g. some Ensembl links to other resources)
+* data licensing & re-use by private partners
+
+**Possible extensions:**
+* couple the Linked Data platform with an algorithm(s) to score/rank (candidate) genes associated with the trait of interest
+* web interface including data visualization tailored to domain scientists
+
+**Partner experience:** (tbd VLPB)
+  
+**Platform EKP:** (tbd Anneke)
