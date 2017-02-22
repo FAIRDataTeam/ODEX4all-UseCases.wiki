@@ -12,6 +12,7 @@
   - AK: figure needs update...
   - user input: QTL ID, trait, breed name, chromosome (location), gene ID/symbol, protein accession, PMID
   - add trait, breed name and PMID to QTLs box
+  - use singular for biological entities
   - remove EntrezGene from the Genes box
   - remove (direct) links: from QTLs to Orthologs, (pig) Genes to OMIM
   - what's the difference between dark- vs. light-blue links?
