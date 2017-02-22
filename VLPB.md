@@ -4,7 +4,8 @@
 
 **Output**: Semantic integration of plant genomic and phenotypic data to enable ranking of candidate genes associated with _fruit ripening_ in tomatoes (_Solanum lycopersicum_).
 
-TODO: **Fig 1. Biological entities and data flow in tomato SGN-LD.**
+![Workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20VLPB_LD.png)  
+TO ADJUST: **Fig 1. Biological entities and data flow in tomato SGN-LD.**
 
 **Platform:** [Virtuoso Universal Server (OSE)](https://github.com/openlink/virtuoso-opensource). The installation and deployment instructions can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/VLPB/README.md).
 
