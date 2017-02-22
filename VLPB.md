@@ -19,5 +19,7 @@ TODO: **Fig 1. Biological entities and data flow in tomato SGN-LD.**
   * [TGRC](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/TGRC-tomato-mutants) for tomato mutants (deprecated)
 
 * _RDF sources_
-  * [Ensembl Plants](http://plants.ensembl.org/): tomato genome annotations ([release 33](ftp://ftp.ensemblgenomes.org/pub/plants/release-33/rdf/solanum_lycopersicum))
+  * [Ensembl Plants](http://plants.ensembl.org/): [tomato](ftp://ftp.ensemblgenomes.org/pub/plants/release-33/rdf/solanum_lycopersicum) genome annotations (release 33)
   * [UniProt](http://www.uniprot.org/proteomes/UP000004994): (reference) tomato proteome (release 2016_11)
+
+* _Database cross-references_
