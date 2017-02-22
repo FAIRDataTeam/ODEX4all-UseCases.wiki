@@ -15,7 +15,7 @@ TO ADJUST: **Fig 1. Biological entities and data flow in tomato SGN-LD.**
 - currently, we don't have gene/protein-based orthology mappings between the two SGN tomato species; however, both share most of the markers -> merge the two boxes listing both species?
 - Protein box: UniProt (_S. lycopersicum_)
 - GO term/ID
-- Gurnoor's QTLMiner uses articles Europe PMC: PMID -> PMCID
+- Gurnoor's QTLMiner tool uses articles from Europe PMC: PMID -> PMCID
 
 **Platform:** [Virtuoso Universal Server (OSE)](https://github.com/openlink/virtuoso-opensource). The installation and deployment instructions can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/VLPB/README.md).
 
