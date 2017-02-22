@@ -6,8 +6,9 @@
   
 ![workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20platform%20for%20final%20report2.png)
 
-**Fig 1. Biological concepts and data flow in pig QTLdb-LD.**
+**Fig 1. Biological entities and data flow in pig QTLdb-LD.**
 
+  TODO:
   - AK: figure needs update...
   - user input: QTL ID, trait, breed name, chromosome (location), gene ID/symbol, protein accession, PMID
   - add trait, breed name and PMID to QTLs box
@@ -54,6 +55,7 @@
 * data licensing & re-use by private partners (e.g. OMIM is NOT distributed as open access)
 
 **Possible extensions:**
+* add QTL-related statistics to the RDF graph (e.g. using [STATO](http://stato-ontology.org/))
 * couple the Linked Data platform with an algorithm(s) to score/rank (candidate) genes associated with the trait of interest
 * web interface including data visualization tailored to domain scientists
   
