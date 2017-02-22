@@ -23,7 +23,13 @@ TO ADJUST: **Fig 1. Biological entities and data flow in tomato SGN-LD.**
   * [Ensembl Plants](http://plants.ensembl.org/): [tomato](ftp://ftp.ensemblgenomes.org/pub/plants/release-33/rdf/solanum_lycopersicum) genome annotations (release 33)
   * [UniProt](http://www.uniprot.org/proteomes/UP000004994): (reference) tomato proteome (release 2016_11)
 
-* TODO: _Database cross-references_
+* _Database cross-references_
+  * [Gramene](http://ensembl.gramene.org)
+  * NCBI's [Gene](https://www.ncbi.nlm.nih.gov/gene/), [UniGene](https://www.ncbi.nlm.nih.gov/unigene) and [RefSeq](https://www.ncbi.nlm.nih.gov/refseq/)
+  * [STRING](http://string-db.org/)
+  * [InterPro](https://www.ebi.ac.uk/interpro/) database members
+  * [OMA](http://omabrowser.org/), [OrthoDB](http://www.orthodb.org), [eggNOG](http://eggnogdb.embl.de),[InParanoid](http://inparanoid.sbc.su.se) and [KEGG](http://www.genome.jp/kegg/ko.html) orthology databases
+  * [PaxDb](http://pax-db.org/)
 
 **Features:**
 * web-based [Faceted Browser](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/VLPB:-Faceted-Browser--on-pig-QTLdb-Linked-Data) on Linked Data sets
