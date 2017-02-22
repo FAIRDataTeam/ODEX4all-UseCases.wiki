@@ -1,6 +1,6 @@
 # [Breed4Food](http://breed4food.com/)
 
-**Objective:** Generate prioritized list of candidate genes from a QTL region based on phenotype information.  
+**Objective:** Generate a prioritized list of candidate genes from a QTL region based on phenotype information.  
   
 **Output:** Semantic integration of genomic and phenotypic data to enable ranking of candidate genes associated with the _number of teats_ in pig (_Sus scrofa_).  
   
