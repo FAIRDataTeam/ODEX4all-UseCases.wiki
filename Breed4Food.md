@@ -37,11 +37,13 @@
  
 **Features:**
 * pig genes in QTLs linked via orthologs to human genetic diseases in OMIM
-* supported Google-like (full-text) search
-* supported user input (entity label lookup): QTL ID, trait, breed name, chromosome (location), gene ID/symbol, protein accession or PubMed ID
 * web-based [Faceted Browser](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-Faceted-Browser--on-pig-QTLdb-Linked-Data) on Linked Data sets
+  * (Google-like)_Text Search_ (e.g. `vertebrae`, `kinase`)
+  * _Entity Label Lookup_ including QTL ID, trait, breed name, chromosome (location), gene ID/symbol, protein accession or PubMed ID
+  * _Entity URI Lookup_ (e.g. `http://identifiers.org/pigQTLdb/66299`)
 * programmatic data access via SPARQL endpoint including some [example queries & output](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-example-SPARQL-queries)
-* [Docker](https://www.docker.com/)-_ized_ Virtuoso server with automated data ingest and integration procedures (which can aid in future updates when new releases of data sources become available)
+* [Docker](https://www.docker.com/)-_ized_ Virtuoso server
+* automated data ingest and integration procedures, which can aid in future updates when new releases of data sources become available (`make` rules: `install-pkgs`, `import-rdf`, `update-rdf`, `post-install`, `clean`)
 
 **Current issues & limitations**
 * see [this](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues) list of open (or closed) issues
