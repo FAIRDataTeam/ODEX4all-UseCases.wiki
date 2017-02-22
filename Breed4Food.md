@@ -4,19 +4,9 @@
   
 **Output:** Semantic integration of genomic and phenotypic data to enable ranking of candidate genes associated with the _number of teats_ in pig (_Sus scrofa_).  
   
-![workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20platform%20for%20final%20report2.png)
+![workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20platform.png)
 
 **Fig 1. Biological entities and data flow in pig QTLdb-LD.**
-
-  TODO:
-  - AK: figure needs update...
-  - user input: QTL ID, trait, breed name, chromosome (location), gene ID/symbol, protein accession, PMID
-  - add trait, breed name and PMID to QTLs box
-  - use singular for biological entities
-  - remove EntrezGene from the Genes box
-  - remove (direct) links: from QTLs to Orthologs, (pig) Genes to OMIM
-  - what's the difference between dark- vs. light-blue links?
-  - the links should be bi-directional (e.g. you can get from a QTL to genes or from a gene to QTLs)
 
 **Platform:** [Virtuoso Universal Server (OSE)](https://github.com/openlink/virtuoso-opensource). The installation and deployment instructions can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/B4F/README.md).
   
