@@ -35,6 +35,7 @@ TO ADJUST: **Fig 1. Biological entities and data flow in tomato SGN-LD.**
 * _Database cross-references_
   * [Gramene](http://ensembl.gramene.org)
   * NCBI's [Gene](https://www.ncbi.nlm.nih.gov/gene/), [UniGene](https://www.ncbi.nlm.nih.gov/unigene) and [RefSeq](https://www.ncbi.nlm.nih.gov/refseq/)
+  * [ENA](https://www.ebi.ac.uk/ena)
   * [STRING](http://string-db.org/)
   * [InterPro](https://www.ebi.ac.uk/interpro/) database members
   * [OMA](http://omabrowser.org/), [OrthoDB](http://www.orthodb.org), [eggNOG](http://eggnogdb.embl.de),[InParanoid](http://inparanoid.sbc.su.se) and [KEGG](http://www.genome.jp/kegg/ko.html) orthology databases
