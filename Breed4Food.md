@@ -6,7 +6,10 @@
   
 ![workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20platform.png)
 
-**Fig 1. Biological entities and data flow in pig QTLdb-LD.**
+TO ADJUST: **Fig 1. Biological entities and data flow in pig QTLdb-LD.**
+- we could simplify further: merge _Gene_ and _Ortholog_ box as we've got both from Ensembl(Compara); Ensembl contains (orthologous) genes, transcripts and proteins -> _Genome_annotation_ box?
+- QTL, Trait... -> QTL, trait...
+- Protein: UniProt (pig and human)
 
 **Platform:** [Virtuoso Universal Server (OSE)](https://github.com/openlink/virtuoso-opensource). The installation and deployment instructions can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/B4F/README.md).
   
