@@ -15,6 +15,7 @@ TO ADJUST: **Fig 1. Biological entities and data flow in tomato SGN-LD.**
 - currently, we don't have gene/protein-based orthology mappings between the two SGN tomato species; however, both share most of the markers -> merge the two boxes listing both species?
 - Protein box: UniProt (_S. lycopersicum_)
 - GO term/ID
+- Gurnoor's QTLMiner uses articles Europe PMC: PMID -> PMCID
 
 **Platform:** [Virtuoso Universal Server (OSE)](https://github.com/openlink/virtuoso-opensource). The installation and deployment instructions can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/VLPB/README.md).
 
@@ -44,7 +45,7 @@ TO ADJUST: **Fig 1. Biological entities and data flow in tomato SGN-LD.**
 **Features:**
 * web-based [Faceted Browser](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/VLPB:-Faceted-Browser--on-pig-QTLdb-Linked-Data) on Linked Data sets
   * (Google-like)_Text Search_ (e.g. `...`)
-  * _Entity Label Lookup_ including QTL ID, trait, genetic marker/variation, genome, chromosome (location), gene ID/symbol, protein accession, GO term/ID or PMID
+  * _Entity Label Lookup_ including QTL ID, trait, genetic marker/variation, genome, chromosome (location), gene ID/symbol, protein accession, GO term/ID or PMCID
   * _Entity URI Lookup_ (e.g. `...`)
 * programmatic data access via SPARQL endpoint including some [example queries & output](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/VLPB:-example-SPARQL-queries)
 * [Docker](https://www.docker.com/)-_ized_ Virtuoso server to easy on premise deployment
