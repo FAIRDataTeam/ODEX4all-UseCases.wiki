@@ -7,6 +7,7 @@
 ![workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20platform.png)
 
 TO ADJUST: **Fig 1. Biological entities and data flow in pig QTLdb-LD.**
+- some redundancy shared between _User input_ and boxes
 - we could simplify further: merge _Gene_ and _Ortholog_ box as we've got both from Ensembl(Compara); Ensembl contains (orthologous) genes, transcripts and proteins -> _Genome_annotation_ box?
 - indicate Ensembl genomes (pig and human)
 - QTL, Trait... -> QTL, trait...
