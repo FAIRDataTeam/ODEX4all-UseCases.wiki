@@ -56,7 +56,7 @@
 * data licensing & re-use by private partners (e.g. OMIM is NOT distributed as open access)
 
 **Possible extensions:**
-* add QTL-related statistics to the RDF graph (e.g. using [STATO](http://stato-ontology.org/))
+* add QTL-related statistics to the RDF graph (e.g. using [STATO](http://stato-ontology.org/), [MeSH](http://purl.bioontology.org/ontology/MESH))
 * couple the Linked Data platform with an algorithm(s) to score/rank (candidate) genes associated with the trait of interest
 * web interface including data visualization tailored to domain scientists
   
