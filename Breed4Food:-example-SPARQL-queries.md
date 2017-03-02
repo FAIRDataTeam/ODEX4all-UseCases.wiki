@@ -16,7 +16,6 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 PREFIX sio: <http://semanticscience.org/resource/>
 PREFIX qtldb: <http://identifiers.org/pigQTLdb/>
-PREFIX bibo: <http://purl.org/ontology/bibo/>
 PREFIX pubmed: <http://identifiers.org/pubmed/>
 PREFIX faldo: <http://biohackathon.org/resource/faldo#>
 PREFIX prosite: <http://purl.uniprot.org/prosite/>
@@ -165,14 +164,14 @@ LIMIT 3
 **7. Count articles/PubMed IDs describing QTLs associated with the trait.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
-PREFIX bibo: <http://purl.org/ontology/bibo/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
 
 SELECT
    COUNT(DISTINCT ?pmid) AS ?n
 FROM <http://www.animalgenome.org/QTLdb/pig> {
    ?qtl a obo:SO_0000771 ;
       obo:RO_0002610 ?trait ;
-      bibo:isReferencedBy ?pmid .
+      dcterms:isReferencedBy ?pmid .
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
 }
 ```
@@ -184,7 +183,7 @@ FROM <http://www.animalgenome.org/QTLdb/pig> {
 ```
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
-PREFIX bibo: <http://purl.org/ontology/bibo/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
 
 SELECT
    ?pubmed
@@ -192,7 +191,7 @@ SELECT
 FROM <http://www.animalgenome.org/QTLdb/pig> {
    ?qtl a obo:SO_0000771 ;
       obo:RO_0002610 ?trait ;
-      bibo:isReferencedBy ?pmid .
+      dcterms:isReferencedBy ?pmid .
    ?pmid rdfs:label ?lb
    BIND(concat('[', ?lb,'](', ?pmid, ')') AS ?pubmed)
    FILTER(?trait IN (obo:VT_1000206, obo:CMO_0000445, obo:CMO_0000472, obo:CMO_0000473))
@@ -366,7 +365,6 @@ ORDER BY ?qtldb
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
-PREFIX bibo: <http://purl.org/ontology/bibo/>
 PREFIX sio: <http://semanticscience.org/resource/>
 PREFIX faldo: <http://biohackathon.org/resource/faldo#>
 
@@ -383,7 +381,7 @@ WHERE {
       ?qtl a obo:SO_0000771 ;
          dcterms:source ?db ;
          rdfs:label ?qtl_id ;
-         bibo:isReferencedBy ?pmid ;
+         dcterms:isReferencedBy ?pmid ;
          obo:SO_part_of ?chr ;
          obo:SO_overlaps ?gene ;
          obo:RO_0002610 ?trait .
