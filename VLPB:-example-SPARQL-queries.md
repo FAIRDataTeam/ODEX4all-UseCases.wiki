@@ -55,7 +55,7 @@ GROUP BY ?feature_name ?feature_id
 ORDER BY DESC(?n)
 ```
 
-* SGN: _Solanum lycopersicum_
+_Solanum lycopersicum_ (SGN)
 
 |feature_name|feature_id|n
 |------------|----------|---
@@ -71,7 +71,8 @@ ORDER BY DESC(?n)
 |genome|[SO:0001026](http://purl.obolibrary.org/obo/SO_0001026)|1
 
 ***
-* SGN: _Solanum pennellii_
+
+_Solanum pennellii_ (SGN)
 
 |feature_name|feature_id|n
 |------------|----------|---
@@ -85,7 +86,8 @@ ORDER BY DESC(?n)
 |genome|[SO:0001026](http://purl.obolibrary.org/obo/SO_0001026)|1
 
 ***
-* Emsembl: _Solanum lycopersicum_
+
+_Solanum lycopersicum_ (EnsemblPlants)
 
 |feature_name|feature_id|n
 |------------|----------|---
