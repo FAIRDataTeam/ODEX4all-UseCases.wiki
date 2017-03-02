@@ -32,7 +32,7 @@ PREFIX term: <http://rdf.ebi.ac.uk/terms/ensembl/>
 PREFIX taxon: <http://identifiers.org/taxonomy/>
 ```
 
-**1. Count genomic features in the (wild) tomato genome from SGN or EnsemblPlants.**
+**1. Count genomic features in the (wild) tomato genome (as in the SGN and EnsemblPlants databases).**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 SELECT
