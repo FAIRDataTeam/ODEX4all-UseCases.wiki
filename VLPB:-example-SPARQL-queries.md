@@ -32,7 +32,7 @@ PREFIX term: <http://rdf.ebi.ac.uk/terms/ensembl/>
 PREFIX taxon: <http://identifiers.org/taxonomy/>
 ```
 
-**1. Count genomic features in the (wild) tomato genome.**
+**1. Count genomic features in the (wild) tomato genome from SGN or EnsemblPlants.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 SELECT
@@ -40,7 +40,9 @@ SELECT
    ?feature_id
    COUNT(*) AS ?n
 WHERE {
-   GRAPH <http://solgenomics.net/genome/Solanum_lycopersicum> { # http://solgenomics.net/genome/Solanum_pennellii
+   GRAPH <http://solgenomics.net/genome/Solanum_lycopersicum> {
+   # http://solgenomics.net/genome/Solanum_pennellii
+   # http://plants.ensembl.org/Solanum_lycopersicum                             
       ?ft a ?feature_type .
       FILTER regex(?feature_type, obo:SO_) .
       BIND(concat('[', replace(replace(str(?feature_type), '.+\\/', ''), '_', ':'), '](', ?feature_type, ')') AS ?feature_id)
@@ -53,7 +55,7 @@ GROUP BY ?feature_name ?feature_id
 ORDER BY DESC(?n)
 ```
 
-_Solanum lycopersicum_
+* SGN: _Solanum lycopersicum_
 
 |feature_name|feature_id|n
 |------------|----------|---
@@ -68,7 +70,8 @@ _Solanum lycopersicum_
 |chromosome|[SO:0000340](http://purl.obolibrary.org/obo/SO_0000340)|13
 |genome|[SO:0001026](http://purl.obolibrary.org/obo/SO_0001026)|1
 
-_Solanum pennellii_
+***
+* SGN: _Solanum pennellii_
 
 |feature_name|feature_id|n
 |------------|----------|---
@@ -80,5 +83,26 @@ _Solanum pennellii_
 |genetic_marker|[SO:0001645](http://purl.obolibrary.org/obo/SO_0001645)|2225
 |chromosome|[SO:0000340](http://purl.obolibrary.org/obo/SO_0000340)|13
 |genome|[SO:0001026](http://purl.obolibrary.org/obo/SO_0001026)|1
+
+***
+* Emsembl: _Solanum lycopersicum_
+
+|feature_name|feature_id|n
+|------------|----------|---
+|exon|[SO:0000147](http://purl.obolibrary.org/obo/SO_0000147)|162535
+|protein_coding_primary_transcript|[SO:0000120](http://purl.obolibrary.org/obo/SO_0000120)|34725
+|protein_coding_gene|[SO:0001217](http://purl.obolibrary.org/obo/SO_0001217)|33785
+|miRNA|[SO:0000276](http://purl.obolibrary.org/obo/SO_0000276)|3153
+|miRNA_gene|[SO:0001265](http://purl.obolibrary.org/obo/SO_0001265)|3153
+|tRNA_gene|[SO:0001272](http://purl.obolibrary.org/obo/SO_0001272)|908
+|snoRNA|[SO:0000275](http://purl.obolibrary.org/obo/SO_0000275)|390
+|snoRNA_gene|[SO:0001267](http://purl.obolibrary.org/obo/SO_0001267)|390
+|snRNA_gene|[SO:0001268](http://purl.obolibrary.org/obo/SO_0001268)|255
+|snRNA|[SO:0000274](http://purl.obolibrary.org/obo/SO_0000274)|255
+|rRNA|[SO:0000252](http://purl.obolibrary.org/obo/SO_0000252)|94
+|rRNA_gene|[SO:0001637](http://purl.obolibrary.org/obo/SO_0001637)|94
+|pseudogenic_tRNA|[SO:0000778](http://purl.obolibrary.org/obo/SO_0000778)|76
+|chromosome|[SO:0000340](http://purl.obolibrary.org/obo/SO_0000340)|13
+|RNA|[SO:0000356](http://purl.obolibrary.org/obo/SO_0000356)|2
 
 Note: Chromosome counts include chr.00 (pseudomolecule).
