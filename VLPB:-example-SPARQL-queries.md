@@ -146,3 +146,58 @@ WHERE {
 |n
 |---
 |738
+
+**4. List UniProt accessions/IDs annotated with GO terms containing bag-of-words `fruit AND ripening`**
+```
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX uniprot: <http://purl.uniprot.org/core/>
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX go: <http://www.geneontology.org/formats/oboInOwl#>
+
+SELECT
+   concat('[', ?uniprot_acc, '](', ?prot, ')') AS ?uniprot_acc
+   concat('[', ?uniprot_id, '](', ?prot, ')') AS ?uniprot_id
+   concat('[', ?go_id, '](', ?go, ')') AS ?go_id
+   str(?go_term) AS ?go_term
+   str(?go_cat) AS ?go_cat
+WHERE {
+   GRAPH <http://www.uniprot.org/proteomes/Solanum_lycopersicum> {
+      ?prot uniprot:classifiedWith ?go
+   }
+   GRAPH <http://plants.ensembl.org/Solanum_lycopersicum> {
+      ?prot dc:identifier ?uniprot_acc ;
+          rdfs:label ?uniprot_id
+   }
+   GRAPH <http://purl.obolibrary.org/obo/go.owl> {
+      ?go ?p ?o ;
+         rdfs:label ?go_term ;
+         go:id ?go_id ;
+         go:hasOBONamespace ?go_cat .
+      ?o bif:contains '( fruit AND ripening )' .
+      FILTER regex(?go, obo:GO_)
+   }
+}
+```
+
+|uniprot_acc|uniprot_id|go_id|go_term|go_cat
+|-----------|----------|-----|-------|---
+|[P09607](http://purl.uniprot.org/uniprot/P09607)|[PME21_SOLLC](http://purl.uniprot.org/uniprot/P09607)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|[P09607](http://purl.uniprot.org/uniprot/P09607)|[PME21_SOLLC](http://purl.uniprot.org/uniprot/P09607)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|[K4B7V4](http://purl.uniprot.org/uniprot/K4B7V4)|[K4B7V4_SOLLC](http://purl.uniprot.org/uniprot/K4B7V4)|[GO:0010602](http://purl.obolibrary.org/obo/GO_0010602)|regulation of 1-aminocyclopropane-1-carboxylate metabolic process|biological_process
+|[P14280](http://purl.uniprot.org/uniprot/P14280)|[PME1_SOLLC](http://purl.uniprot.org/uniprot/P14280)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|[P14280](http://purl.uniprot.org/uniprot/P14280)|[PME1_SOLLC](http://purl.uniprot.org/uniprot/P14280)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|[P18485](http://purl.uniprot.org/uniprot/P18485)|[1A12_SOLLC](http://purl.uniprot.org/uniprot/P18485)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|[P18485](http://purl.uniprot.org/uniprot/P18485)|[1A12_SOLLC](http://purl.uniprot.org/uniprot/P18485)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|[P24157](http://purl.uniprot.org/uniprot/P24157)|[ACCO4_SOLLC](http://purl.uniprot.org/uniprot/P24157)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|[P24157](http://purl.uniprot.org/uniprot/P24157)|[ACCO4_SOLLC](http://purl.uniprot.org/uniprot/P24157)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|[P05116](http://purl.uniprot.org/uniprot/P05116)|[ACCO1_SOLLC](http://purl.uniprot.org/uniprot/P05116)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|[P05116](http://purl.uniprot.org/uniprot/P05116)|[ACCO1_SOLLC](http://purl.uniprot.org/uniprot/P05116)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|[P05117](http://purl.uniprot.org/uniprot/P05117)|[PGLR_SOLLC](http://purl.uniprot.org/uniprot/P05117)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|[P05117](http://purl.uniprot.org/uniprot/P05117)|[PGLR_SOLLC](http://purl.uniprot.org/uniprot/P05117)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|[Q40161](http://purl.uniprot.org/uniprot/Q40161)|[GP1_SOLLC](http://purl.uniprot.org/uniprot/Q40161)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|[Q40161](http://purl.uniprot.org/uniprot/Q40161)|[GP1_SOLLC](http://purl.uniprot.org/uniprot/Q40161)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|[P10967](http://purl.uniprot.org/uniprot/P10967)|[ACCH3_SOLLC](http://purl.uniprot.org/uniprot/P10967)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|[P10967](http://purl.uniprot.org/uniprot/P10967)|[ACCH3_SOLLC](http://purl.uniprot.org/uniprot/P10967)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|[Q42881](http://purl.uniprot.org/uniprot/Q42881)|[1A13_SOLLC](http://purl.uniprot.org/uniprot/Q42881)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|[Q42881](http://purl.uniprot.org/uniprot/Q42881)|[1A13_SOLLC](http://purl.uniprot.org/uniprot/Q42881)|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
