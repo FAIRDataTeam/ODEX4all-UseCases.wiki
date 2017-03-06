@@ -32,7 +32,7 @@ PREFIX term: <http://rdf.ebi.ac.uk/terms/ensembl/>
 PREFIX taxon: <http://identifiers.org/taxonomy/>
 ```
 
-**1. Count genomic features in the (wild) tomato genome (as in the SGN and EnsemblPlants databases).**
+**1. Count genomic features in the (wild) tomato genome from the SGN and EnsemblPlants databases.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
 SELECT
@@ -121,3 +121,47 @@ WHERE { ?s a uniprot:Protein }
 |n
 |---
 |33952
+
+**3. Count triples using the search phrase `fruit ripening` across all RDF graphs in SGN-LD.**
+```
+SELECT COUNT(*)
+WHERE {
+   graph ?g {
+      ?s ?p ?o .
+      ?o bif:contains '"fruit ripening"'
+   }
+}
+
+```
+|n
+|---
+|72
+
+**4. Count triples using the search term `fruit AND ripening` (bag-of-words) across all RDF graphs in SGN-LD.**
+```
+SELECT COUNT(*)
+WHERE {
+   graph ?g {
+      ?s ?p ?o .
+      ?o bif:contains '( fruit AND ripening )'
+   }
+}
+```
+|n
+|---
+|97
+
+**5. Count triples using the search term `fruit*` across all RDF graphs in SGN-LD.**
+```
+SELECT COUNT(*)
+WHERE {
+   graph ?g {
+      ?s ?p ?o .
+      ?o bif:contains "'fruit*'"
+   }
+}
+```
+
+|n
+|---
+|738
