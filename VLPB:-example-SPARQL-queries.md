@@ -147,7 +147,7 @@ WHERE {
 |---
 |738
 
-**4. List UniProt accessions/IDs annotated with GO terms containing bag-of-words `fruit AND ripening`**
+**4. List protein accessions/IDs from UniProtKB that are annotated with GO terms containing bag-of-words `fruit AND ripening`.**
 ```
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
