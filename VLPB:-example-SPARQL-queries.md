@@ -192,7 +192,6 @@ WHERE {
 ```
 |gene_name|sgn_gene_id|uniprot_acc|uniprot_id|uniprot_des|go_term|go_id|go_cat
 |---------|-----------|-----------|----------|-----------|-------|-----|---
-|gene_name|sgn_gene_id|uniprot_acc|uniprot_id|uniprot_des|go_term|go_id|go_cat
 |PME2.1|[Solyc07g064180.2](https://solgenomics.net/locus/Solyc00g005000.2/view)|[P09607](http://purl.uniprot.org/uniprot/P09607)|[PME21_SOLLC](http://purl.uniprot.org/uniprot/P09607)|Pectinesterase 2.1|fruit ripening|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|biological_process
 |PME1.9|[Solyc07g064170.2](https://solgenomics.net/locus/Solyc00g005000.2/view)|[P14280](http://purl.uniprot.org/uniprot/P14280)|[PME1_SOLLC](http://purl.uniprot.org/uniprot/P14280)|Pectinesterase 1|fruit ripening|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|biological_process
 |ACO1|[Solyc07g049530.2](https://solgenomics.net/locus/Solyc00g005000.2/view)|[P05116](http://purl.uniprot.org/uniprot/P05116)|[ACCO1_SOLLC](http://purl.uniprot.org/uniprot/P05116)|1-aminocyclopropane-1-carboxylate oxidase 1|fruit ripening|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|biological_process
