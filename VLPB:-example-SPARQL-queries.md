@@ -122,45 +122,26 @@ WHERE { ?s a uniprot:Protein }
 |---
 |33952
 
-**3. Count triples using the search phrase `fruit ripening` across all RDF graphs in SGN-LD.**
+**3. Count triples using the search i) phrase `fruit ripening`, ii) bag-of-words `fruit AND ripening` or iii) term `fruit*` across all RDF graphs in SGN-LD.**
 ```
 SELECT COUNT(*)
 WHERE {
    graph ?g {
       ?s ?p ?o .
       ?o bif:contains '"fruit ripening"'
+      # '( fruit AND ripening )'
+      # '"fruit ripening"'
    }
 }
-
 ```
+
 |n
 |---
 |72
 
-**4. Count triples using the search term `fruit AND ripening` (bag-of-words) across all RDF graphs in SGN-LD.**
-```
-SELECT COUNT(*)
-WHERE {
-   graph ?g {
-      ?s ?p ?o .
-      ?o bif:contains '( fruit AND ripening )'
-   }
-}
-```
 |n
 |---
 |97
-
-**5. Count triples using the search term `fruit*` across all RDF graphs in SGN-LD.**
-```
-SELECT COUNT(*)
-WHERE {
-   graph ?g {
-      ?s ?p ?o .
-      ?o bif:contains "'fruit*'"
-   }
-}
-```
 
 |n
 |---
