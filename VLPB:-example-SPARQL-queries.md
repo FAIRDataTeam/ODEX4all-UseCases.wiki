@@ -130,7 +130,7 @@ WHERE {
       ?s ?p ?o .
       ?o bif:contains '"fruit ripening"'
       # '( fruit AND ripening )'
-      # '"fruit ripening"'
+      # '"fruit*"'
    }
 }
 ```
