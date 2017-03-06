@@ -154,16 +154,18 @@ PREFIX dc: <http://purl.org/dc/elements/1.1/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX uniprot: <http://purl.uniprot.org/core/>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX so: <http://purl.obolibrary.org/obo/so#>
 PREFIX go: <http://www.geneontology.org/formats/oboInOwl#>
 
 SELECT
    DISTINCT
+   str(?gene_name) AS ?gene_name
+   str(?sgn_gene_id) AS ?sgn_gene_id
    concat('[', ?uniprot_acc, '](', ?prot, ')') AS ?uniprot_acc
    concat('[', ?uniprot_id, '](', ?prot, ')') AS ?uniprot_id
-   str(?gene_name) AS ?gene_name
-   str(?prot_des) AS ?prot_des
-   concat('[', ?go_id, '](', ?go, ')') AS ?go_id
+   str(?uniprot_des) AS ?uniprot_des
    str(?go_term) AS ?go_term
+   concat('[', ?go_id, '](', ?go, ')') AS ?go_id
    str(?go_cat) AS ?go_cat
 WHERE {
    GRAPH <http://www.uniprot.org/proteomes/Solanum_lycopersicum> {
@@ -173,7 +175,10 @@ WHERE {
    GRAPH <http://plants.ensembl.org/Solanum_lycopersicum> {
       ?prot dc:identifier ?uniprot_acc ;
           rdfs:label ?uniprot_id ;
-          dc:description ?prot_des
+          dc:description ?uniprot_des ;
+          ^<http://rdf.ebi.ac.uk/terms/ensembl/CHECKSUM> ?ensembl_prot_id .
+       ?ensembl_transcript_id so:translates_to ?ensembl_prot_id ;
+          so:transcribed_from/dc:identifier ?sgn_gene_id .
    }
    GRAPH <http://purl.obolibrary.org/obo/go.owl> {
       ?go ?p ?o ;
@@ -185,14 +190,14 @@ WHERE {
    }
 }
 ```
-|uniprot_acc|uniprot_id|gene_name|prot_des|go_id|go_term|go_cat
-|-----------|----------|---------|--------|-----|-------|---
-|[P09607](http://purl.uniprot.org/uniprot/P09607)|[PME21_SOLLC](http://purl.uniprot.org/uniprot/P09607)|PME2.1|Pectinesterase 2.1|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
-|[P14280](http://purl.uniprot.org/uniprot/P14280)|[PME1_SOLLC](http://purl.uniprot.org/uniprot/P14280)|PME1.9|Pectinesterase 1|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
-|[P18485](http://purl.uniprot.org/uniprot/P18485)|[1A12_SOLLC](http://purl.uniprot.org/uniprot/P18485)|ACS2|1-aminocyclopropane-1-carboxylate synthase 2|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
-|[P24157](http://purl.uniprot.org/uniprot/P24157)|[ACCO4_SOLLC](http://purl.uniprot.org/uniprot/P24157)|ACO4|1-aminocyclopropane-1-carboxylate oxidase 4|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
-|[P05116](http://purl.uniprot.org/uniprot/P05116)|[ACCO1_SOLLC](http://purl.uniprot.org/uniprot/P05116)|ACO1|1-aminocyclopropane-1-carboxylate oxidase 1|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
-|[P05117](http://purl.uniprot.org/uniprot/P05117)|[PGLR_SOLLC](http://purl.uniprot.org/uniprot/P05117)|PG2|Polygalacturonase-2|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
-|[Q40161](http://purl.uniprot.org/uniprot/Q40161)|[GP1_SOLLC](http://purl.uniprot.org/uniprot/Q40161)|GP1|Polygalacturonase-1 non-catalytic subunit beta|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
-|[P10967](http://purl.uniprot.org/uniprot/P10967)|[ACCH3_SOLLC](http://purl.uniprot.org/uniprot/P10967)|ACO3|1-aminocyclopropane-1-carboxylate oxidase homolog|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
-|[Q42881](http://purl.uniprot.org/uniprot/Q42881)|[1A13_SOLLC](http://purl.uniprot.org/uniprot/Q42881)|ACS3|1-aminocyclopropane-1-carboxylate synthase 3|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|fruit ripening|biological_process
+|gene_name|sgn_gene_id|uniprot_acc|uniprot_id|uniprot_des|go_term|go_id|go_cat
+|---------|-----------|-----------|----------|-----------|-------|-----|---
+|PME2.1|Solyc07g064180.2|[P09607](http://purl.uniprot.org/uniprot/P09607)|[PME21_SOLLC](http://purl.uniprot.org/uniprot/P09607)|Pectinesterase 2.1|fruit ripening|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|biological_process
+|PME1.9|Solyc07g064170.2|[P14280](http://purl.uniprot.org/uniprot/P14280)|[PME1_SOLLC](http://purl.uniprot.org/uniprot/P14280)|Pectinesterase 1|fruit ripening|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|biological_process
+|ACO1|Solyc07g049530.2|[P05116](http://purl.uniprot.org/uniprot/P05116)|[ACCO1_SOLLC](http://purl.uniprot.org/uniprot/P05116)|1-aminocyclopropane-1-carboxylate oxidase 1|fruit ripening|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|biological_process
+|PG2|Solyc10g080210.1|[P05117](http://purl.uniprot.org/uniprot/P05117)|[PGLR_SOLLC](http://purl.uniprot.org/uniprot/P05117)|Polygalacturonase-2|fruit ripening|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|biological_process
+|ACO3|Solyc09g089580.2|[P10967](http://purl.uniprot.org/uniprot/P10967)|[ACCH3_SOLLC](http://purl.uniprot.org/uniprot/P10967)|1-aminocyclopropane-1-carboxylate oxidase homolog|fruit ripening|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|biological_process
+|ACS2|Solyc01g095080.2|[P18485](http://purl.uniprot.org/uniprot/P18485)|[1A12_SOLLC](http://purl.uniprot.org/uniprot/P18485)|1-aminocyclopropane-1-carboxylate synthase 2|fruit ripening|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|biological_process
+|ACO4|Solyc07g049550.2|[P24157](http://purl.uniprot.org/uniprot/P24157)|[ACCO4_SOLLC](http://purl.uniprot.org/uniprot/P24157)|1-aminocyclopropane-1-carboxylate oxidase 4|fruit ripening|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|biological_process
+|GP1|Solyc05g005560.2|[Q40161](http://purl.uniprot.org/uniprot/Q40161)|[GP1_SOLLC](http://purl.uniprot.org/uniprot/Q40161)|Polygalacturonase-1 non-catalytic subunit beta|fruit ripening|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|biological_process
+|ACS3|Solyc02g091990.2|[Q42881](http://purl.uniprot.org/uniprot/Q42881)|[1A13_SOLLC](http://purl.uniprot.org/uniprot/Q42881)|1-aminocyclopropane-1-carboxylate synthase 3|fruit ripening|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|biological_process
