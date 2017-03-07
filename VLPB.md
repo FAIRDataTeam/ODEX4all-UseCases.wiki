@@ -12,7 +12,7 @@ TO ADJUST: **Fig 1. Biological entities and data flow in tomato SGN-LD.**
 - Genetic marker -> genetic marker
 - _Gene_ box: remove _S.pennellii_ incl. its link to SGN
 - EnsemblPlants contains not only genes but also transcripts and proteins -> rename _Gene_ to _Genome annotation_?
-- currently, we don't have gene/protein-based orthology mappings between the two SGN tomato species; however, both share most of the markers -> merge the two boxes listing both species?
+- currently, we don't have gene/protein-based orthology mappings between the two SGN tomato species; however, both share most of the markers
 - Protein box: UniProt (_S. lycopersicum_)
 - GO term/ID
 - Gurnoor's QTLMiner tool uses articles from Europe PMC: PMID -> PMCID
