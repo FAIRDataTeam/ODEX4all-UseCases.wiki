@@ -4,15 +4,10 @@
   
 **Output:** Semantic integration of genomic and phenotypic data to enable ranking of candidate genes associated with the _number of teats_ in pig (_Sus scrofa_).  
   
-![workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20platform.png)
+![workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20B4F_LD.png)
 
-TO ADJUST: **Fig 1. Biological entities and data flow in pig QTLdb-LD.**
-- some redundancy shared between _User input_ and boxes
-- we could simplify further: merge _Gene_ and _Ortholog_ box as we've got both from Ensembl(Compara); Ensembl contains (orthologous) genes, transcripts and proteins -> _Genome_annotation_ box?
-- indicate Ensembl genomes (pig and human)
-- QTL, Trait... -> QTL, trait...
-- Protein: UniProt (pig)
-
+**Fig 1. Biological entities and data flow in pig QTLdb-LD.**  
+User entry points are indicated in blue  
 
 **Platform:** [Virtuoso Universal Server (OSE)](https://github.com/openlink/virtuoso-opensource). The installation and deployment instructions can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/B4F/README.md).
   
