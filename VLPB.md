@@ -4,18 +4,10 @@
 
 **Output**: Semantic integration of plant genomic and phenotypic data to enable ranking of candidate genes associated with _fruit ripening_ in tomatoes (_Solanum lycopersicum_).
 
-![Workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20VLPB_LD.png)  
-TO ADJUST: **Fig 1. Biological entities and data flow in tomato SGN-LD.**
-- remove TGRC
-- phenotype -> phenotype/trait
--  _Genome annotation_ needs some explanation in the fig. legend (i.e. gene, primary transcript, exon, intron, CDS, 5' and 3' UTRs)
-- Genetic marker -> genetic marker
-- _Gene_ box: remove _S.pennellii_ incl. its link to SGN
-- EnsemblPlants contains not only genes but also transcripts and proteins -> rename _Gene_ to _Genome annotation_?
-- currently, we don't have gene/protein-based orthology mappings between the two SGN tomato species; however, both share most of the markers
-- Protein box: UniProt (_S. lycopersicum_)
-- GO term/ID
-- Gurnoor's QTLMiner tool uses articles from Europe PMC: PMID -> PMCID
+![Workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20VLPB_LD%20v.2.png)  
+**Fig 1. Biological entities and data flow in tomato SGN-LD.**  
+Both SGN tomato species share most of the markers, no gene/protein-based orthology mappings available yet.
+User entry points are indicated in blue.  
 
 **Platform:** [Virtuoso Universal Server (OSE)](https://github.com/openlink/virtuoso-opensource). The installation and deployment instructions can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/VLPB/README.md).
 
@@ -39,7 +31,7 @@ TO ADJUST: **Fig 1. Biological entities and data flow in tomato SGN-LD.**
   * [ENA](https://www.ebi.ac.uk/ena)
   * [STRING](http://string-db.org/)
   * [InterPro](https://www.ebi.ac.uk/interpro/) database members
-  * [OMA](http://omabrowser.org/), [OrthoDB](http://www.orthodb.org), [eggNOG](http://eggnogdb.embl.de),[InParanoid](http://inparanoid.sbc.su.se) and [KEGG (KO)](http://www.genome.jp/kegg/ko.html) orthology databases
+  * [OMA](http://omabrowser.org/), [OrthoDB](http://www.orthodb.org), [eggNOG](http://eggnogdb.embl.de), [InParanoid](http://inparanoid.sbc.su.se) and [KEGG (KO)](http://www.genome.jp/kegg/ko.html) orthology databases
   * [PaxDb](http://pax-db.org/)
 
 **Features:**
