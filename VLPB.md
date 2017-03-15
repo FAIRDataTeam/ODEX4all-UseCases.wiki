@@ -9,6 +9,12 @@
 Both SGN tomato species share most of the markers, no gene/protein-based orthology mappings available yet.
 User entry points are indicated in blue.  
 
+UPDATE:
+* all entities/concepts mentioned in the boxes can potentially be used as inputs so there is not need to indicate these in blue.
+* I would also move the data set names to the top (bold font) and the example inputs below (in smaller, std. fonts).
+* Table mining: change to Europe PMC (table mining); add QTL ID, gene ID and genetic marker
+* UniProt: add protein accession, gene symbol
+
 **Platform:** [Virtuoso Universal Server (OSE)](https://github.com/openlink/virtuoso-opensource). The installation and deployment instructions can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/VLPB/README.md).
 
 **Data sources:**
