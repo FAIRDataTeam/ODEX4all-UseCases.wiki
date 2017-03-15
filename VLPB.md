@@ -24,7 +24,8 @@ UPDATE:
     * [_Solanum lycopersicum_](ftp://ftp.solgenomics.net/genomes/Solanum_lycopersicum/annotation/ITAG2.4_release/)
     * [_Solanum pennellii_](ftp://ftp.solgenomics.net/genomes/Solanum_pennellii/)
 
-  * QTLs extracted from [Europe PMC](https://europepmc.org/) articles/tables (developments are part of the [candYgene](https://www.esciencecenter.nl/project/prediction-of-candidate-genes-for-traits-using-interoperable-genome-annotat) NLeSC project in collaboration with Plant Breeding, Wageningen University & Research)
+  * QTLs extracted from [Europe PMC](https://europepmc.org/) articles/tables. Note: Developed as part of the [candYgene](https://www.esciencecenter.nl/project/prediction-of-candidate-genes-for-traits-using-interoperable-genome-annotat) NLeSC project in collaboration with Plant Breeding, Wageningen University & Research.
+
   * [TGRC](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/TGRC-tomato-mutants) for tomato mutants (deprecated)
 
 * _RDF sources_
