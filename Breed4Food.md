@@ -14,6 +14,7 @@ UPDATE:
 * I would also move the data set names to the top (bold font) and the example inputs below (in smaller, std. fonts).
 * UniProt: add protein accession, gene symbol
 * OMIM: add OMIM ID
+* pigQTLdb: QTL -> QTL ID
 
 **Platform:** [Virtuoso Universal Server (OSE)](https://github.com/openlink/virtuoso-opensource). The installation and deployment instructions can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/B4F/README.md).
   
