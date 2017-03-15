@@ -10,7 +10,7 @@
 User entry points are indicated in blue  
 
 UPDATE:
-* all entities/concepts mentioned in the boxes can potentially be used as inputs so there is not need to indicate these in blue.
+* all entities/concepts mentioned in the boxes can potentially be used as inputs so there is not need to indicate these in blue, and the one-sided (blue) arrows pointing to the boxes seem superfluous
 * I would also move the data set names to the top (bold font) and the example inputs below (in smaller, std. fonts).
 * UniProt: add protein accession, gene symbol
 * OMIM: add OMIM ID
