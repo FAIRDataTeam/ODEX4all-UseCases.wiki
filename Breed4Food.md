@@ -12,6 +12,7 @@ User entry points are indicated in blue
 UPDATE:
 * all entities/concepts mentioned in the boxes can potentially be used as inputs so there is not need to indicate these in blue, and the one-sided (blue) arrows pointing to the boxes seem superfluous
 * I would also move the data set names to the top (bold font) and the example inputs below (in smaller, std. fonts).
+* to correct existing/make new links among the data sets (once loaded) required some kind of post-processing so indicating _precomputed_ between pig QTLdb and Ensembl only is a bit unfair to other links;) I suggest to remove this label.
 * UniProt: add protein accession, gene symbol
 * OMIM: add OMIM ID
 * pigQTLdb: QTL -> QTL ID
