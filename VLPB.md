@@ -4,7 +4,7 @@
 
 **Output**: Semantic integration of plant genomic and phenotypic data to enable ranking of candidate genes associated with _fruit ripening_ in tomatoes (_Solanum lycopersicum_).
 
-![Workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20VLPB_LD%20v.4.png)  
+![Workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20VLPB_LD%20v.3.png)  
 **Fig 1. Biological entities and data flow in tomato SGN-LD.**  
 Both SGN tomato species share most of the markers, no gene/protein-based orthology mappings available yet.
 User entry points are indicated in blue.  
