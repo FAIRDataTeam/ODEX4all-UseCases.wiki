@@ -5,9 +5,7 @@
 **Output**: Semantic integration of plant genomic and phenotypic data to enable ranking of candidate genes associated with _fruit ripening_ in tomatoes (_Solanum lycopersicum_).
 
 ![Workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20VLPB_LD%20v.3.png)  
-**Fig 1. Biological entities and data flow in tomato SGN-LD.**  
-Both SGN tomato species share most of the markers, no gene/protein-based orthology mappings available yet.
-User entry points are indicated in blue.  
+**Fig 1. Biological entities and data flow in tomato SGN-LD.**
 
 **Platform:** [Virtuoso Universal Server (OSE)](https://github.com/openlink/virtuoso-opensource). The installation and deployment instructions can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/VLPB/README.md).
   
@@ -37,16 +35,17 @@ User entry points are indicated in blue.
 
 **Features:**
 * web-based [Faceted Browser](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/VLPB:-Faceted-Browser--on-pig-QTLdb-Linked-Data) on Linked Data sets
-  * (Google-like)_Text Search_ (e.g. `...`)
+  * (Google-like)_Text Search_ (e.g. `fruit quality`)
   * _Entity Label Lookup_ including QTL ID, trait, genetic marker/variation, genome, chromosome (location), gene ID/symbol, protein accession, GO term/ID or PMCID
-  * _Entity URI Lookup_ (e.g. `...`)
+  * _Entity URI Lookup_ (e.g. `http://purl.obolibrary.org/obo/TO_0002728`)
 * programmatic data access via SPARQL endpoint including some [example queries & output](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/VLPB:-example-SPARQL-queries)
 * [Docker](https://www.docker.com/)-_ized_ Virtuoso server to easy on premise deployment
 * automated data ingest & reconciliation procedures, which can aid in future updates of the platform when new releases of data sources become available
 
 **Current issues & limitations**
 * see [this](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues) list of open (or closed) issues
-* making tomato SGN data (in GFF) and QTLs from literature (in CSV) available in RDF requires manual effort aided by OpenRefine+custom script in Python
+* making tomato SGN data (in GFF) and QTLs from literature (in CSV) available in RDF requires manual effort aided by OpenRefine and a custom script in Python
+User entry points are indicated in blue.  
 * (non-)RDF data quality & curation (e.g. some Ensembl links to other resources)
 * data licensing & re-use by private partners
 
