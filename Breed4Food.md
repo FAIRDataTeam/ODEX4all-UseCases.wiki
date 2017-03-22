@@ -29,6 +29,7 @@ User entry points are indicated in blue
  
 **Features:**
 * pig genes in QTLs linked via orthologs to human genetic diseases in OMIM
+* (protein-coding) gene-QTL associations based on overlapping sequence regions for all traits (as defined by ontologies used)
 * web-based [Faceted Browser](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food:-Faceted-Browser--on-pig-QTLdb-Linked-Data) on Linked Data sets
   * (Google-like)_Text Search_ (e.g. `vertebrae`, `kinase`)
   * _Entity Label Lookup_ including QTL ID, trait, breed name, chromosome (location), gene ID/symbol, protein accession or PubMed ID
@@ -39,7 +40,7 @@ User entry points are indicated in blue
 
 **Current issues & limitations**
 * see [this](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues) list of open (or closed) issues
-* only protein-coding genes that overlap with QTLs associated with the trait of interest are precomputed/shown in the QTL data facet
+* non-coding gene-QTL associations are not computed
 * making pig QTLdb data (in GFF) available in RDF requires manual effort aided by OpenRefine+custom script in Python
 * (non-)RDF data quality & curation (e.g. some Ensembl links to other resources)
 * [some notes](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/Breed4Food-data-processing-&-analysis) on preliminary data processing & analysis
