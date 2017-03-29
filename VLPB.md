@@ -45,7 +45,6 @@
 **Current issues & limitations**
 * see [this](https://github.com/DTL-FAIRData/ODEX4all-UseCases/issues) list of open (or closed) issues
 * making tomato SGN data (in GFF) and QTLs from literature (in CSV) available in RDF requires manual effort aided by OpenRefine and a custom script in Python
-User entry points are indicated in blue.  
 * (non-)RDF data quality & curation (e.g. some Ensembl links to other resources)
 * data licensing & re-use by private partners
 
