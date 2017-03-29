@@ -203,5 +203,25 @@ ORDER BY ?gene_name
 |PME1.9|[Solyc07g064170.2](https://solgenomics.net/locus/Solyc00g005000.2/view)|[P14280](http://purl.uniprot.org/uniprot/P14280)|[PME1_SOLLC](http://purl.uniprot.org/uniprot/P14280)|Pectinesterase 1|fruit ripening|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|biological_process
 |PME2.1|[Solyc07g064180.2](https://solgenomics.net/locus/Solyc00g005000.2/view)|[P09607](http://purl.uniprot.org/uniprot/P09607)|[PME21_SOLLC](http://purl.uniprot.org/uniprot/P09607)|Pectinesterase 2.1|fruit ripening|[GO:0009835](http://purl.obolibrary.org/obo/GO_0009835)|biological_process
 
-TODO
+**5. Summarize tomato QTL data extracted from Europe PMC. Note: Not all QTLs could be mapped to chromosomal locations (via genetic markers) available in the SGN RDF graphs.**
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX faldo: <http://biohackathon.org/resource/faldo#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+SELECT
+   COUNT(DISTINCT ?pmcid) AS ?n_articles
+   COUNT(?qtl) AS ?n_qtls
+   COUNT(?loc) AS ?n_qtls_with_loc
+FROM <http://europepmc.org/articles>
+WHERE {
+   ?qtl a obo:SO_0000771 ;
+      dcterms:isReferencedBy ?pmcid .
+   OPTIONAL { ?qtl faldo:location ?loc }
+}
+```
+
+|n_articles|n_qtls|n_qtls_mapped
+|---|---|---
+|6|512|227
 ***
