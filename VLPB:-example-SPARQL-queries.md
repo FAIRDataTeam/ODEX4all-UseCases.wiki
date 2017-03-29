@@ -233,7 +233,7 @@ PREFIX faldo: <http://biohackathon.org/resource/faldo#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 
 SELECT
-   DISTINCT concat('[', ?trait_id, '](', ?trait, ')') AS ?trait_id
+   DISTINCT concat('[', ?trait_id, '](', ?trait, ')')
    str(?trait_name) AS ?trait_name
    COUNT(?qtl) AS ?n_qtls
 FROM <http://europepmc.org/articles>
@@ -244,15 +244,16 @@ WHERE {
       SELECT
          ?trait
          ?trait_name
+         ?trait_id
       FROM <http://purl.obolibrary.org/obo/po.owl>
       FROM <http://purl.obolibrary.org/obo/to.owl>
       FROM <http://purl.bioontology.org/ontology/SPTO> {
-         ?trait rdfs:label ?trait_name
+         ?trait rdfs:label ?trait_name ;
+            <http://www.geneontology.org/formats/oboInOwl#id> ?trait_id .
       }
    }
-   BIND(replace(replace(str(?trait), '.+\\/', ''), '_', ':') AS ?trait_id)
 }
-ORDER BY ?trait_namee
+ORDER BY ?trait_name
 ```
 |trait_id|trait_name|n_qtls
 |--------|----------|---
