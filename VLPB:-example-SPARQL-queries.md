@@ -224,4 +224,61 @@ WHERE {
 |n_articles|n_qtls|n_qtls_mapped
 |---|---|---
 |6|512|227
-***
+
+**6. List traits (using PO, TO and SPTO ontologies) associated with the extracted QTLs.**
+```
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX faldo: <http://biohackathon.org/resource/faldo#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+SELECT
+   DISTINCT concat('[', ?trait_id, '](', ?trait, ')') AS ?trait_id
+   str(?trait_name) AS ?trait_name
+   COUNT(?qtl) AS ?n_qtls
+FROM <http://europepmc.org/articles>
+WHERE {
+   ?qtl a obo:SO_0000771 ;
+      obo:RO_0003308 ?trait .
+   {
+      SELECT
+         ?trait
+         ?trait_name
+      FROM <http://purl.obolibrary.org/obo/po.owl>
+      FROM <http://purl.obolibrary.org/obo/to.owl>
+      FROM <http://purl.bioontology.org/ontology/SPTO> {
+         ?trait rdfs:label ?trait_name
+      }
+   }
+   BIND(replace(replace(str(?trait), '.+\\/', ''), '_', ':') AS ?trait_id)
+}
+ORDER BY ?trait_namee
+```
+|trait_id|trait_name|n_qtls
+|--------|----------|---
+|[PO:0020043](http://purl.obolibrary.org/obo/PO_0020043)|compound leaf|12
+|[SP:0000366](http://purl.obolibrary.org/obo/SP_0000366)|days to fruit ripening|16
+|[PO:0009001](http://purl.obolibrary.org/obo/PO_0009001)|fruit|22
+|[TO:0002626](http://purl.obolibrary.org/obo/TO_0002626)|fruit length|16
+|[SP:0000087](http://purl.obolibrary.org/obo/SP_0000087)|fruit perimeter|8
+|[TO:0002728](http://purl.obolibrary.org/obo/TO_0002728)|fruit quality trait|11
+|[SP:0000038](http://purl.obolibrary.org/obo/SP_0000038)|fruit shape|8
+|[TO:0002628](http://purl.obolibrary.org/obo/TO_0002628)|fruit shape|7
+|[TO:0002625](http://purl.obolibrary.org/obo/TO_0002625)|fruit size|9
+|[TO:0002746](http://purl.obolibrary.org/obo/TO_0002746)|fruit weight|16
+|[TO:0002627](http://purl.obolibrary.org/obo/TO_0002627)|fruit width|8
+|[TO:0002699](http://purl.obolibrary.org/obo/TO_0002699)|lycopene content|2
+|[TO:0000174](http://purl.obolibrary.org/obo/TO_0000174)|maturity trait|11
+|[SP:0000170](http://purl.obolibrary.org/obo/SP_0000170)|pH|9
+|[TO:0020076](http://purl.obolibrary.org/obo/TO_0020076)|phenolic compound content|1
+|[SP:0000236](http://purl.obolibrary.org/obo/SP_0000236)|plant canopy|16
+|[TO:0000442](http://purl.obolibrary.org/obo/TO_0000442)|plant fresh weight|9
+|[SP:0000003](http://purl.obolibrary.org/obo/SP_0000003)|plant habit|16
+|[TO:0000207](http://purl.obolibrary.org/obo/TO_0000207)|plant height|16
+|[TO:0000017](http://purl.obolibrary.org/obo/TO_0000017)|plant morphology trait|64
+|[SP:0000002](http://purl.obolibrary.org/obo/SP_0000002)|plant size|16
+|[TO:0006062](http://purl.obolibrary.org/obo/TO_0006062)|plant width|16
+|[TO:0000181](http://purl.obolibrary.org/obo/TO_0000181)|seed weight|16
+|[SP:0000345](http://purl.obolibrary.org/obo/SP_0000345)|titratable acids|1
+|[SP:0000165](http://purl.obolibrary.org/obo/SP_0000165)|total soluble solids|14
+|[SP:0000198](http://purl.obolibrary.org/obo/SP_0000198)|yield|19
