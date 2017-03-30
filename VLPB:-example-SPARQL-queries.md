@@ -233,7 +233,7 @@ PREFIX faldo: <http://biohackathon.org/resource/faldo#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 
 SELECT
-   DISTINCT concat('[', ?trait_id, '](', ?trait, ')')
+   DISTINCT concat('[', ?trait_id, '](', ?trait, ')') AS ?trait_id
    str(?trait_name) AS ?trait_name
    COUNT(?qtl) AS ?n_qtls
 FROM <http://europepmc.org/articles>
