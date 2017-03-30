@@ -4,7 +4,7 @@
   
 **Output:** Semantic integration of genomic and phenotypic data to enable ranking of candidate genes associated with the _number of teats_ in pig (_Sus scrofa_).  
   
-![workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/Data%20flow%20B4F_LD%20v.2.png)  
+![workflow](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/docs/img/B4F/B4F_data_flow.png)  
 **Fig 1. Biological entities and data flow in pig QTLdb-LD.**
 
 **Platform:** [Virtuoso Universal Server (OSE)](https://github.com/openlink/virtuoso-opensource). The installation and deployment instructions can be found [here](https://github.com/DTL-FAIRData/ODEX4all-UseCases/blob/master/B4F/README.md).
