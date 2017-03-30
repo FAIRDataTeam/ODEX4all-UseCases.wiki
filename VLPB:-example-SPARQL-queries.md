@@ -107,7 +107,7 @@ _Solanum lycopersicum_ (EnsemblPlants)
 |chromosome|[SO:0000340](http://purl.obolibrary.org/obo/SO_0000340)|13
 |RNA|[SO:0000356](http://purl.obolibrary.org/obo/SO_0000356)|2
 
-Note: Chromosome counts include chr.00 (pseudomolecule).
+Note: The chromosome counts include chr.00 (pseudomolecule).
 
 **2. Count protein accessions in the tomato proteome from the UniProt database.**
 ```
