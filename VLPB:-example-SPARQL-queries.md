@@ -35,6 +35,7 @@ PREFIX taxon: <http://identifiers.org/taxonomy/>
 **1. Count genomic features in the (wild) tomato genome from the SGN and EnsemblPlants databases.**
 ```
 PREFIX obo: <http://purl.obolibrary.org/obo/>
+
 SELECT
    str(?feature_name) AS ?feature_name
    ?feature_id
@@ -112,6 +113,7 @@ Note: The chromosome counts include chr.00 (pseudomolecule).
 **2. Count protein accessions in the tomato proteome from the UniProt database.**
 ```
 PREFIX uniprot: <http://purl.uniprot.org/core/>
+
 SELECT
    COUNT(*) AS ?n
 FROM <http://www.uniprot.org/proteomes/Solanum_lycopersicum>
