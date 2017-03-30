@@ -225,7 +225,7 @@ WHERE {
 |---|---|---
 |6|512|227
 
-**6. List traits (using PO, TO and SPTO ontologies) associated with the extracted QTLs.**
+**6. List traits (terms from PO, TO and SPTO ontologies) associated with the extracted QTLs.**
 ```
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX obo: <http://purl.obolibrary.org/obo/>
