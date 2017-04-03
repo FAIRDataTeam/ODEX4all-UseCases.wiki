@@ -286,7 +286,8 @@ ORDER BY ?trait_name
 |[SP:0000165](http://purl.obolibrary.org/obo/SP_0000165)|total soluble solids|14
 |[SP:0000198](http://purl.obolibrary.org/obo/SP_0000198)|yield|19
 
-**List QTLs and associated gene/transcript IDs for the trait `days to fruit ripening`**
+
+**7. List QTLs and associated gene/transcript IDs for the trait `days to fruit ripening`**
 ```
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
@@ -315,3 +316,11 @@ WHERE {
    }
 }
 ```
+
+|qtl_id|sgn_gene_id|sgn_trans_id|annot
+|------|-----------|------------|---
+|PMC4321030_2_36|Solyc11g008770.1|Solyc11g008770.1.1|Name: Solyc11g008770.1.1; Note: LETM1 and EF-hand domain-containing protein 1, mitochondrial (AHRD V1 *--- LETM1_CHICK); contains Interpro domain(s)  IPR011685  LETM1-like ; Ontology_term: GO:0005509; interpro2go_term: GO:0005509
+|PMC4321030_2_54|Solyc11g008770.1|Solyc11g008770.1.1|Name: Solyc11g008770.1.1; Note: LETM1 and EF-hand domain-containing protein 1, mitochondrial (AHRD V1 *--- LETM1_CHICK); contains Interpro domain(s)  IPR011685  LETM1-like ; Ontology_term: GO:0005509; interpro2go_term: GO:0005509
+|PMC4321030_2_54|Solyc11g008780.1|Solyc11g008780.1.1|Name: Solyc11g008780.1.1; Note: Acetolactate synthase small subunit (AHRD V1 ***- Q9SMC2_NICPL); contains Interpro domain(s)  IPR004789  Acetolactate synthase, small subunit ; Ontology_term: GO:0009082, GO:0008152; interpro2go_term: GO:0009082, GO:0008152
+|PMC4321030_2_54|Solyc11g008790.1|Solyc11g008790.1.1|Name: Solyc11g008790.1.1; Note: ARV1 (AHRD V1 ***- Q5MK24_ARATH); contains Interpro domain(s)  IPR007290  Arv1-like protein 
+|PMC4321030_2_54|Solyc11g008800.1|Solyc11g008800.1.1|Name: Solyc11g008800.1.1; Note: Inositol 1 4 5-trisphosphate 5-phosphatase-like protein (AHRD V1 *-*- Q6H453_ORYSJ); contains Interpro domain(s)  IPR000300  Inositol polyphosphate related phosphatase ; Ontology_term: GO:0004437; interpro2go_term: GO:0004437
