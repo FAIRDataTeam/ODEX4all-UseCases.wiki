@@ -35,7 +35,7 @@
 
 **Features:**
 * web-based [Faceted Browser](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/VLPB:-Faceted-Browser-on-tomato-SGN-Linked-Data) on Linked Data sets
-  * (Google-like)_Text Search_ (e.g. `fruit quality`)
+  * (Google-like)_Text Search_ (e.g. `fruit quality`, `Myb 12`, `SGN-M6466`)
   * _Entity Label Lookup_ including genome, chromosome/location (`chromosome 11`), QTL (`QTL:PMC4321030_4_1_54`), trait (`fruit ripening`), genetic marker (`variation gene231_0-i11`), gene symbol/ID (`gene Solyc11g008770.1`), protein accession/ID (`K4D5D7`), GO term/ID (`GO:0009835`)
   * _Entity URI Lookup_ (e.g. `http://purl.obolibrary.org/obo/TO_0002728`)
 * programmatic data access via SPARQL endpoint including some [example queries & output](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/VLPB:-example-SPARQL-queries)
