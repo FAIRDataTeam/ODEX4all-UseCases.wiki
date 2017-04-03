@@ -315,6 +315,7 @@ WHERE {
          dcterms:identifier ?sgn_trans_id
    }
 }
+LIMIT 5
 ```
 
 |qtl_id|sgn_gene_id|sgn_trans_id|annot
