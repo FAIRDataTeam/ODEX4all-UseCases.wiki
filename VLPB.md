@@ -29,7 +29,7 @@
   * NCBI's [Gene](https://www.ncbi.nlm.nih.gov/gene/), [UniGene](https://www.ncbi.nlm.nih.gov/unigene), [RefSeq](https://www.ncbi.nlm.nih.gov/refseq/) and [Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy)
   * [ENA](https://www.ebi.ac.uk/ena)
   * [STRING](http://string-db.org/)
-  * [Reactome](http://plantreactome.gramene.org/)
+  * [Plant Reactome](http://plantreactome.gramene.org/)
   * [InterPro](https://www.ebi.ac.uk/interpro/) database members
   * [OMA](http://omabrowser.org/), [OrthoDB](http://www.orthodb.org), [eggNOG](http://eggnogdb.embl.de), [InParanoid](http://inparanoid.sbc.su.se) and [KEGG (KO)](http://www.genome.jp/kegg/ko.html) orthology databases
   * [PaxDb](http://pax-db.org/)
