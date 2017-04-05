@@ -29,6 +29,7 @@
   * NCBI's [Gene](https://www.ncbi.nlm.nih.gov/gene/), [UniGene](https://www.ncbi.nlm.nih.gov/unigene), [RefSeq](https://www.ncbi.nlm.nih.gov/refseq/) and [Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy)
   * [ENA](https://www.ebi.ac.uk/ena)
   * [STRING](http://string-db.org/)
+  * [Reactome](http://plantreactome.gramene.org/)
   * [InterPro](https://www.ebi.ac.uk/interpro/) database members
   * [OMA](http://omabrowser.org/), [OrthoDB](http://www.orthodb.org), [eggNOG](http://eggnogdb.embl.de), [InParanoid](http://inparanoid.sbc.su.se) and [KEGG (KO)](http://www.genome.jp/kegg/ko.html) orthology databases
   * [PaxDb](http://pax-db.org/)
@@ -36,7 +37,7 @@
 **Features:**
 * web-based [Faceted Browser](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/VLPB:-Faceted-Browser-on-tomato-SGN-Linked-Data) on Linked Data sets
   * (Google-like)_Text Search_ (e.g. `fruit quality`, `Myb 12`, `SGN-M6466`)
-  * _Entity Label Lookup_ including genome, chromosome/location (`chromosome 11`), QTL (`QTL:PMC4321030_4_1_54`), trait (`fruit ripening`), genetic marker (`variation gene231_0-i11`), gene symbol/ID (`gene Solyc11g008770.1`), protein accession/ID (`K4D5D7`), GO term/ID (`GO:0009835`)
+  * _Entity Label Lookup_ including genome, chromosome/location (`chromosome 11`), QTL (`QTL:PMC4321030_4_1_54`), trait (`fruit ripening`), genetic marker (`variation gene231_0-i11`), gene symbol/ID (`gene Solyc11g008770.1`), protein accession/ID (`K4D5D7`), GO term/ID (`GO:0009835`), pathway (`carotenoid biosynthesis`)
   * _Entity URI Lookup_ (e.g. `http://purl.obolibrary.org/obo/TO_0002728`)
 * programmatic data access via SPARQL endpoint including some [example queries & output](https://github.com/DTL-FAIRData/ODEX4all-UseCases/wiki/VLPB:-example-SPARQL-queries)
 * [Docker](https://www.docker.com/)-_ized_ Virtuoso server to easy on premise deployment
