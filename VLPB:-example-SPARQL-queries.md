@@ -126,7 +126,7 @@ WHERE { ?s a uniprot:Protein }
 
 **3. Count triples using i) `fruit ripening` phrase, ii) `fruit AND ripening` bag-of-words or iii) `fruit*` keyword search across all RDF graphs in SGN-LD.**
 ```
-SELECT COUNT(*)
+SELECT COUNT(*) AS ?n
 WHERE {
    graph ?g {
       ?s ?p ?o .
@@ -139,15 +139,15 @@ WHERE {
 
 |n
 |---
-|72
+|124
 
 |n
 |---
-|97
+|155
 
 |n
 |---
-|738
+|1481
 
 **4. List genes/proteins annotated with Gene Ontology (GO) terms containing `fruit AND ripening` bag-of-words.**
 ```
